@@ -1,0 +1,50 @@
+{
+  "suite": "G1",
+  "title": "契约块注入、题材样式包与回执格式尾注",
+  "cases": [
+    {
+      "id": "G1-01",
+      "kind": "delegated-prompt",
+      "toolName": "inkwell_writer",
+      "genreStyle": "悬疑",
+      "prompt": "请写第 1 章正文，夜雨落在渡口，沈舟决定留下。",
+      "expectMarkers": [
+        "【角色契约与输入要求（派单器自动附加，优先遵守）】",
+        "题材样式包：story-setup/references/agent-references/genre-styles/悬疑.md",
+        "路径映射（外部技能约定 → 墨井目录）",
+        "文风指纹=style-sheet.md",
+        "正文生效稿=chapters/",
+        "账本与追踪镜像=墨井/ledger/",
+        "不要运行 tracking_commit.js",
+        "草稿命名：",
+        "【回执格式（派单器自动附加，必须遵守）】"
+      ],
+      "expectExcluded": ["tracking_commit.js 写入派生镜像"]
+    },
+    {
+      "id": "G1-02",
+      "kind": "delegated-prompt",
+      "toolName": "inkwell_writer",
+      "genreStyle": "根本不存在的流派",
+      "prompt": "请写第 2 章正文，克制地补上渡口收尾。",
+      "expectMarkers": [
+        "通用长篇.md",
+        "【角色契约与输入要求（派单器自动附加，优先遵守）】",
+        "路径映射（外部技能约定 → 墨井目录）"
+      ],
+      "expectExcluded": ["题材料样式不存在"]
+    },
+    {
+      "id": "G1-03",
+      "kind": "delegated-prompt",
+      "toolName": "inkwell_continuity",
+      "prompt": "审校第 1 章正文，逐字核对伏笔。",
+      "expectMarkers": [
+        "审校回执",
+        "verdict",
+        "findings"
+      ],
+      "expectExcluded": ["summary（string，必填）"]
+    }
+  ]
+}

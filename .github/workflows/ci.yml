@@ -1,0 +1,45 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: build + verify + test (windows)
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - name: 检出
+        uses: actions/checkout@v4
+
+      - name: 安装 Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: 安装依赖（含 prepare 构建）
+        run: npm install --no-audit --no-fund
+
+      - name: 构建浏览器产物
+        run: npm run build
+
+      - name: 产物契约校验
+        run: npm run verify
+
+      - name: 角色策略同步校验
+        run: npm run check:roles
+
+      - name: 全量测试
+        run: npm test
+
+      - name: 测试基线与迁移比对
+        run: |
+          npm run test:json
+          node scripts/check-test-parity.mjs --baseline test/baseline.json --current .tmp-tests.json --migrations test/test-migrations.json

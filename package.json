@@ -1,0 +1,95 @@
+{
+  "name": "dsh-inkwell",
+  "version": "0.2.1",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "private": true,
+  "license": "MIT",
+  "author": "niushou",
+  "description": "墨井 · 弧光（InkWell Arc）—— DeepSeek Harness 长篇小说创作流水线插件：单一判定链 × 麦基式场景判据 × 英雄之旅结构骨架 × 主编与七专职角色",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/niushou/dsh-inkwell.git"
+  },
+  "homepage": "https://github.com/niushou/dsh-inkwell#readme",
+  "bugs": {
+    "url": "https://github.com/niushou/dsh-inkwell/issues"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "lib",
+    "roles",
+    "contracts",
+    "presets",
+    "cli",
+    "docs",
+    "LICENSE",
+    "LICENSES.md",
+    "README.md",
+    "references"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "novel",
+    "fiction",
+    "writing",
+    "multi-agent",
+    "agent-skills",
+    "memory",
+    "mckee",
+    "heros-journey",
+    "story-structure",
+    "chinese"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-api-workspace-files",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-settings-general",
+        "@deepseek-ai/dsh-client-ui-tool",
+        "@deepseek-ai/dsh-client-ui-session",
+        "@deepseek-ai/dsh-client-ui-workspace",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-agent-preset"
+      ]
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build-client.mjs",
+    "build:debug": "node scripts/build-client.mjs --debug",
+    "verify": "node scripts/verify-client-bundle.mjs",
+    "test": "node test/run.mjs",
+    "test:json": "node test/run.mjs --reporter json --json-out .tmp-tests.json",
+    "check:roles": "node scripts/sync-role-policy.mjs --check",
+    "doctor": "node cli/inkwell.mjs doctor",
+    "prepare": "node scripts/build-client.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}

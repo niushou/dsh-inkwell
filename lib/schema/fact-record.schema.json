@@ -1,0 +1,166 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.invalid/inkwell/fact-record.schema.json",
+  "title": "Inkwell Fact Record",
+  "description": "墨井记忆层单条记录（scope 化 + provenance + 时序覆盖）。对应 §8.3。",
+  "type": "object",
+  "required": [
+    "id",
+    "scope",
+    "kind",
+    "assertion",
+    "source",
+    "status",
+    "valid_from"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^mem-\\d{8}-[0-9a-f]{4,}$"
+    },
+    "scope": {
+      "type": "object",
+      "required": [
+        "level"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "level": {
+          "enum": [
+            "global",
+            "genre",
+            "workflow",
+            "book",
+            "chapter",
+            "thread"
+          ]
+        },
+        "value": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "kind": {
+      "enum": [
+        "prose_style",
+        "story_design",
+        "workflow",
+        "delivery",
+        "interaction",
+        "world_fact",
+        "character_belief",
+        "narrative_progress",
+        "hypothetical",
+        "lesson",
+        "style_fingerprint"
+      ]
+    },
+    "assertion": {
+      "type": "string",
+      "maxLength": 200
+    },
+    "quote": {
+      "type": "string"
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "kind",
+        "ref",
+        "confidence"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "explicit_user",
+            "accepted_suggestion",
+            "chapter_file",
+            "book_file",
+            "conversation",
+            "derived"
+          ]
+        },
+        "ref": {
+          "type": "string"
+        },
+        "confidence": {
+          "enum": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      }
+    },
+    "provenance": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "kind",
+          "ref"
+        ],
+        "properties": {
+          "kind": {
+            "enum": [
+              "derived_from",
+              "quoted_from",
+              "merged_from"
+            ]
+          },
+          "ref": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "importance": {
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    "valid_from": {
+      "type": "string",
+      "format": "date"
+    },
+    "superseded_by": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "supersedes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "conflicts_with": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "status": {
+      "enum": [
+        "active",
+        "superseded",
+        "disputed",
+        "withdrawn"
+      ]
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

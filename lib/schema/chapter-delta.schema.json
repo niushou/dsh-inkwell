@@ -1,0 +1,193 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Inkwell Chapter Delta",
+  "description": "单章提交事务。story 侧提交 + oh 镜像派生 + 记忆抽取的输入。",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "chapter",
+    "expected_state_revision",
+    "delta"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "chapter": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "chapter_title": {
+      "type": "string"
+    },
+    "expected_state_revision": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "mode": {
+      "enum": [
+        "append",
+        "revision"
+      ]
+    },
+    "delta": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "string",
+          "description": "一句话本章结果（净推进，必填）"
+        },
+        "character_changes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "change": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "name",
+              "change"
+            ]
+          }
+        },
+        "foreshadow_changes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "action": {
+                "enum": [
+                  "upsert",
+                  "retire"
+                ]
+              },
+              "id": {
+                "type": "string"
+              },
+              "summary": {
+                "type": "string"
+              },
+              "planted_chapter": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "planned_resolution_chapter": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "status": {
+                "type": "string"
+              },
+              "importance": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "timeline_events": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "action": {
+                "enum": [
+                  "upsert",
+                  "retire"
+                ]
+              },
+              "id": {
+                "type": "string"
+              },
+              "story_time": {
+                "type": "string"
+              },
+              "objective_fact": {
+                "type": "string"
+              },
+              "reader_knowledge": {
+                "type": "string"
+              },
+              "reveal_status": {
+                "enum": [
+                  "未揭示",
+                  "部分揭示",
+                  "已揭示"
+                ]
+              },
+              "reveal_chapter": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "characters": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "constraints": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "next_chapter_commitments": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "retired_context_items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "retired_characters": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "context": {
+      "type": "object",
+      "description": "位置/长期约束/活跃角色/连续性风险；recent_chapters 与 next_chapter_commitments 由脚本计算，不手填"
+    },
+    "character_snapshots": {
+      "type": "object"
+    },
+    "extract": {
+      "type": "object",
+      "description": "由 keeper 填写：抽取出的类型化记忆（每条须带 source）",
+      "properties": {
+        "facts": {
+          "type": "array",
+          "items": {
+            "$ref": "fact-record.schema.json"
+          }
+        },
+        "lessons": {
+          "type": "array",
+          "items": {
+            "$ref": "fact-record.schema.json"
+          }
+        }
+      }
+    }
+  }
+}

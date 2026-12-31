@@ -1,0 +1,49 @@
+{
+  "suite": "G2",
+  "title": "回执解析、未知裁决映射与失败分类",
+  "cases": [
+    {
+      "id": "G2-01",
+      "kind": "review-receipt",
+      "receipt": { "verdict": "pass", "findings": [] },
+      "expect": { "ok": true, "effectiveVerdict": "pass", "mappedFromUnknown": false }
+    },
+    {
+      "id": "G2-02",
+      "kind": "review-receipt",
+      "receipt": { "verdict": "Unknown", "findings": [], "unknowns": ["第 2 章缺细纲，无法判断伏笔是否应按计划回收"] },
+      "expect": { "ok": true, "effectiveVerdict": "review", "mappedFromUnknown": true }
+    },
+    {
+      "id": "G2-03",
+      "kind": "review-receipt",
+      "receipt": "审校结论：整体节奏偏慢，建议作者复核。",
+      "expect": { "ok": false, "errorCode": "REVIEW_FAILED" }
+    },
+    {
+      "id": "G2-04",
+      "kind": "review-receipt",
+      "receipt": {
+        "verdict": "block",
+        "findings": [
+          { "ruleId": "INK-ORPHAN", "category": "consistency", "severity": "S1", "evidence": "夜雨落在渡口", "issue": "师父叮嘱未回收", "fix": "补一句呼应" }
+        ]
+      },
+      "expect": { "ok": true, "effectiveVerdict": "block", "mappedFromUnknown": false, "findingCount": 1 }
+    },
+    {
+      "id": "G2-05",
+      "kind": "subagent-result",
+      "stopReason": "aborted",
+      "text": "{\"verdict\":\"pass\",\"findings\":[]}",
+      "expect": { "ok": false, "errorCode": "SUBAGENT_INCOMPLETE" }
+    },
+    {
+      "id": "G2-06",
+      "kind": "subagent-result",
+      "stopReason": "completed",
+      "text": "完成。\n```json\n{\"summary\":\"草稿完成\",\"files\":[\".inkwell/staging/chapter-001.md\"]}\n```",
+      "expect": { "ok": true, "structuredSummary": "草稿完成" }
+    }
+  ]
+}

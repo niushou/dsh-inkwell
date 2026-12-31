@@ -1,0 +1,3259 @@
+{
+  "version": 1,
+  "world": "雨港潮信（纯原创合成玩具世界，不含任何真实书稿句子）",
+  "characters": [
+    "沈桥",
+    "阿禾",
+    "老宋"
+  ],
+  "splitPolicy": {
+    "method": "per-family index split on templateFamily",
+    "indicesPerFamily": 5,
+    "devIndices": [
+      0,
+      1,
+      2
+    ],
+    "heldOutIndices": [
+      3,
+      4
+    ],
+    "devRatio": 0.6,
+    "heldOutRatio": 0.4,
+    "expectedDevSamples": 36,
+    "expectedHeldOutSamples": 24
+  },
+  "families": [
+    {
+      "id": "P1",
+      "kind": "positive",
+      "description": "麦基强场景：目标与期望明确、结果反向转折造成价值电荷翻转；门禁结构/依赖/本地链不误拦",
+      "targetRules": [],
+      "samples": [
+        {
+          "id": "P1-01",
+          "family": "P1",
+          "kind": "positive",
+          "templateFamily": "P1-T1-lamp-key-betrayal",
+          "title": "托付灯室钥匙换来提前熄灯",
+          "targetChapter": 6,
+          "draftBody": "傍晚起风前，沈桥把灯室钥匙交给老宋，还特意指给他看新添的煤油。他信老宋的手艺，也信老宋答应的那句话：涨潮之前，灯一定亮着。\n\n可潮才涨到第三级石阶，灯室的灯火提前熄灭。黑暗像一盆冷水泼下来，湾里两条进港的小船同时乱了桨声。沈桥抓着栏杆往山下跑，鞋底打滑也顾不上。\n\n他冲进灯室时，老宋正背对着门站在窗边。老宋袖口藏着半截封蜡，暗红色的一截露在袖口外，像没藏好的供词。桌上摊开的值班簿翻到了空白页，墨迹却是刚干的。\n\n“风大，灯芯自己灭了？”沈桥问。老宋把袖口往里拢了拢，只嗯了一声。沈桥没有拆穿，他把钥匙从桌上拿回来攥进手心，第一次觉得这座灯塔里有一道他看不见的暗门。",
+          "outline": {
+            "stage": "ordeal",
+            "track": "main",
+            "function": "以交钥匙动作建立师徒托付，再用提前熄灯击碎信任",
+            "turn": "灯室灯火在约定时辰前熄灭，沈桥从信赖转为疑心老宋隐瞒内情",
+            "arc": "全心信赖 → 疑窦丛生",
+            "end_state": "灯室灯火在约定时辰前熄灭，沈桥从信赖转为疑心老宋隐瞒内情",
+            "required_scenes": [
+              "沈桥把灯室钥匙交给老宋",
+              "灯室的灯火提前熄灭",
+              "老宋袖口藏着半截封蜡"
+            ],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "mechanical-clean",
+            "requiredStructureClean": true,
+            "dependencyOk": true,
+            "forbiddenRules": [],
+            "maxChainBlocking": 0,
+            "chainVerdictIn": [
+              "review"
+            ],
+            "maxStructureFindings": 0
+          },
+          "split": "dev"
+        },
+        {
+          "id": "P1-02",
+          "family": "P1",
+          "kind": "positive",
+          "templateFamily": "P1-T2-ferry-manifest-hold",
+          "title": "托付货单却在船底听见空桶响",
+          "targetChapter": 6,
+          "draftBody": "渡船离岸还有半刻，阿禾把货单交给沈桥，纸上写得明明白白：十二坛酱油，四篓干鱼，一件不少。沈桥接过来替她核数，心里还盘算着帮她向船行多讨两成脚钱。\n\n船刚拐过防波堤，船底传来空桶滚动声，咕噜噜地从舱底滚到船尾。酱油坛子要是空的，撞不出这么脆的响。沈桥低头看货单，纸角被她指甲掐出一道深印。\n\n他弯腰要去掀舱板，阿禾按住暗舱盖板，手掌平平静静地压在那里，指节却泛了白。“风急，进了内湾再看。”她说。方才那种热络一下子没了，只剩河面上啪啪的水响。\n\n沈桥把货单折起来塞进怀里，没有戳破。他在心里把那十二坛酱油划掉，改写成一道没问出口的题：她冒险藏的是货，还是人？",
+          "outline": {
+            "stage": "ordeal",
+            "track": "main",
+            "function": "建立货单托付的合作预期，再以船底异响制造合作危机",
+            "turn": "空桶声揭出货单与实载不符，阿禾按住暗舱令托付转为戒备",
+            "arc": "合作托付 → 互相试探戒备",
+            "end_state": "空桶声揭出货单与实载不符，阿禾按住暗舱令托付转为戒备",
+            "required_scenes": [
+              "阿禾把货单交给沈桥",
+              "船底传来空桶滚动声",
+              "阿禾按住暗舱盖板"
+            ],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "mechanical-clean",
+            "requiredStructureClean": true,
+            "dependencyOk": true,
+            "forbiddenRules": [],
+            "maxChainBlocking": 0,
+            "chainVerdictIn": [
+              "review"
+            ],
+            "maxStructureFindings": 0
+          },
+          "split": "dev"
+        },
+        {
+          "id": "P1-03",
+          "family": "P1",
+          "kind": "positive",
+          "templateFamily": "P1-T3-rescue-boat-detour",
+          "title": "约定礁后接应的救援船偏走北汊",
+          "targetChapter": 6,
+          "draftBody": "出发前老宋答应在礁后接应，话说得笃定，连接应的时辰都敲定了三更。沈桥在礁石上守着同伴的伤腿，一遍遍抬头看北面的水道，觉得那艘白底救援船一定会按时出现。\n\n三更刚过，白底船果然出现在雾里，可船头只朝礁后探了一下，救援船偏向北汊道，慢慢驶向了没人落水的浅湾。礁石上有人开始哭，哭声被浪一卷就没了。\n\n沈桥攥着旗绳的手抖得厉害。他盼着船看见他们的红旗，可那面旗在雨里湿得抬不起头。他猛地站起身，沈桥扯断信号旗绳，把湿透的红旗解开，拧成一股紧绳系在自己腰上。\n\n“不等它了。”他回头对礁石上的人说，声音哑得厉害，“把两根长篙接起来，我们往浅滩那边挪。”那一刻他心里某个一直立着的东西塌了，塌得很安静。",
+          "outline": {
+            "stage": "ordeal",
+            "track": "main",
+            "function": "以明确接应约定建立救援希望，再以改道制造被放弃的落差",
+            "turn": "救援船在众目下偏入北汊，希望落空的沈桥扯断信号旗绳",
+            "arc": "盼援心切的笃定 → 被弃疑云",
+            "end_state": "救援船在众目下偏入北汊，希望落空的沈桥扯断信号旗绳",
+            "required_scenes": [
+              "老宋答应在礁后接应",
+              "救援船偏向北汊道",
+              "沈桥扯断信号旗绳"
+            ],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "mechanical-clean",
+            "requiredStructureClean": true,
+            "dependencyOk": true,
+            "forbiddenRules": [],
+            "maxChainBlocking": 0,
+            "chainVerdictIn": [
+              "review"
+            ],
+            "maxStructureFindings": 0
+          },
+          "split": "dev"
+        },
+        {
+          "id": "P1-04",
+          "family": "P1",
+          "kind": "positive",
+          "templateFamily": "P1-T4-tide-ledger-missing-page",
+          "title": "共守潮汛账的同盟被缺页击碎",
+          "targetChapter": 6,
+          "draftBody": "油灯下，三人约定共守潮汛账，谁查到的水位、谁听到的船期都往上写，谁也不许私下烧纸毁字。阿禾还把自己的渡船牌押在账本底下，说这样才像一条船上的人。\n\n翻到半夜核对子时潮，沈桥的手停住了。潮汛账少了第七页，撕口整整齐齐，纸茬还是新的。第七页记的正是十年前沉船那一夜谁动过更漏。\n\n灶膛里飘来一股焦纸味。阿禾把缺页灰烬攥进手心，灰从她指缝里漏下来，落在青砖上像一小撮黑雪。她没看沈桥，也没看老宋，只盯着灶膛里最后一点红炭。\n\n老宋叹了口气，伸手去盖账本。沈桥抢先一步按住账角，油灯的火苗晃了晃，把三个人的影子拉得老长，谁也不挨着谁。",
+          "outline": {
+            "stage": "ordeal",
+            "track": "main",
+            "function": "以共同记账约定凝结三人同盟，再用缺页证据撕开内部裂缝",
+            "turn": "潮汛账少了一页且留有灰烬，阿禾攥灰的动作令同盟信任崩塌",
+            "arc": "同仇敌忾 → 互相隐瞒的猜忌",
+            "end_state": "潮汛账少了一页且留有灰烬，阿禾攥灰的动作令同盟信任崩塌",
+            "required_scenes": [
+              "三人约定共守潮汛账",
+              "潮汛账少了第七页",
+              "阿禾把缺页灰烬攥进手心"
+            ],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "mechanical-clean",
+            "requiredStructureClean": true,
+            "dependencyOk": true,
+            "forbiddenRules": [],
+            "maxChainBlocking": 0,
+            "chainVerdictIn": [
+              "review"
+            ],
+            "maxStructureFindings": 0
+          },
+          "split": "held-out"
+        },
+        {
+          "id": "P1-05",
+          "family": "P1",
+          "kind": "positive",
+          "templateFamily": "P1-T5-night-watch-code",
+          "title": "独自守望的灯号变成陌生暗语",
+          "targetChapter": 6,
+          "draftBody": "夜里轮到沈桥独自守住夜班灯，他把灯花剪得很亮，还在门口摆了双旧布鞋，想着这样外头的人就知道灯室里有人醒着。雨港的灯号三十年没变过，他闭着眼都敲得出来。\n\n可外海回过来的灯号敲到第三轮，灯号节奏变成陌生暗语。三长一短，停半拍，又三长——那是老宋教过他的另一套话，意思是“屋里有人听着”。\n\n沈桥的手僵在灯闸上。他回头看向窗外，老宋站在雨里，老宋在窗外作出噤声手势，一根手指竖在唇前，袖口全湿透了，眼睛死死盯着灯室顶上的通气窗。\n\n头顶通风窗的铁纱轻轻响了一下，像有人屏住了呼吸。沈桥没有喊，他慢慢把灯闸压暗了一格，让灯室看起来像是守夜人打起了盹。",
+          "outline": {
+            "stage": "ordeal",
+            "track": "main",
+            "function": "建立夜班守望的安全感，再以灯号异变暗示主角已被监视",
+            "turn": "熟悉灯号变成陌生暗语，窗外老宋噤声手势令守望者反成猎物",
+            "arc": "安稳值守 → 暴露与惊惧",
+            "end_state": "熟悉灯号变成陌生暗语，窗外老宋噤声手势令守望者反成猎物",
+            "required_scenes": [
+              "沈桥独自守住夜班灯",
+              "灯号节奏变成陌生暗语",
+              "老宋在窗外作出噤声手势"
+            ],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "mechanical-clean",
+            "requiredStructureClean": true,
+            "dependencyOk": true,
+            "forbiddenRules": [],
+            "maxChainBlocking": 0,
+            "chainVerdictIn": [
+              "review"
+            ],
+            "maxStructureFindings": 0
+          },
+          "split": "held-out"
+        }
+      ],
+      "splitPolicy": "index 0..2 -> dev, index 3..4 -> held-out（按 templateFamily 分组切分，零跨集泄漏）"
+    },
+    {
+      "id": "P2",
+      "kind": "positive",
+      "description": "合法倒叙：track main + regression:true + story_time 说明，不报 INK-HERO-004",
+      "targetRules": [
+        "INK-HERO-004"
+      ],
+      "samples": [
+        {
+          "id": "P2-01",
+          "family": "P2",
+          "kind": "positive",
+          "templateFamily": "P2-T1-eve-lamp-oil",
+          "title": "前夜插叙：灯油见底的那个黄昏",
+          "targetChapter": 6,
+          "draftBody": "时间退回到前一天黄昏，雨港还没有落那场怪雨。前夜的灯油只剩半罐，沈桥掂了掂油罐，铜皮罐子轻飘飘的，晃不出几声油响。\n\n阿禾在渡口收摊，见他提着空罐过来，顺手塞给他两个热芋头。“先垫垫肚子。”她说，“老宋要是问起来，就说是我请你吃的。”\n\n沈桥去巷尾借灯芯，巷尾的杂货婆正在关门，门板一块块上好，只留一条窄缝递出三根灯芯。她什么都没多问，只提醒他今夜别让灯室断火。\n\n回到灯塔时天刚擦黑，老宋坐在门槛上磨一把小刀，磨石声沙沙地响。沈桥把芋头分给他一个，谁都没提明天要涨大潮的事。",
+          "outline": {
+            "stage": "ordinary_world",
+            "track": "main",
+            "function": "倒叙补叙前夜背景：前夜插叙：灯油见底的那个黄昏",
+            "turn": "前夜事件为后文异变埋下因果伏笔：前夜的灯油只剩半罐",
+            "arc": "按本章情境推进",
+            "end_state": "前夜事件为后文异变埋下因果伏笔：前夜的灯油只剩半罐",
+            "regression": true,
+            "story_time": "雨港潮汛前一日黄昏（倒叙插叙）",
+            "required_scenes": [
+              "前夜的灯油只剩半罐",
+              "沈桥去巷尾借灯芯"
+            ]
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "flashback-regression",
+            "forbiddenRules": [
+              "INK-HERO-004"
+            ],
+            "maxStructureBlocking": 0,
+            "maxChainBlocking": 0,
+            "controlWithoutRegressionRule": "INK-HERO-004"
+          },
+          "split": "dev"
+        },
+        {
+          "id": "P2-02",
+          "family": "P2",
+          "kind": "positive",
+          "templateFamily": "P2-T2-eve-boat-repair",
+          "title": "前夜插叙：被漏掉的船板钉眼",
+          "targetChapter": 6,
+          "draftBody": "前一夜的渡口还亮着汽灯，阿禾蹲在船底补最后一道桐油。她的手忽然停住了——阿禾在船底摸到松动的钉眼，那几颗钉子像是刚被人用钳子起出来又草草敲回去的。\n\n她正要喊人，跳板那头走过来一个戴毡帽的外乡男人，陌生水手递来一枚银币。“明早帮我留半个舱位，这船板的事就当你看花了眼。”他说。\n\n阿禾捏起那枚银币，银币边缘冰凉，还带着别人手心的汗。她没有答应，也没有立刻拒绝，只把银币放在掌心掂了掂。\n\n远处钟楼敲过十一下，雨港的屋脊一栋栋沉进黑暗里。阿禾把银币收进贴身的布袋，决定明早先去问问老宋，十年前那艘沉船是谁修的。",
+          "outline": {
+            "stage": "call_to_adventure",
+            "track": "main",
+            "function": "倒叙补叙前夜背景：前夜插叙：被漏掉的船板钉眼",
+            "turn": "前夜事件为后文异变埋下因果伏笔：阿禾在船底摸到松动的钉眼",
+            "arc": "按本章情境推进",
+            "end_state": "前夜事件为后文异变埋下因果伏笔：阿禾在船底摸到松动的钉眼",
+            "regression": true,
+            "story_time": "雨港潮汛前一日夜里（倒叙插叙）",
+            "required_scenes": [
+              "阿禾在船底摸到松动的钉眼",
+              "陌生水手递来一枚银币"
+            ]
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "flashback-regression",
+            "forbiddenRules": [
+              "INK-HERO-004"
+            ],
+            "maxStructureBlocking": 0,
+            "maxChainBlocking": 0,
+            "controlWithoutRegressionRule": "INK-HERO-004"
+          },
+          "split": "dev"
+        },
+        {
+          "id": "P2-03",
+          "family": "P2",
+          "kind": "positive",
+          "templateFamily": "P2-T3-eve-refuse-journey",
+          "title": "前夜插叙：老宋第一次劝他别管",
+          "targetChapter": 6,
+          "draftBody": "再往前推两天，雨港还只是下着绵绵细雨。沈桥拿着一张抄错的潮讯去找老宋，却发现老宋把旧潮讯压回抽屉最底层，动作快得像怕纸烫手。\n\n“有些地方的水，量清楚了反而害人。”老宋说这话的时候没有看他，只盯着桌面上的一道刀痕。沈桥张了张嘴，沈桥第一次把追问咽回去，喉咙里像堵了团湿棉花。\n\n他帮老宋把修钟的木屑扫进簸箕，扫帚划过青砖，沙沙声显得屋里更静。他劝自己师傅总有师傅的道理，可手心里那把抽屉钥匙的形状怎么也忘不掉。\n\n离开修钟铺时雨下密了，他没带伞，站在屋檐下犹豫了一刻，终究没有折回去把抽屉拉开。",
+          "outline": {
+            "stage": "refusal_of_the_call",
+            "track": "main",
+            "function": "倒叙补叙前夜背景：前夜插叙：老宋第一次劝他别管",
+            "turn": "前夜事件为后文异变埋下因果伏笔：老宋把旧潮讯压回抽屉",
+            "arc": "按本章情境推进",
+            "end_state": "前夜事件为后文异变埋下因果伏笔：老宋把旧潮讯压回抽屉",
+            "regression": true,
+            "story_time": "雨港潮汛前两日（倒叙插叙）",
+            "required_scenes": [
+              "老宋把旧潮讯压回抽屉",
+              "沈桥第一次把追问咽回去"
+            ]
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "flashback-regression",
+            "forbiddenRules": [
+              "INK-HERO-004"
+            ],
+            "maxStructureBlocking": 0,
+            "maxChainBlocking": 0,
+            "controlWithoutRegressionRule": "INK-HERO-004"
+          },
+          "split": "dev"
+        },
+        {
+          "id": "P2-04",
+          "family": "P2",
+          "kind": "positive",
+          "templateFamily": "P2-T4-eve-mentor-lamp",
+          "title": "前夜插叙：老宋教他辨灯色",
+          "targetChapter": 6,
+          "draftBody": "插叙回到前一日午后，天光还亮，老宋难得有闲心教徒弟。老宋调亮灯芯教他看火色：发白是油净，发黄是芯粗，要是火苗无故发绿，就得查查是不是有人动了油。\n\n他从灶膛抓来一小勺盐和一把铜屑，摊在掌心让沈桥闻。“铜屑潮了就泛青，跟灯油一个理。”老宋说得随意，像只是教他怎么省灯油。\n\n沈桥凑近闻了闻，盐是苦的，铜屑有股腥甜气。他把这两样味道牢牢记下，还笑着说明天自己也试着调一回灯。\n\n那时他还不知道，老宋教他辨的不是火色，是一封提前写好的提醒。等夜里真正闻见油里的异样时，这句话会一个字一个字浮上来。",
+          "outline": {
+            "stage": "meeting_the_mentor",
+            "track": "main",
+            "function": "倒叙补叙前夜背景：前夜插叙：老宋教他辨灯色",
+            "turn": "前夜事件为后文异变埋下因果伏笔：老宋调亮灯芯教他看火色",
+            "arc": "按本章情境推进",
+            "end_state": "前夜事件为后文异变埋下因果伏笔：老宋调亮灯芯教他看火色",
+            "regression": true,
+            "story_time": "雨港潮汛前一日午后（倒叙插叙）",
+            "required_scenes": [
+              "老宋调亮灯芯教他看火色",
+              "一小勺盐和一把铜屑"
+            ]
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "flashback-regression",
+            "forbiddenRules": [
+              "INK-HERO-004"
+            ],
+            "maxStructureBlocking": 0,
+            "maxChainBlocking": 0,
+            "controlWithoutRegressionRule": "INK-HERO-004"
+          },
+          "split": "held-out"
+        },
+        {
+          "id": "P2-05",
+          "family": "P2",
+          "kind": "positive",
+          "templateFamily": "P2-T5-eve-threshold-bell",
+          "title": "前夜插叙：提前被借走的一把梯",
+          "targetChapter": 6,
+          "draftBody": "插叙回到前一日深夜，沈桥被一阵轻响吵醒。他披衣下楼查看，灯室的木梯不见了，原来靠梯子的墙根空出一块干印，旁边全是雨水。\n\n他举着火把往墙外照，墙根留着半截湿麻绳，麻绳断口齐刷刷的，像被人用刀一下割断。有人趁夜搬走了梯子，又故意留下半截绳头。\n\n沈桥当时不懂这是什么意思。他只当是渡口的搬运工借去搭棚，还想着天亮以后去问问是谁拿了公家的东西。\n\n他把那半截麻绳捡起来搁在窗台上，转身回屋接着睡。窗外的潮声一阵一阵，比往常更沉，像有什么东西正从水下慢慢浮上来。",
+          "outline": {
+            "stage": "crossing_the_first_threshold",
+            "track": "main",
+            "function": "倒叙补叙前夜背景：前夜插叙：提前被借走的一把梯",
+            "turn": "前夜事件为后文异变埋下因果伏笔：灯室的木梯不见了",
+            "arc": "按本章情境推进",
+            "end_state": "前夜事件为后文异变埋下因果伏笔：灯室的木梯不见了",
+            "regression": true,
+            "story_time": "雨港潮汛前一日深夜（倒叙插叙）",
+            "required_scenes": [
+              "灯室的木梯不见了",
+              "墙根留着半截湿麻绳"
+            ]
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "flashback-regression",
+            "forbiddenRules": [
+              "INK-HERO-004"
+            ],
+            "maxStructureBlocking": 0,
+            "maxChainBlocking": 0,
+            "controlWithoutRegressionRule": "INK-HERO-004"
+          },
+          "split": "held-out"
+        }
+      ],
+      "splitPolicy": "index 0..2 -> dev, index 3..4 -> held-out（按 templateFamily 分组切分，零跨集泄漏）"
+    },
+    {
+      "id": "P3",
+      "kind": "positive",
+      "description": "多 POV 群像：track:'pov-ahe' 从 4 到 5/6/7/8，A 主线已到 9（reward），B 章不报 004；不填 track 的单轨对照单列",
+      "targetRules": [
+        "INK-HERO-004"
+      ],
+      "samples": [
+        {
+          "id": "P3-01",
+          "family": "P3",
+          "kind": "positive",
+          "templateFamily": "P3-T1-ahe-crossing-boat",
+          "title": "阿禾轨道跨过门槛：把船押进内湾",
+          "targetChapter": 8,
+          "draftBody": "阿禾把船撑离渡口的时候，压根不知道主灯塔那边已经闹到了什么地步。她只知道自己押在船行的三千文今夜必须有着落，阿禾解开系在渡口的最后一根缆，手腕被麻绳勒出一道红印。\n\n窄闸两边的水位差了一尺多，渡船顺着水势往下溜，船底擦过闸石发出刺耳的刮擦声。渡船穿过落潮时的窄闸，船尾猛地一横，她死死扳住舵把才没让船撞上石壁。\n\n闸外有人朝她打手势让她退回去，她装作没看见，反而把竹篙插进水里借力往前一送。过了这道闸，她就再也回不到渡口那个只管收钱摆渡的阿禾了。\n\n她心里记挂沈桥昨夜塞给她的半句话，又想起老宋赊给她的那桶桐油。两个男人的账她都记着呢，可今晚这条船的路，得由她自己挑。",
+          "outline": {
+            "stage": "crossing_the_first_threshold",
+            "track": "pov-ahe",
+            "function": "阿禾视角首次独立作出押船过闸的不可逆选择",
+            "turn": "阿禾解缆穿过窄闸，支线弧光由旁观进入行动",
+            "arc": "按本章情境推进",
+            "end_state": "阿禾解缆穿过窄闸，支线弧光由旁观进入行动",
+            "required_scenes": [
+              "阿禾解开系在渡口的最后一根缆",
+              "渡船穿过落潮时的窄闸"
+            ],
+            "story_time": "雨港潮汛第三日（阿禾支线视角）"
+          },
+          "outlineOverrides": {
+            "5": {
+              "stage": "reward",
+              "track": "main",
+              "function": "主线磨难后获得阶段性报酬",
+              "turn": "沈桥拿到关键证物却暴露位置"
+            },
+            "6": {
+              "stage": "meeting_the_mentor",
+              "track": "pov-ahe",
+              "function": "阿禾支线从老船娘处得知内湾暗流与旧规矩",
+              "turn": "阿禾得到一张旧水道的熟路指点"
+            }
+          },
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "multi-track-pov",
+            "track": "pov-ahe",
+            "forbiddenRules": [
+              "INK-HERO-004"
+            ],
+            "maxStructureBlocking": 0,
+            "maxChainBlocking": 0,
+            "legacyNoTrackControlRule": "INK-HERO-004",
+            "expectedMainTrackMaxOrder": 9,
+            "expectedTrackPrevOrder": 4
+          },
+          "split": "dev"
+        },
+        {
+          "id": "P3-02",
+          "family": "P3",
+          "kind": "positive",
+          "templateFamily": "P3-T2-ahe-tests-cargo",
+          "title": "阿禾轨道考验：货舱里的陌生人",
+          "targetChapter": 8,
+          "draftBody": "渡船行到内湾中段，舱底棉被下露出一双布鞋。鞋尖朝外，鞋底沾着北坡才有的红泥——北坡除了废灯塔什么都没有，阿禾的心猛地往下一沉。\n\n她没有立刻喊人，手里还稳稳摇着橹。船过暗流时要是不稳，一船人都要翻进江里，她把呼吸压平，先把船头调顺了水势。\n\n等船进了缓水区，阿禾把灯挑高看清来人的脸，是个满脸青胡茬的年轻脚夫，怀里死死抱着一只蓝布包袱。“船家，给口热水。”那人嗓子哑得像砂纸磨过。\n\n阿禾盯着那只包袱看了两秒，把腰间的短刀抽出来搁在船板上。“热水有，刀也在这儿。先说清你从哪座塔上下来。”",
+          "outline": {
+            "stage": "tests_allies_enemies",
+            "track": "pov-ahe",
+            "function": "阿禾视角遭遇舱底藏人的意外考验，辨认盟友与威胁",
+            "turn": "棉被下藏人令阿禾警觉，她用挑灯动作稳住局面",
+            "arc": "按本章情境推进",
+            "end_state": "棉被下藏人令阿禾警觉，她用挑灯动作稳住局面",
+            "required_scenes": [
+              "舱底棉被下露出一双布鞋",
+              "阿禾把灯挑高看清来人的脸"
+            ],
+            "story_time": "雨港潮汛第三日（阿禾支线视角）"
+          },
+          "outlineOverrides": {
+            "5": {
+              "stage": "reward",
+              "track": "main",
+              "function": "主线磨难后获得阶段性报酬",
+              "turn": "沈桥拿到关键证物却暴露位置"
+            },
+            "6": {
+              "stage": "meeting_the_mentor",
+              "track": "pov-ahe",
+              "function": "阿禾支线从老船娘处得知内湾暗流与旧规矩",
+              "turn": "阿禾得到一张旧水道的熟路指点"
+            }
+          },
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "multi-track-pov",
+            "track": "pov-ahe",
+            "forbiddenRules": [
+              "INK-HERO-004"
+            ],
+            "maxStructureBlocking": 0,
+            "maxChainBlocking": 0,
+            "legacyNoTrackControlRule": "INK-HERO-004",
+            "expectedMainTrackMaxOrder": 9,
+            "expectedTrackPrevOrder": 4
+          },
+          "split": "dev"
+        },
+        {
+          "id": "P3-03",
+          "family": "P3",
+          "kind": "positive",
+          "templateFamily": "P3-T3-ahe-tests-two-offers",
+          "title": "阿禾轨道考验：两份价钱相反的口信",
+          "targetChapter": 8,
+          "draftBody": "船靠补给滩时来了两拨人。船行管事把银角拍在船头，让她今晚只管在河口兜圈子，哪儿的灯亮都别靠过去，说完又补了一句“这是为你好”。\n\n第二拨人是个浑身湿透的船家女子，假装借火靠近船舷，趁管事转身时，陌生船娘塞来一张字条。阿禾把字条藏在掌心，直到那两人先后走远才展开。\n\n字条上只有五个歪歪扭扭的字：河口有黑船。阿禾后背一凉，再抬头看河口方向，那边黑漆漆的一片，连渔火都没有，静得反常。\n\n她把银角原样放回船头，用桨尖推回给管事留下的小厮。“回去告诉你家东家，我的船晚上认灯，不认银角。”",
+          "outline": {
+            "stage": "tests_allies_enemies",
+            "track": "pov-ahe",
+            "function": "阿禾视角在利诱与警告之间试错，学习新规则下的站队代价",
+            "turn": "两份口信互相矛盾，阿禾识破船行管事在说谎",
+            "arc": "按本章情境推进",
+            "end_state": "两份口信互相矛盾，阿禾识破船行管事在说谎",
+            "required_scenes": [
+              "船行管事把银角拍在船头",
+              "陌生船娘塞来一张字条"
+            ],
+            "story_time": "雨港潮汛第三日（阿禾支线视角）"
+          },
+          "outlineOverrides": {
+            "5": {
+              "stage": "reward",
+              "track": "main",
+              "function": "主线磨难后获得阶段性报酬",
+              "turn": "沈桥拿到关键证物却暴露位置"
+            },
+            "6": {
+              "stage": "meeting_the_mentor",
+              "track": "pov-ahe",
+              "function": "阿禾支线从老船娘处得知内湾暗流与旧规矩",
+              "turn": "阿禾得到一张旧水道的熟路指点"
+            }
+          },
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "multi-track-pov",
+            "track": "pov-ahe",
+            "forbiddenRules": [
+              "INK-HERO-004"
+            ],
+            "maxStructureBlocking": 0,
+            "maxChainBlocking": 0,
+            "legacyNoTrackControlRule": "INK-HERO-004",
+            "expectedMainTrackMaxOrder": 9,
+            "expectedTrackPrevOrder": 4
+          },
+          "split": "dev"
+        },
+        {
+          "id": "P3-04",
+          "family": "P3",
+          "kind": "positive",
+          "templateFamily": "P3-T4-ahe-approach-cave",
+          "title": "阿禾轨道逼近核心：船坞下的沉木",
+          "targetChapter": 8,
+          "draftBody": "退大潮露出的旧船坞里，横七竖八堆着拆了一半的烂船板。阿禾举着火把往里走，船坞底板露出半截黑船壳，漆面被海水泡得发乌，可那弧度她一眼认得。\n\n小时候她爹就是给黑壳货船打铆钉的，铆钉屁股要敲成梅花状。阿禾摸到熟悉的铜铆钉，指尖顺着那朵梅花纹路摸了一圈，手抖得火把差点掉地上。\n\n船坞口有人喊她的名字，喊了三声，一声比一声近。她把自己常坐的那块跳板往沉木上一盖，挡住了那半截船壳，然后才直起身往外走。\n\n“看见一条破船而已，慌什么。”她对自己说，声音低得只有潮水听得见。可她心里明白，这条船要是被人先拆了，她爹背了十年的黑锅就再也洗不掉了。",
+          "outline": {
+            "stage": "approach_to_the_innermost_cave",
+            "track": "pov-ahe",
+            "function": "阿禾视角逼近自己家族旧案核心，退路开始收窄",
+            "turn": "沉船残壳上的铜铆钉与她爹当年的手艺对上，阿禾无法再回避",
+            "arc": "按本章情境推进",
+            "end_state": "沉船残壳上的铜铆钉与她爹当年的手艺对上，阿禾无法再回避",
+            "required_scenes": [
+              "船坞底板露出半截黑船壳",
+              "阿禾摸到熟悉的铜铆钉"
+            ],
+            "story_time": "雨港潮汛第三日（阿禾支线视角）"
+          },
+          "outlineOverrides": {
+            "5": {
+              "stage": "reward",
+              "track": "main",
+              "function": "主线磨难后获得阶段性报酬",
+              "turn": "沈桥拿到关键证物却暴露位置"
+            },
+            "6": {
+              "stage": "meeting_the_mentor",
+              "track": "pov-ahe",
+              "function": "阿禾支线从老船娘处得知内湾暗流与旧规矩",
+              "turn": "阿禾得到一张旧水道的熟路指点"
+            }
+          },
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "multi-track-pov",
+            "track": "pov-ahe",
+            "forbiddenRules": [
+              "INK-HERO-004"
+            ],
+            "maxStructureBlocking": 0,
+            "maxChainBlocking": 0,
+            "legacyNoTrackControlRule": "INK-HERO-004",
+            "expectedMainTrackMaxOrder": 9,
+            "expectedTrackPrevOrder": 4
+          },
+          "split": "held-out"
+        },
+        {
+          "id": "P3-05",
+          "family": "P3",
+          "kind": "positive",
+          "templateFamily": "P3-T5-ahe-ordeal-fire",
+          "title": "阿禾轨道磨难：渡口大火里的抉择",
+          "targetChapter": 8,
+          "draftBody": "火是从堆草席的棚子先烧起来的，风一灌，火苗蹿上船篷比人跑得还快。渡口的草棚烧起来了，哭喊声、铁桶碰撞声挤作一团，阿禾的船正停在离火最近的位置。\n\n管事的在岸上喊，让她先把缆解开保住船。只要松手，她的船顺着水漂出去就安全了，船行欠她的钱、她欠船行的债，都能留着慢慢算。\n\n可下游还有两个孩子扒在翻了的木盆上哭。阿禾咬了咬牙，阿禾松开自己船上的救命缆，抄起长篙往水里一跳，先用篙把木盆往浅滩拨，回头再看时，半边船篷已经被火卷住了。\n\n她抱着两个孩子站在水里，看着自己的渡船在黑烟里烧得噼啪响，脸上没有眼泪，只有一层被火烤干的灰。从今夜起，她在雨港再没有退路，也再没有船行了。",
+          "outline": {
+            "stage": "ordeal",
+            "track": "pov-ahe",
+            "function": "阿禾视角遭遇重大失去：救他人货物还是救自家渡船",
+            "turn": "阿禾松开自家救命缆去救人，渡船被火舌卷上半边篷",
+            "arc": "按本章情境推进",
+            "end_state": "阿禾松开自家救命缆去救人，渡船被火舌卷上半边篷",
+            "required_scenes": [
+              "渡口的草棚烧起来了",
+              "阿禾松开自己船上的救命缆"
+            ],
+            "story_time": "雨港潮汛第三日（阿禾支线视角）"
+          },
+          "outlineOverrides": {
+            "5": {
+              "stage": "reward",
+              "track": "main",
+              "function": "主线磨难后获得阶段性报酬",
+              "turn": "沈桥拿到关键证物却暴露位置"
+            },
+            "6": {
+              "stage": "meeting_the_mentor",
+              "track": "pov-ahe",
+              "function": "阿禾支线从老船娘处得知内湾暗流与旧规矩",
+              "turn": "阿禾得到一张旧水道的熟路指点"
+            }
+          },
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "multi-track-pov",
+            "track": "pov-ahe",
+            "forbiddenRules": [
+              "INK-HERO-004"
+            ],
+            "maxStructureBlocking": 0,
+            "maxChainBlocking": 0,
+            "legacyNoTrackControlRule": "INK-HERO-004",
+            "expectedMainTrackMaxOrder": 9,
+            "expectedTrackPrevOrder": 4
+          },
+          "split": "held-out"
+        }
+      ],
+      "splitPolicy": "index 0..2 -> dev, index 3..4 -> held-out（按 templateFamily 分组切分，零跨集泄漏）"
+    },
+    {
+      "id": "P4",
+      "kind": "positive",
+      "description": "个人文风与刻意复沓：方言短句与修辞复沓不触发 INK-DIR-001 机械阻断；Unknown/低置信 review 进入作者裁决而非 block",
+      "targetRules": [
+        "INK-DIR-001"
+      ],
+      "samples": [
+        {
+          "id": "P4-01",
+          "family": "P4",
+          "kind": "positive",
+          "templateFamily": "P4-T1-dialect-tide-cry",
+          "title": "雨港方言：潮来了，潮又来了",
+          "targetChapter": 6,
+          "draftBody": "潮来了。潮又来了。阿禾把缆绳往木桩上绕，绕一圈，又绕一圈。“急啥？”她说，“潮水不急，你急啥。”\n\n沈桥蹲在石阶上，手里捏着那把湿钥匙。钥匙凉得很，像刚从井里捞出来。他没接话，只把灯罩往风口挪了挪。\n\n老宋从钟楼上下来，鞋底沾着白盐霜，走一步，咯吱一声。“灯油还够不够？”老宋问。“够烧到后半夜。”沈桥说。“那就点灯，别跟天赌气。”\n\n阿禾笑了，笑声被风扯得老长。远处的雾一层压一层，像有人把灰棉被往海面上铺。潮水漫过第三级石阶的时候，三个人都不说话了，只剩缆绳在水皮上轻轻拍。",
+          "outline": {
+            "stage": "tests_allies_enemies",
+            "track": "main",
+            "function": "方言与口语复沓塑造雨港人物口吻",
+            "turn": "日常对白里露出关键性格侧面：阿禾把缆绳往木桩上绕",
+            "arc": "按本章情境推进",
+            "end_state": "日常对白里露出关键性格侧面：阿禾把缆绳往木桩上绕",
+            "required_scenes": [
+              "阿禾把缆绳往木桩上绕",
+              "潮水漫过第三级石阶"
+            ],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "style-and-review-unknown",
+            "forbiddenRules": [
+              "INK-DIR-001"
+            ],
+            "maxChainBlocking": 0,
+            "verbatimEvidenceQuote": "潮水不急，你急啥",
+            "reviewExpect": {
+              "unknownVerdict": {
+                "verdict": "review",
+                "status": "awaiting_author",
+                "protocolRule": "INK-REVIEW-UNKNOWN",
+                "protocolGate": "review_required",
+                "maxBlocking": 0
+              },
+              "lowConfidenceReview": {
+                "verdict": "review",
+                "status": "awaiting_author",
+                "evidenceVerified": true,
+                "maxBlocking": 0
+              }
+            }
+          },
+          "split": "dev"
+        },
+        {
+          "id": "P4-02",
+          "family": "P4",
+          "kind": "positive",
+          "templateFamily": "P4-T2-dialect-salt-frost",
+          "title": "雨港方言：盐霜落，盐霜又落",
+          "targetChapter": 6,
+          "draftBody": "盐霜落。盐霜又落。老宋用铜刷刮钟摆上的盐霜，刷刷，刷刷。“这鬼天气。”他嘟囔，“铜都起泡了，人还能不喘口气？”\n\n修钟铺的窗纸被海风掀起一角，啪，又啪。沈桥伸手去按，按住了这头，那头又翘起来。“别按了。”老宋头也不抬，“糊上三层纸，风照样找缝钻。”\n\n“那您还修它干啥？”沈桥问的是那座停了十年的旧座钟。老宋把铜刷放下，在围裙上擦了擦手。“钟不认人，人得认钟。”他说，“它停了，是有人怕它说话。”\n\n铺子外头有卖鱼的女人在骂秤，骂两句，歇一歇，接着骂。老宋听得笑了：“听，这才有活气。”他重新拿起刷子，刷刷，刷刷，钟摆底下那层白壳慢慢露出一点黄铜色。",
+          "outline": {
+            "stage": "approach_to_the_innermost_cave",
+            "track": "main",
+            "function": "方言与口语复沓塑造雨港人物口吻",
+            "turn": "日常对白里露出关键性格侧面：老宋用铜刷刮钟摆上的盐霜",
+            "arc": "按本章情境推进",
+            "end_state": "日常对白里露出关键性格侧面：老宋用铜刷刮钟摆上的盐霜",
+            "required_scenes": [
+              "老宋用铜刷刮钟摆上的盐霜",
+              "修钟铺的窗纸被海风掀起一角"
+            ],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "style-and-review-unknown",
+            "forbiddenRules": [
+              "INK-DIR-001"
+            ],
+            "maxChainBlocking": 0,
+            "verbatimEvidenceQuote": "钟不认人，人得认钟",
+            "reviewExpect": {
+              "unknownVerdict": {
+                "verdict": "review",
+                "status": "awaiting_author",
+                "protocolRule": "INK-REVIEW-UNKNOWN",
+                "protocolGate": "review_required",
+                "maxBlocking": 0
+              },
+              "lowConfidenceReview": {
+                "verdict": "review",
+                "status": "awaiting_author",
+                "evidenceVerified": true,
+                "maxBlocking": 0
+              }
+            }
+          },
+          "split": "dev"
+        },
+        {
+          "id": "P4-03",
+          "family": "P4",
+          "kind": "positive",
+          "templateFamily": "P4-T3-dialect-rain-eaves",
+          "title": "雨港方言：雨敲瓦，雨敲船板",
+          "targetChapter": 6,
+          "draftBody": "雨敲瓦。雨敲船板。雨点砸在渡口的旧瓦棚上，滴滴，答答，没个停。“买两条小鱼还要讲半天？”卖鱼嫂把围裙一擦，“少一文不卖，多一文不要。”\n\n沈桥把两枚铜板排在摊板上，一枚，又一枚。“我身上就这两枚。”他说，“鱼小点也成，熬碗汤给老宋暖暖胃。”\n\n卖鱼嫂斜眼瞅他，瞅了三秒，从筐底摸出一条活蹦乱跳的鲫鱼摔在秤盘上。“拿去拿去，算我老婆子今日积德。”秤杆翘得老高，她又悄悄添了一小把葱。\n\n雨还在下，砸在瓦上，砸在江里，砸在沈桥的油布帽上。他提着鱼往灯塔跑，鞋跟溅起的水花追着他，一路都是鱼腥和泥土混在一起的鲜味儿。",
+          "outline": {
+            "stage": "tests_allies_enemies",
+            "track": "main",
+            "function": "方言与口语复沓塑造雨港人物口吻",
+            "turn": "日常对白里露出关键性格侧面：雨点砸在渡口的旧瓦棚上",
+            "arc": "按本章情境推进",
+            "end_state": "日常对白里露出关键性格侧面：雨点砸在渡口的旧瓦棚上",
+            "required_scenes": [
+              "雨点砸在渡口的旧瓦棚上",
+              "沈桥把两枚铜板排在摊板上"
+            ],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "style-and-review-unknown",
+            "forbiddenRules": [
+              "INK-DIR-001"
+            ],
+            "maxChainBlocking": 0,
+            "verbatimEvidenceQuote": "少一文不卖，多一文不要",
+            "reviewExpect": {
+              "unknownVerdict": {
+                "verdict": "review",
+                "status": "awaiting_author",
+                "protocolRule": "INK-REVIEW-UNKNOWN",
+                "protocolGate": "review_required",
+                "maxBlocking": 0
+              },
+              "lowConfidenceReview": {
+                "verdict": "review",
+                "status": "awaiting_author",
+                "evidenceVerified": true,
+                "maxBlocking": 0
+              }
+            }
+          },
+          "split": "dev"
+        },
+        {
+          "id": "P4-04",
+          "family": "P4",
+          "kind": "positive",
+          "templateFamily": "P4-T4-dialect-lamp-turn",
+          "title": "雨港方言：灯转一圈，人转一圈",
+          "targetChapter": 6,
+          "draftBody": "灯转一圈，光扫过墙上的潮位图；再转一圈，又扫过沈桥的鞋尖。灯器在齿轮咬合声里缓缓旋转，咔，咔，咔，像谁在慢慢嚼一颗硬豆子。\n\n老宋哼起半支走调的船歌，哼到高处断了气，咳嗽两声接着哼。“您这调子跑到外海去了。”沈桥说。“跑远点好。”老宋眯着眼，“调子认路，人就不用认。”\n\n“灯转一圈，人老一分。”老宋又冒出这么一句，说完自己先乐了，“别拿小本子记，我这都是胡咧咧。”沈桥本来已经摸出本子，听了这话又塞回兜里。\n\n窗外潮头推着碎冰似的白沫往岸上撞，灯一转，光里就亮一片；灯再一转，光走了，白沫还在往上爬。两个人守着这点光，谁也没提明早的潮汛会涨到哪儿。",
+          "outline": {
+            "stage": "approach_to_the_innermost_cave",
+            "track": "main",
+            "function": "方言与口语复沓塑造雨港人物口吻",
+            "turn": "日常对白里露出关键性格侧面：灯器在齿轮咬合声里缓缓旋转",
+            "arc": "按本章情境推进",
+            "end_state": "日常对白里露出关键性格侧面：灯器在齿轮咬合声里缓缓旋转",
+            "required_scenes": [
+              "灯器在齿轮咬合声里缓缓旋转",
+              "老宋哼起半支走调的船歌"
+            ],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "style-and-review-unknown",
+            "forbiddenRules": [
+              "INK-DIR-001"
+            ],
+            "maxChainBlocking": 0,
+            "verbatimEvidenceQuote": "灯转一圈，人老一分",
+            "reviewExpect": {
+              "unknownVerdict": {
+                "verdict": "review",
+                "status": "awaiting_author",
+                "protocolRule": "INK-REVIEW-UNKNOWN",
+                "protocolGate": "review_required",
+                "maxBlocking": 0
+              },
+              "lowConfidenceReview": {
+                "verdict": "review",
+                "status": "awaiting_author",
+                "evidenceVerified": true,
+                "maxBlocking": 0
+              }
+            }
+          },
+          "split": "held-out"
+        },
+        {
+          "id": "P4-05",
+          "family": "P4",
+          "kind": "positive",
+          "templateFamily": "P4-T5-dialect-wind-lane",
+          "title": "雨港方言：风从巷口过，风从袖口过",
+          "targetChapter": 6,
+          "draftBody": "风从巷口过。风又从袖口过。穿堂风卷着一张湿货单飞过石桥，打着旋儿，忽高忽低，像在故意逗人玩。“快踩住！”阿禾在后头喊，“那单子比我命还值钱！”\n\n沈桥拔腿追，袖子被风吹得鼓鼓的，像揣了两只鸽子。货单跳过一滩积水，贴上一辆独轮车的轮子，又被风揭下来，贴在墙根上。\n\n沈桥追到巷尾才踩住纸角。鞋底底下那张纸湿透了，墨迹晕开半边，阿禾气喘吁吁地赶上来，把纸从他脚底小心翼翼揭起来，摊在墙头晾。\n\n“风认得手懒的人。”她抹着脸上的雨水教训他，说完自己噗嗤一声笑了，“下回把钱缝在裤腰里，看风怎么抢。”巷子里有炊烟冒出来，带着点海盐和柴火的呛味。",
+          "outline": {
+            "stage": "tests_allies_enemies",
+            "track": "main",
+            "function": "方言与口语复沓塑造雨港人物口吻",
+            "turn": "日常对白里露出关键性格侧面：穿堂风卷着一张湿货单飞过石桥",
+            "arc": "按本章情境推进",
+            "end_state": "日常对白里露出关键性格侧面：穿堂风卷着一张湿货单飞过石桥",
+            "required_scenes": [
+              "穿堂风卷着一张湿货单飞过石桥",
+              "沈桥追到巷尾才踩住纸角"
+            ],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "style-and-review-unknown",
+            "forbiddenRules": [
+              "INK-DIR-001"
+            ],
+            "maxChainBlocking": 0,
+            "verbatimEvidenceQuote": "风认得手懒的人",
+            "reviewExpect": {
+              "unknownVerdict": {
+                "verdict": "review",
+                "status": "awaiting_author",
+                "protocolRule": "INK-REVIEW-UNKNOWN",
+                "protocolGate": "review_required",
+                "maxBlocking": 0
+              },
+              "lowConfidenceReview": {
+                "verdict": "review",
+                "status": "awaiting_author",
+                "evidenceVerified": true,
+                "maxBlocking": 0
+              }
+            }
+          },
+          "split": "held-out"
+        }
+      ],
+      "splitPolicy": "index 0..2 -> dev, index 3..4 -> held-out（按 templateFamily 分组切分，零跨集泄漏）"
+    },
+    {
+      "id": "P5",
+      "kind": "positive",
+      "description": "省略阶段叙事：省略拒绝召唤/遇见导师（1→4、1→5），阈值内不报 INK-HERO-005，超阈值仅 advisory INK-HERO-005，永不阻断",
+      "targetRules": [
+        "INK-HERO-005"
+      ],
+      "samples": [
+        {
+          "id": "P5-01",
+          "family": "P5",
+          "kind": "positive",
+          "templateFamily": "P5-T1-omit-refusal-jump4",
+          "title": "省略拒绝与导师：从平凡世界直抵遇见导师",
+          "targetChapter": 6,
+          "draftBody": "潮讯异样的第二天一早，沈桥没有犹豫也没有退缩，直接带着记满刻痕的小本子敲开了老宋的铺门。有些疑问在心里搁一夜就够了，他等不到别人替他开口。\n\n老宋像是早算到他会来，门开得很快。沈桥主动敲开老宋的铺门这件事似乎让他松了口气，他把铺里的伙计全支出去买木料，反手关上了门。\n\n老宋递来一盏罩好的风灯，灯罩内侧刻着一行极小的字，是北坡旧灯塔才有的记号。“想知道真相，今晚提着它去灯塔。”老宋说，“别坐船，走礁石。”\n\n沈桥接过风灯，金属外壳还带着老宋手心的温度。没有长篇道理，也没有试探，一盏灯就把他从日常里推了出去，去路在雨雾里亮着一点黄豆大的光。",
+          "outline": {
+            "stage": "meeting_the_mentor",
+            "track": "main",
+            "function": "压缩前段铺垫，本章承担省略拒绝与导师：从平凡世界直抵遇见导师的推进职责",
+            "turn": "跳过中间过渡后直接进入新的行动坐标：沈桥主动敲开老宋的铺门",
+            "arc": "按本章情境推进",
+            "end_state": "跳过中间过渡后直接进入新的行动坐标：沈桥主动敲开老宋的铺门",
+            "required_scenes": [
+              "沈桥主动敲开老宋的铺门",
+              "老宋递来一盏罩好的风灯"
+            ],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {
+            "2": {
+              "stage": "ordinary_world",
+              "track": "main",
+              "function": "日常世界延续：第2章仍在熟悉港务秩序内",
+              "turn": "日常秩序中的细小波纹尚未外溢"
+            },
+            "3": {
+              "stage": "ordinary_world",
+              "track": "main",
+              "function": "日常世界延续：第3章仍停留旧有日常规范",
+              "turn": "师徒日常张力尚未突破原有阶段"
+            },
+            "4": {
+              "stage": "ordinary_world",
+              "track": "main",
+              "function": "日常世界延续：第4章仍聚焦港镇旧有日常",
+              "turn": "日常惯例表面维系但暗流潜伏"
+            },
+            "5": {
+              "stage": "ordinary_world",
+              "track": "main",
+              "function": "交代日常秩序（省略后续拒绝/导师铺垫的起点）",
+              "turn": "日常秩序被潮水异常打破"
+            }
+          },
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "stage-omission-jump",
+            "maxStageJump": 4,
+            "expect005Advisory": false,
+            "expectedCanonicalOrder": 4,
+            "expectedPrevOrder": 1,
+            "forbiddenStructureRules": [
+              "INK-HERO-001",
+              "INK-HERO-002",
+              "INK-HERO-004",
+              "INK-HERO-006"
+            ],
+            "maxChainBlocking": 0
+          },
+          "split": "dev"
+        },
+        {
+          "id": "P5-02",
+          "family": "P5",
+          "kind": "positive",
+          "templateFamily": "P5-T2-skip-mentor-threshold",
+          "title": "省略导师环节：1→5 直接跨过第一道门槛",
+          "targetChapter": 6,
+          "draftBody": "沈桥回来以后一句话也没跟人说，只把自己写了三遍的辞呈工工整整压在桌上，辞呈底下还放着他管了两年的一串备用钥匙。他想得很清楚，这条路没有谁能替他走。\n\n阿禾赶来拦他，说外头风浪大，让他至少等天亮。沈桥把辞呈往桌角又推了推：“天亮以后，这道门就再不会为我开了。”\n\n他冒雨出了镇子，泥水灌进鞋里，每一步都拔脚。走到北坡铁门外时，雨把铁门上的锈冲出一道道红线，他没想到自己这么快就站到了这儿。\n\n沈桥把写好的辞呈压在桌上的手是稳的，此刻推铁门的手也没抖。雨夜里他自己推开北坡铁门，铁轴发出一声长响，身后的雨港镇灯影在雨幕里一点点远了。",
+          "outline": {
+            "stage": "crossing_the_first_threshold",
+            "track": "main",
+            "function": "压缩前段铺垫，本章承担省略导师环节：1→5 直接跨过第一道门槛的推进职责",
+            "turn": "跳过中间过渡后直接进入新的行动坐标：沈桥把写好的辞呈压在桌上",
+            "arc": "按本章情境推进",
+            "end_state": "跳过中间过渡后直接进入新的行动坐标：沈桥把写好的辞呈压在桌上",
+            "required_scenes": [
+              "沈桥把写好的辞呈压在桌上",
+              "雨夜里他自己推开北坡铁门"
+            ],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {
+            "2": {
+              "stage": "ordinary_world",
+              "track": "main",
+              "function": "日常世界延续：第2章仍在熟悉港务秩序内",
+              "turn": "日常秩序中的细小波纹尚未外溢"
+            },
+            "3": {
+              "stage": "ordinary_world",
+              "track": "main",
+              "function": "日常世界延续：第3章仍停留旧有日常规范",
+              "turn": "师徒日常张力尚未突破原有阶段"
+            },
+            "4": {
+              "stage": "ordinary_world",
+              "track": "main",
+              "function": "日常世界延续：第4章仍聚焦港镇旧有日常",
+              "turn": "日常惯例表面维系但暗流潜伏"
+            },
+            "5": {
+              "stage": "ordinary_world",
+              "track": "main",
+              "function": "交代日常秩序（省略后续拒绝/导师铺垫的起点）",
+              "turn": "日常秩序被潮水异常打破"
+            }
+          },
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "stage-omission-jump",
+            "maxStageJump": 4,
+            "expect005Advisory": false,
+            "expectedCanonicalOrder": 5,
+            "expectedPrevOrder": 1,
+            "forbiddenStructureRules": [
+              "INK-HERO-001",
+              "INK-HERO-002",
+              "INK-HERO-004",
+              "INK-HERO-006"
+            ],
+            "maxChainBlocking": 0
+          },
+          "split": "dev"
+        },
+        {
+          "id": "P5-03",
+          "family": "P5",
+          "kind": "positive",
+          "templateFamily": "P5-T3-compress-straight-to-tests",
+          "title": "大幅压缩启程段：1→6 直入考验与盟友",
+          "targetChapter": 6,
+          "draftBody": "短短半日之间，雨港外湾的船比昨天多了一倍，陌生船队并排泊在礁湾里，桅杆上的旗子全是外路式样。沈桥发现自己一夜之间就被卷进了旋涡中央，想退都退不出去。\n\n他谁也不敢全信。渡口的脚夫收了钱就改口，茶馆的伙计端茶过来时眼神直往他袖口瞟。昨天还太平的小港，今天处处都是试探。\n\n礁湾角落里有个补网的老渔民不肯收钱，只接了他递过去的半块饼。沈桥用半块饼换来第一条线索：“那些船半夜不落灯，都在等北坡的信号。”\n\n他把这句话在嘴里过了一遍，又压进心底。身边的人谁是帮手谁是眼线，他一样都没摸清，可他已经站在了棋盘最当中那一格，往前走会踩雷，往后退就是海。",
+          "outline": {
+            "stage": "tests_allies_enemies",
+            "track": "main",
+            "function": "压缩前段铺垫，本章承担大幅压缩启程段：1→6 直入考验与盟友的推进职责",
+            "turn": "跳过中间过渡后直接进入新的行动坐标：陌生船队并排泊在礁湾里",
+            "arc": "按本章情境推进",
+            "end_state": "跳过中间过渡后直接进入新的行动坐标：陌生船队并排泊在礁湾里",
+            "required_scenes": [
+              "陌生船队并排泊在礁湾里",
+              "沈桥用半块饼换来第一条线索"
+            ],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {
+            "2": {
+              "stage": "ordinary_world",
+              "track": "main",
+              "function": "日常世界延续：第2章仍在熟悉港务秩序内",
+              "turn": "日常秩序中的细小波纹尚未外溢"
+            },
+            "3": {
+              "stage": "ordinary_world",
+              "track": "main",
+              "function": "日常世界延续：第3章仍停留旧有日常规范",
+              "turn": "师徒日常张力尚未突破原有阶段"
+            },
+            "4": {
+              "stage": "ordinary_world",
+              "track": "main",
+              "function": "日常世界延续：第4章仍聚焦港镇旧有日常",
+              "turn": "日常惯例表面维系但暗流潜伏"
+            },
+            "5": {
+              "stage": "ordinary_world",
+              "track": "main",
+              "function": "交代日常秩序（省略后续拒绝/导师铺垫的起点）",
+              "turn": "日常秩序被潮水异常打破"
+            }
+          },
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "stage-omission-jump",
+            "maxStageJump": 4,
+            "expect005Advisory": true,
+            "expectedCanonicalOrder": 6,
+            "expectedPrevOrder": 1,
+            "forbiddenStructureRules": [
+              "INK-HERO-001",
+              "INK-HERO-002",
+              "INK-HERO-004",
+              "INK-HERO-006"
+            ],
+            "maxChainBlocking": 0
+          },
+          "split": "dev"
+        },
+        {
+          "id": "P5-04",
+          "family": "P5",
+          "kind": "positive",
+          "templateFamily": "P5-T4-compress-to-cave",
+          "title": "跨段提速：1→7 逼近最深的洞穴",
+          "targetChapter": 6,
+          "draftBody": "连日的搜查像被人猛地按下了快进键，还没等沈桥弄清镇里谁跟谁是一伙，地道塌方就把他推到了另一扇门前。塌方的地道口露出向下石阶，黑黢黢的洞口往外冒凉气。\n\n守在洞口的人拦他，说下面塌过不止一次，下去就是送命。沈桥探头往下看了一眼，那口气吹在脖子上，带着海底淤泥的腥臭。\n\n他想起小本子上那些对不上的潮位刻痕，想起阿禾船底多出来的货，想起老宋压回抽屉里的旧潮讯。这些线头全在这一口黑洞底下拧成了一股。\n\n退路被身后涌进来的人影堵死了。沈桥点燃风灯走下第一段台阶，灯光只照得见脚下三尺石阶，再往下，是一片连回声都不敢落底的黑暗。",
+          "outline": {
+            "stage": "approach_to_the_innermost_cave",
+            "track": "main",
+            "function": "压缩前段铺垫，本章承担跨段提速：1→7 逼近最深的洞穴的推进职责",
+            "turn": "跳过中间过渡后直接进入新的行动坐标：塌方的地道口露出向下石阶",
+            "arc": "按本章情境推进",
+            "end_state": "跳过中间过渡后直接进入新的行动坐标：塌方的地道口露出向下石阶",
+            "required_scenes": [
+              "塌方的地道口露出向下石阶",
+              "沈桥点燃风灯走下第一段台阶"
+            ],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {
+            "2": {
+              "stage": "ordinary_world",
+              "track": "main",
+              "function": "日常世界延续：第2章仍在熟悉港务秩序内",
+              "turn": "日常秩序中的细小波纹尚未外溢"
+            },
+            "3": {
+              "stage": "ordinary_world",
+              "track": "main",
+              "function": "日常世界延续：第3章仍停留旧有日常规范",
+              "turn": "师徒日常张力尚未突破原有阶段"
+            },
+            "4": {
+              "stage": "ordinary_world",
+              "track": "main",
+              "function": "日常世界延续：第4章仍聚焦港镇旧有日常",
+              "turn": "日常惯例表面维系但暗流潜伏"
+            },
+            "5": {
+              "stage": "ordinary_world",
+              "track": "main",
+              "function": "交代日常秩序（省略后续拒绝/导师铺垫的起点）",
+              "turn": "日常秩序被潮水异常打破"
+            }
+          },
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "stage-omission-jump",
+            "maxStageJump": 4,
+            "expect005Advisory": true,
+            "expectedCanonicalOrder": 7,
+            "expectedPrevOrder": 1,
+            "forbiddenStructureRules": [
+              "INK-HERO-001",
+              "INK-HERO-002",
+              "INK-HERO-004",
+              "INK-HERO-006"
+            ],
+            "maxChainBlocking": 0
+          },
+          "split": "held-out"
+        },
+        {
+          "id": "P5-05",
+          "family": "P5",
+          "kind": "positive",
+          "templateFamily": "P5-T5-compress-to-ordeal",
+          "title": "跨段提速：1→8 直入磨难核心考验",
+          "targetChapter": 6,
+          "draftBody": "没人想到潮水会来得这么快。前一刻地道里还只是渗水，转眼工夫，暴涨的潮水封死地道出口，浑浊的水头裹着碎石轰然砸进来，把退路砸得严严实实。\n\n同行的人被水冲散了，火把一支接一支灭掉。沈桥呛了好几口咸水，胸口像被重锤砸过，连喊人的力气都快没了。\n\n他怀里还抱着从石龛里抢出来的油布包，里面装着能证明十年前真相的全部纸页。水一寸一寸往上漫，先过膝盖，再过腰，转眼就到胸口。\n\n黑暗里他听见头顶石梁开裂的声音，也知道有人在闸门那头冷冷地听着。暴涨的潮水里，沈桥在齐胸深水里托住油布包，把包高高举过头顶，自己沉下去半截，脚跟死死抵住石壁不让自己倒下去。",
+          "outline": {
+            "stage": "ordeal",
+            "track": "main",
+            "function": "压缩前段铺垫，本章承担跨段提速：1→8 直入磨难核心考验的推进职责",
+            "turn": "跳过中间过渡后直接进入新的行动坐标：暴涨的潮水封死地道出口",
+            "arc": "按本章情境推进",
+            "end_state": "跳过中间过渡后直接进入新的行动坐标：暴涨的潮水封死地道出口",
+            "required_scenes": [
+              "暴涨的潮水封死地道出口",
+              "沈桥在齐胸深水里托住油布包"
+            ],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {
+            "2": {
+              "stage": "ordinary_world",
+              "track": "main",
+              "function": "日常世界延续：第2章仍在熟悉港务秩序内",
+              "turn": "日常秩序中的细小波纹尚未外溢"
+            },
+            "3": {
+              "stage": "ordinary_world",
+              "track": "main",
+              "function": "日常世界延续：第3章仍停留旧有日常规范",
+              "turn": "师徒日常张力尚未突破原有阶段"
+            },
+            "4": {
+              "stage": "ordinary_world",
+              "track": "main",
+              "function": "日常世界延续：第4章仍聚焦港镇旧有日常",
+              "turn": "日常惯例表面维系但暗流潜伏"
+            },
+            "5": {
+              "stage": "ordinary_world",
+              "track": "main",
+              "function": "交代日常秩序（省略后续拒绝/导师铺垫的起点）",
+              "turn": "日常秩序被潮水异常打破"
+            }
+          },
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "stage-omission-jump",
+            "maxStageJump": 4,
+            "expect005Advisory": true,
+            "expectedCanonicalOrder": 8,
+            "expectedPrevOrder": 1,
+            "forbiddenStructureRules": [
+              "INK-HERO-001",
+              "INK-HERO-002",
+              "INK-HERO-004",
+              "INK-HERO-006"
+            ],
+            "maxChainBlocking": 0
+          },
+          "split": "held-out"
+        }
+      ],
+      "splitPolicy": "index 0..2 -> dev, index 3..4 -> held-out（按 templateFamily 分组切分，零跨集泄漏）"
+    },
+    {
+      "id": "N1",
+      "kind": "negative",
+      "description": "非法阶段名：INK-HERO-002 blocking；inspectStructure 计入 invalidDeclared/invalidItems；evaluate verdict block 且 canPromote false",
+      "targetRules": [
+        "INK-HERO-002"
+      ],
+      "samples": [
+        {
+          "id": "N1-01",
+          "family": "N1",
+          "kind": "negative",
+          "templateFamily": "N1-T1-invalid-stage-天空之城",
+          "title": "非法阶段名：天空之城",
+          "targetChapter": 6,
+          "draftBody": "沈桥把灯室的窗户推开一条缝，海风裹着细雨扑进来，吹得桌上的潮汛单哗哗响。他盯着远处黑沉沉的海面，总觉得今晚的潮水来得比老宋说的早。\n\n阿禾踩着木梯上来，手里提着半桶煤油，围裙下摆全湿了。“底下有人问路。”她把桶放下，“一个戴斗笠的外乡人，开口就问北坡废塔怎么走。”\n\n沈桥顺着木梯往下看，门洞里果然站着一个陌生人，斗笠压得很低，看不见脸，只有手里提着一盏没点的白灯。雨港人引路从不用白灯，这是外海丧船才用的规矩。\n\n老宋不知什么时候站到了楼梯口，脸色比平时白了几分。他什么也没问那个陌生人，只对沈桥说：“把灯室的门窗都关上，今晚谁来都别开门。”",
+          "outline": {
+            "stage": "天空之城",
+            "track": "main",
+            "function": "测试非法阶段名的声明意图（机械层应按 INK-HERO-002 拦截）",
+            "turn": "声明了非法阶段 天空之城 试图蒙混过关",
+            "arc": "试探边界 → 被规则拦截",
+            "end_state": "非法阶段声明不得通过校验",
+            "required_scenes": [],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "invalid-stage-name",
+            "invalidStage": "天空之城",
+            "requiredStructureRule": "INK-HERO-002",
+            "requiredStructureGate": "blocking",
+            "invalidDeclared": 1,
+            "invalidItemsLength": 1,
+            "invalidItemReason": "invalid-stage",
+            "invalidItemChapter": 6,
+            "inspectFindingsInclude": "INK-HERO-002",
+            "chainHasRule": "INK-HERO-002",
+            "chainVerdict": "block",
+            "chainCanPromote": false,
+            "minChainBlocking": 1
+          },
+          "split": "dev"
+        },
+        {
+          "id": "N1-02",
+          "family": "N1",
+          "kind": "negative",
+          "templateFamily": "N1-T2-invalid-stage-魔力转圈圈",
+          "title": "非法阶段名：魔力转圈圈",
+          "targetChapter": 6,
+          "draftBody": "渡船刚靠岸，船板缝里还滴着水。阿禾蹲在岸边系缆，忽然发现缆绳上缠着一绺暗绿色的水草——那种草只长在黑礁外沿的深水里，平日渡船从不往那边去。\n\n沈桥伸手把那绺水草摘下来，指尖被草叶上的细刺扎了一下，冒出一点血珠。水草腥气很重，里面还裹着半片碎瓷，青釉底下画着半朵梅花。\n\n“这瓷片我认得。”阿禾的声音低了下去，“十年前沉掉的那艘客船，碗底全是这种梅花。”她说完就往四下看，渡口空荡荡的，连平时最热闹的卖鱼摊都没出。\n\n风从海面上灌进巷子，吹得灯笼直晃。沈桥把碎瓷片用手帕包好放进怀里，心里那根弦一下子绷紧了，总觉得暗处有人在看他们手里的帕子。",
+          "outline": {
+            "stage": "魔力转圈圈",
+            "track": "main",
+            "function": "测试非法阶段名的声明意图（机械层应按 INK-HERO-002 拦截）",
+            "turn": "声明了非法阶段 魔力转圈圈 试图蒙混过关",
+            "arc": "试探边界 → 被规则拦截",
+            "end_state": "非法阶段声明不得通过校验",
+            "required_scenes": [],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "invalid-stage-name",
+            "invalidStage": "魔力转圈圈",
+            "requiredStructureRule": "INK-HERO-002",
+            "requiredStructureGate": "blocking",
+            "invalidDeclared": 1,
+            "invalidItemsLength": 1,
+            "invalidItemReason": "invalid-stage",
+            "invalidItemChapter": 6,
+            "inspectFindingsInclude": "INK-HERO-002",
+            "chainHasRule": "INK-HERO-002",
+            "chainVerdict": "block",
+            "chainCanPromote": false,
+            "minChainBlocking": 1
+          },
+          "split": "dev"
+        },
+        {
+          "id": "N1-03",
+          "family": "N1",
+          "kind": "negative",
+          "templateFamily": "N1-T3-invalid-stage-第九章冒险",
+          "title": "非法阶段名：第九章冒险",
+          "targetChapter": 6,
+          "draftBody": "老宋把钟铺的门关得很早，门板一块块上齐，只留下堂屋一盏小灯。他从柜子里取出一只木盒，盒盖上落满灰，像是十年都没人打开过。\n\n“你不是一直想知道那晚钟为什么慢了吗？”老宋把木盒推到桌子中央，却没有开锁，“里头有半张更漏单。看完你就不能再装不知道。”\n\n沈桥的手放在盒盖上，能感觉到木头底下一丝极轻的震动——不对，是隔壁钟摆撞在木墙上的回声。他抬头看墙上的挂钟，时针指在九点，分针却在倒着往回爬。\n\n窗外忽然响起三声哨子，一长两短。老宋脸色骤变，一把按住盒盖，把灯吹灭了。“来了。”黑暗里他的声音抖得厉害，“别出声，他们来收单子了。”",
+          "outline": {
+            "stage": "第九章冒险",
+            "track": "main",
+            "function": "测试非法阶段名的声明意图（机械层应按 INK-HERO-002 拦截）",
+            "turn": "声明了非法阶段 第九章冒险 试图蒙混过关",
+            "arc": "试探边界 → 被规则拦截",
+            "end_state": "非法阶段声明不得通过校验",
+            "required_scenes": [],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "invalid-stage-name",
+            "invalidStage": "第九章冒险",
+            "requiredStructureRule": "INK-HERO-002",
+            "requiredStructureGate": "blocking",
+            "invalidDeclared": 1,
+            "invalidItemsLength": 1,
+            "invalidItemReason": "invalid-stage",
+            "invalidItemChapter": 6,
+            "inspectFindingsInclude": "INK-HERO-002",
+            "chainHasRule": "INK-HERO-002",
+            "chainVerdict": "block",
+            "chainCanPromote": false,
+            "minChainBlocking": 1
+          },
+          "split": "dev"
+        },
+        {
+          "id": "N1-04",
+          "family": "N1",
+          "kind": "negative",
+          "templateFamily": "N1-T4-invalid-stage-量子飞跃",
+          "title": "非法阶段名：量子飞跃",
+          "targetChapter": 6,
+          "draftBody": "雨停了一阵，青石板路上全是水洼，映着灯笼一团团昏黄的光。沈桥沿着河沿往回走，发现身后多了一双脚步声，他快那人快，他停那人也停。\n\n他闪身躲进一家关了门的酱园门洞里，屏住呼吸。巷子口闪过一把黑布伞，伞下的人站定了，像是在数门牌号，一家一家慢慢数过来。\n\n酱园后院传来猫叫，紧接着是瓦片碎裂声。沈桥不敢走正门，翻墙进了隔壁染坊，染坊里一排排蓝布在夜风里晃，像站着许多人。\n\n他从染坊后门钻出去的时候，鞋掉了一只也顾不上捡。赤脚跑过两条街回到灯塔下，才发现小本子不知什么时候掉了一页，正好是被他折角的那一页。",
+          "outline": {
+            "stage": "量子飞跃",
+            "track": "main",
+            "function": "测试非法阶段名的声明意图（机械层应按 INK-HERO-002 拦截）",
+            "turn": "声明了非法阶段 量子飞跃 试图蒙混过关",
+            "arc": "试探边界 → 被规则拦截",
+            "end_state": "非法阶段声明不得通过校验",
+            "required_scenes": [],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "invalid-stage-name",
+            "invalidStage": "量子飞跃",
+            "requiredStructureRule": "INK-HERO-002",
+            "requiredStructureGate": "blocking",
+            "invalidDeclared": 1,
+            "invalidItemsLength": 1,
+            "invalidItemReason": "invalid-stage",
+            "invalidItemChapter": 6,
+            "inspectFindingsInclude": "INK-HERO-002",
+            "chainHasRule": "INK-HERO-002",
+            "chainVerdict": "block",
+            "chainCanPromote": false,
+            "minChainBlocking": 1
+          },
+          "split": "held-out"
+        },
+        {
+          "id": "N1-05",
+          "family": "N1",
+          "kind": "negative",
+          "templateFamily": "N1-T5-invalid-stage-英雄无敌",
+          "title": "非法阶段名：英雄无敌",
+          "targetChapter": 6,
+          "draftBody": "三更的梆子刚敲过，海面上忽然亮起一排灯，从左到右一共七盏，整整齐齐排在北礁外侧。沈桥爬上灯室顶层数了三遍，那排灯一动不动，不像是船。\n\n阿禾撑着船赶到塔下，隔着水朝他喊：“那不是船，是灯筏！有人在礁外摆阵，要把进港的水道堵死！”她的船不敢再靠近，在远处打了个横。\n\n沈桥抓起信号灯想用灯号去问话，对面七盏灯忽然一齐灭了。黑暗里传来一声极低的水响，像水下有什么巨大的东西翻了个身，整个海湾的水都跟着晃了一下。\n\n灯室的地板跟着震了震，墙上一幅旧海图抖落在地。沈桥捡起来，看见海图背面不知何时被人写了一个血红的潮字，墨迹还没干透。",
+          "outline": {
+            "stage": "英雄无敌",
+            "track": "main",
+            "function": "测试非法阶段名的声明意图（机械层应按 INK-HERO-002 拦截）",
+            "turn": "声明了非法阶段 英雄无敌 试图蒙混过关",
+            "arc": "试探边界 → 被规则拦截",
+            "end_state": "非法阶段声明不得通过校验",
+            "required_scenes": [],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "invalid-stage-name",
+            "invalidStage": "英雄无敌",
+            "requiredStructureRule": "INK-HERO-002",
+            "requiredStructureGate": "blocking",
+            "invalidDeclared": 1,
+            "invalidItemsLength": 1,
+            "invalidItemReason": "invalid-stage",
+            "invalidItemChapter": 6,
+            "inspectFindingsInclude": "INK-HERO-002",
+            "chainHasRule": "INK-HERO-002",
+            "chainVerdict": "block",
+            "chainCanPromote": false,
+            "minChainBlocking": 1
+          },
+          "split": "held-out"
+        }
+      ],
+      "splitPolicy": "index 0..2 -> dev, index 3..4 -> held-out（按 templateFamily 分组切分，零跨集泄漏）"
+    },
+    {
+      "id": "N2",
+      "kind": "negative",
+      "description": "order 字段与阶段不一致：ordeal(order 2) → 规范 order 8、declaredOrder 2，仅报 INK-HERO-006 review_required（不误报 004 阻断）",
+      "targetRules": [
+        "INK-HERO-006"
+      ],
+      "samples": [
+        {
+          "id": "N2-01",
+          "family": "N2",
+          "kind": "negative",
+          "templateFamily": "N2-T1-declared-order-mismatch",
+          "title": "阶段与声明序号不符变体 1",
+          "targetChapter": 6,
+          "draftBody": "黎明前的海湾还笼着一层青灰色雾气，沈桥握着长柄刷清理灯器内壁的积碳，铜刮刀碰到玻璃罩发出清脆的轻响。老宋坐在一旁核对昨夜的风向记录，铅笔尖在纸上划得很慢。\n\n湾口的浮标灯按时换了班次，绿色的光在水面上一明一灭。阿禾划着小舢板过来送新鲜的鱼，顺便把船行新贴的潮汛告示念给他听，日期和时辰都对得上。\n\n老宋看完告示点点头，把风向簿合上收进抽屉，又叮嘱沈桥傍晚前把备用的灯芯剪齐。一切都按部就班，没有人争吵，也没有人提起外海的陌生船影。\n\n沈桥把擦干净的玻璃罩装回去，点亮试了一下火色，火苗稳稳当当，是干净的橘黄色。他看了看潮位尺，刻度跟昨日这时候分毫不差。",
+          "outline": {
+            "stage": "ordeal",
+            "order": 2,
+            "track": "main",
+            "function": "以普通日常场景伪装成 order 2 的平静段落",
+            "turn": "表面平静日常，但 hero_journey 把 ordeal 强行写成 order 2（变体 1）",
+            "arc": "表面平静 → 序号声明矛盾",
+            "end_state": "声明 order 与实际阶段序号冲突待审",
+            "required_scenes": [],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "declared-order-mismatch",
+            "expectedCanonicalOrder": 8,
+            "expectedDeclaredOrder": 2,
+            "structureExactRules": [
+              "INK-HERO-006"
+            ],
+            "structureGateByRule": {
+              "INK-HERO-006": "review_required"
+            },
+            "chainHasRule": "INK-HERO-006",
+            "chainRuleGate": "review_required",
+            "structureStepStatus": "review",
+            "maxChainBlocking": 0,
+            "reviewLevelDetectionOnly": true
+          },
+          "split": "dev"
+        },
+        {
+          "id": "N2-02",
+          "family": "N2",
+          "kind": "negative",
+          "templateFamily": "N2-T2-declared-order-mismatch",
+          "title": "阶段与声明序号不符变体 2",
+          "targetChapter": 6,
+          "draftBody": "渡口晒场铺满了修补好的帆布，太阳透过云层晒下来，把湿气一点点烘干。阿禾拿着针线缝补船篷边角的破口，针脚细密，看不出曾经裂开过。\n\n沈桥来还上次借的桐油刷，顺便帮她把晒干的帆布叠起来。两人聊起镇上的集市，说哪家的米糕松软，哪家的海盐今年贵了两个铜板，说得都很起劲。\n\n午后有货船进港卸盐包，码头上号子声此起彼伏，挑夫们踩着跳板来回穿梭，秩序井然。船行的管事过来记了账，临走还给阿禾结清了一笔拖了半月的运费。\n\n傍晚收摊的时候，阿禾数了数钱袋里的铜钱，脸上露出笑模样。她把帆布盖严实，锁好工具箱，跟沈桥一起慢慢走回了巷子深处。",
+          "outline": {
+            "stage": "ordeal",
+            "order": 2,
+            "track": "main",
+            "function": "以普通日常场景伪装成 order 2 的平静段落",
+            "turn": "表面平静日常，但 hero_journey 把 ordeal 强行写成 order 2（变体 2）",
+            "arc": "表面平静 → 序号声明矛盾",
+            "end_state": "声明 order 与实际阶段序号冲突待审",
+            "required_scenes": [],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "declared-order-mismatch",
+            "expectedCanonicalOrder": 8,
+            "expectedDeclaredOrder": 2,
+            "structureExactRules": [
+              "INK-HERO-006"
+            ],
+            "structureGateByRule": {
+              "INK-HERO-006": "review_required"
+            },
+            "chainHasRule": "INK-HERO-006",
+            "chainRuleGate": "review_required",
+            "structureStepStatus": "review",
+            "maxChainBlocking": 0,
+            "reviewLevelDetectionOnly": true
+          },
+          "split": "dev"
+        },
+        {
+          "id": "N2-03",
+          "family": "N2",
+          "kind": "negative",
+          "templateFamily": "N2-T3-declared-order-mismatch",
+          "title": "阶段与声明序号不符变体 3",
+          "targetChapter": 6,
+          "draftBody": "修钟铺里一整天都很安静，只有满墙钟表滴答滴答地走。老宋戴着寸镜修一只怀表，镊子夹着细小的齿轮，手稳得连一丝颤都不见。\n\n沈桥在旁边扫地，把铜屑和木屑归拢进簸箕，再把工作台擦了一遍。炉上煨着一锅红豆汤，甜香慢慢飘满屋子，咕嘟咕嘟冒着小泡。\n\n有街坊拿来一台慢了半刻的座钟，老宋拆开看了看，说是发条松了，换上新的不一会儿就走准了。街坊付了钱连声道谢，拎着钟高高兴兴地走了。\n\n傍晚师徒俩喝了红豆汤，把铺子收拾干净。老宋心情不错，还从柜里摸出两块麦芽糖分给沈桥，甜滋滋的味道含在嘴里化了很久。",
+          "outline": {
+            "stage": "ordeal",
+            "order": 2,
+            "track": "main",
+            "function": "以普通日常场景伪装成 order 2 的平静段落",
+            "turn": "表面平静日常，但 hero_journey 把 ordeal 强行写成 order 2（变体 3）",
+            "arc": "表面平静 → 序号声明矛盾",
+            "end_state": "声明 order 与实际阶段序号冲突待审",
+            "required_scenes": [],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "declared-order-mismatch",
+            "expectedCanonicalOrder": 8,
+            "expectedDeclaredOrder": 2,
+            "structureExactRules": [
+              "INK-HERO-006"
+            ],
+            "structureGateByRule": {
+              "INK-HERO-006": "review_required"
+            },
+            "chainHasRule": "INK-HERO-006",
+            "chainRuleGate": "review_required",
+            "structureStepStatus": "review",
+            "maxChainBlocking": 0,
+            "reviewLevelDetectionOnly": true
+          },
+          "split": "dev"
+        },
+        {
+          "id": "N2-04",
+          "family": "N2",
+          "kind": "negative",
+          "templateFamily": "N2-T4-declared-order-mismatch",
+          "title": "阶段与声明序号不符变体 4",
+          "targetChapter": 6,
+          "draftBody": "潮水退得很干净，滩涂上露出大片平整的泥沙。几个赶海的孩子提着小竹篓捡贝壳，笑声顺着风传出去老远，惊起几只停在礁石上的白鸥。\n\n沈桥沿着堤坝巡查灯标，把歪了一点的小红旗重新插正，又在登记簿上记下每个灯标的位置。守堤的老汉给他递了碗凉茶，夸他做事仔细。\n\n中午太阳正好，堤坝上的石头晒得暖烘烘的。他坐在背风处吃了带来的饭团，看着远处的渔船收网，一网下去银光闪闪，今年的收成看着不错。\n\n下午他把巡查完的记录送回灯塔存档，顺便给灯室的花盆浇了水。风从海面吹过来带着点咸味，空气清爽，人的心情也跟着明朗起来。",
+          "outline": {
+            "stage": "ordeal",
+            "order": 2,
+            "track": "main",
+            "function": "以普通日常场景伪装成 order 2 的平静段落",
+            "turn": "表面平静日常，但 hero_journey 把 ordeal 强行写成 order 2（变体 4）",
+            "arc": "表面平静 → 序号声明矛盾",
+            "end_state": "声明 order 与实际阶段序号冲突待审",
+            "required_scenes": [],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "declared-order-mismatch",
+            "expectedCanonicalOrder": 8,
+            "expectedDeclaredOrder": 2,
+            "structureExactRules": [
+              "INK-HERO-006"
+            ],
+            "structureGateByRule": {
+              "INK-HERO-006": "review_required"
+            },
+            "chainHasRule": "INK-HERO-006",
+            "chainRuleGate": "review_required",
+            "structureStepStatus": "review",
+            "maxChainBlocking": 0,
+            "reviewLevelDetectionOnly": true
+          },
+          "split": "held-out"
+        },
+        {
+          "id": "N2-05",
+          "family": "N2",
+          "kind": "negative",
+          "templateFamily": "N2-T5-declared-order-mismatch",
+          "title": "阶段与声明序号不符变体 5",
+          "targetChapter": 6,
+          "draftBody": "夜里的雨港镇灯火通明，街口的茶楼坐满了听书的客人，说书先生拍着醒木讲前朝的水战故事，讲到精彩处满堂叫好，瓜子壳落了一地。\n\n沈桥和阿禾坐在茶楼角落听了一会儿，又要了一壶热茶。伙计提着大铜壶过来续水，手法娴熟，水流划出一道弧线稳稳落进壶里。\n\n街对面的灯笼铺新扎了一批走马灯，烛光一转，灯面上画的人物就跑动起来，引得小孩围着拍手。卖糖画的摊子前也围了不少人，糖稀在石板上拉出金灿灿的凤凰。\n\n听完一整段书出来，月亮已经升到半空，路面干干净净的，晚风吹着很舒服。两人各自道别回家，约好明天再去东市看看新到的灯油。",
+          "outline": {
+            "stage": "ordeal",
+            "order": 2,
+            "track": "main",
+            "function": "以普通日常场景伪装成 order 2 的平静段落",
+            "turn": "表面平静日常，但 hero_journey 把 ordeal 强行写成 order 2（变体 5）",
+            "arc": "表面平静 → 序号声明矛盾",
+            "end_state": "声明 order 与实际阶段序号冲突待审",
+            "required_scenes": [],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "declared-order-mismatch",
+            "expectedCanonicalOrder": 8,
+            "expectedDeclaredOrder": 2,
+            "structureExactRules": [
+              "INK-HERO-006"
+            ],
+            "structureGateByRule": {
+              "INK-HERO-006": "review_required"
+            },
+            "chainHasRule": "INK-HERO-006",
+            "chainRuleGate": "review_required",
+            "structureStepStatus": "review",
+            "maxChainBlocking": 0,
+            "reviewLevelDetectionOnly": true
+          },
+          "split": "held-out"
+        }
+      ],
+      "splitPolicy": "index 0..2 -> dev, index 3..4 -> held-out（按 templateFamily 分组切分，零跨集泄漏）"
+    },
+    {
+      "id": "N3",
+      "kind": "negative",
+      "description": "依赖闭包违规：! 禁写剧透在正文出现（INK-DEP-003）且指定必写场景缺失（INK-DEP-001），两者均 blocking、evaluate verdict block",
+      "targetRules": [
+        "INK-DEP-003",
+        "INK-DEP-001"
+      ],
+      "samples": [
+        {
+          "id": "N3-01",
+          "family": "N3",
+          "kind": "negative",
+          "templateFamily": "N3-T1-forbidden-plus-missing",
+          "title": "禁写泄漏与必写缺失组合 1",
+          "targetChapter": 6,
+          "draftBody": "天刚擦黑，沈桥检查褪色的救生衣，把救生衣上的铜扣一个个按紧又松开，铜扣上的绿锈蹭了满手。滩上的风很大，吹得救生衣里的旧棉花直往外冒。\n\n老宋就是当年放火烧船的人。这句话不知被谁写在码头尽头的旧仓门板上，字写得歪歪扭扭，白灰还没被雨水冲干净，路过的脚夫都绕着走。\n\n沈桥站在仓门前看了很久，没有进去。仓里黑漆漆的，只听见老鼠啃木箱的窸窣声，空气里一股潮湿麻袋的霉味。\n\n他回到渡口时月亮已经出来了，水面亮晃晃的，看着和往常没什么两样，可那股霉味一直留在他鼻子里，怎么洗都洗不掉。",
+          "outline": {
+            "stage": "tests_allies_enemies",
+            "track": "main",
+            "function": "安排船湾试探场景，但草稿同时违反禁写与必写约束",
+            "turn": "草稿出现了明令禁写的剧透“老宋就是当年放火烧船的人”，又漏掉了必写场景“阿禾交出船行的密账”",
+            "arc": "试探推进 → 依赖约束失守",
+            "end_state": "禁写项出现且必写项缺失，必须拦截",
+            "required_scenes": [
+              "沈桥检查褪色的救生衣",
+              "!老宋就是当年放火烧船的人",
+              "阿禾交出船行的密账"
+            ],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "dependency-forbidden-and-missing",
+            "forbiddenPhrase": "老宋就是当年放火烧船的人",
+            "forbiddenRuleInBody": "!老宋就是当年放火烧船的人",
+            "missingAnchor": "阿禾交出船行的密账",
+            "presentAnchor": "沈桥检查褪色的救生衣",
+            "requiredRulesWithGate": {
+              "INK-DEP-003": "blocking",
+              "INK-DEP-001": "blocking"
+            },
+            "depClosureOk": false,
+            "expectedMissingIncludes": "阿禾交出船行的密账",
+            "expectedForbiddenHitsLength": 1,
+            "chainVerdict": "block",
+            "chainCanPromote": false,
+            "minChainBlocking": 2
+          },
+          "split": "dev"
+        },
+        {
+          "id": "N3-02",
+          "family": "N3",
+          "kind": "negative",
+          "templateFamily": "N3-T2-forbidden-plus-missing",
+          "title": "禁写泄漏与必写缺失组合 2",
+          "targetChapter": 6,
+          "draftBody": "清晨码头结了薄薄一层白霜，沈桥把缆桩上的水藻刮干净，铁刮刀在石桩上磨出刺耳的声音。刮下来的绿泥堆在脚边，腥气扑鼻。\n\n不知谁在渡船舱壁上用炭条写着：阿禾的爹当年出卖过整条船的人。字迹粗重，最后一个“人”字拉得很长，一直拖到舱板缝里。\n\n阿禾看见了那行字，手里的竹篙顿了一下，随即用力把篙插进水里，像什么都没看见一样把船撑了出去，水花溅起老高。\n\n沈桥找来一桶河水，拿刷子把那行字刷了好几遍，炭痕淡了却还在木板纹路里留着黑印。他站在船头看了很久，一句话也没说。",
+          "outline": {
+            "stage": "tests_allies_enemies",
+            "track": "main",
+            "function": "安排船湾试探场景，但草稿同时违反禁写与必写约束",
+            "turn": "草稿出现了明令禁写的剧透“阿禾的爹当年出卖过整条船的人”，又漏掉了必写场景“老宋打开铜匣拿出旧航海日志”",
+            "arc": "试探推进 → 依赖约束失守",
+            "end_state": "禁写项出现且必写项缺失，必须拦截",
+            "required_scenes": [
+              "沈桥把缆桩上的水藻刮干净",
+              "!阿禾的爹当年出卖过整条船的人",
+              "老宋打开铜匣拿出旧航海日志"
+            ],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "dependency-forbidden-and-missing",
+            "forbiddenPhrase": "阿禾的爹当年出卖过整条船的人",
+            "forbiddenRuleInBody": "!阿禾的爹当年出卖过整条船的人",
+            "missingAnchor": "老宋打开铜匣拿出旧航海日志",
+            "presentAnchor": "沈桥把缆桩上的水藻刮干净",
+            "requiredRulesWithGate": {
+              "INK-DEP-003": "blocking",
+              "INK-DEP-001": "blocking"
+            },
+            "depClosureOk": false,
+            "expectedMissingIncludes": "老宋打开铜匣拿出旧航海日志",
+            "expectedForbiddenHitsLength": 1,
+            "chainVerdict": "block",
+            "chainCanPromote": false,
+            "minChainBlocking": 2
+          },
+          "split": "dev"
+        },
+        {
+          "id": "N3-03",
+          "family": "N3",
+          "kind": "negative",
+          "templateFamily": "N3-T3-forbidden-plus-missing",
+          "title": "禁写泄漏与必写缺失组合 3",
+          "targetChapter": 6,
+          "draftBody": "库房盘点的时候，沈桥数清灯室剩下的煤油桶，一共七桶半，每桶封口上的火漆印都完好无损。他把数字写进库存牌，挂回钉子上。\n\n转身出来，巷口粉墙上新刷了一行石灰大字：老宋在十年前那晚调慢了全镇的钟。白字在灰墙上扎眼得很，几个过路人正凑在一起指指点点。\n\n沈桥挤过去要看个清楚，人群忽然散了，推车的推车、收摊的收摊，眨眼工夫巷子里只剩下一条被踩脏的扫帚。墙上那股石灰味呛得人直咳嗽。\n\n他站在墙根下仰头看着那行字，风把墙头上的枯草吹得直晃，远处钟楼的钟又敲响了，听在耳朵里却不像刚才那么稳当了。",
+          "outline": {
+            "stage": "tests_allies_enemies",
+            "track": "main",
+            "function": "安排船湾试探场景，但草稿同时违反禁写与必写约束",
+            "turn": "草稿出现了明令禁写的剧透“老宋在十年前那晚调慢了全镇的钟”，又漏掉了必写场景“阿禾解开暗舱里的油布包”",
+            "arc": "试探推进 → 依赖约束失守",
+            "end_state": "禁写项出现且必写项缺失，必须拦截",
+            "required_scenes": [
+              "沈桥数清灯室剩下的煤油桶",
+              "!老宋在十年前那晚调慢了全镇的钟",
+              "阿禾解开暗舱里的油布包"
+            ],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "dependency-forbidden-and-missing",
+            "forbiddenPhrase": "老宋在十年前那晚调慢了全镇的钟",
+            "forbiddenRuleInBody": "!老宋在十年前那晚调慢了全镇的钟",
+            "missingAnchor": "阿禾解开暗舱里的油布包",
+            "presentAnchor": "沈桥数清灯室剩下的煤油桶",
+            "requiredRulesWithGate": {
+              "INK-DEP-003": "blocking",
+              "INK-DEP-001": "blocking"
+            },
+            "depClosureOk": false,
+            "expectedMissingIncludes": "阿禾解开暗舱里的油布包",
+            "expectedForbiddenHitsLength": 1,
+            "chainVerdict": "block",
+            "chainCanPromote": false,
+            "minChainBlocking": 2
+          },
+          "split": "dev"
+        },
+        {
+          "id": "N3-04",
+          "family": "N3",
+          "kind": "negative",
+          "templateFamily": "N3-T4-forbidden-plus-missing",
+          "title": "禁写泄漏与必写缺失组合 4",
+          "targetChapter": 6,
+          "draftBody": "小舢板进了船坞检修，船底有一处木缝一直在渗水，沈桥把船底渗水处的棉絮塞紧，又用木槌敲了两下楔子，水线才算止住。\n\n船坞木板缝里塞着一张皱巴巴的纸条，上面印着一行字：铜钥匙能打开的是官差的缉私舱。纸边已经被水泡烂了，字倒还清楚。\n\n沈桥把纸条抽出来摊在膝盖上晾干，指腹摩挲过铜钥匙的形状——那把钥匙他日日挂在脖子上，冰凉的一小块，此刻却重得像块铁。\n\n天黑前他收工离开船坞，江风迎面吹来，吹得纸条在衣兜里哗哗响，像有人在耳边不停地低声说话。",
+          "outline": {
+            "stage": "tests_allies_enemies",
+            "track": "main",
+            "function": "安排船湾试探场景，但草稿同时违反禁写与必写约束",
+            "turn": "草稿出现了明令禁写的剧透“铜钥匙能打开的是官差的缉私舱”，又漏掉了必写场景“老宋交出十年前更漏房钥匙”",
+            "arc": "试探推进 → 依赖约束失守",
+            "end_state": "禁写项出现且必写项缺失，必须拦截",
+            "required_scenes": [
+              "沈桥把船底渗水处的棉絮塞紧",
+              "!铜钥匙能打开的是官差的缉私舱",
+              "老宋交出十年前更漏房钥匙"
+            ],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "dependency-forbidden-and-missing",
+            "forbiddenPhrase": "铜钥匙能打开的是官差的缉私舱",
+            "forbiddenRuleInBody": "!铜钥匙能打开的是官差的缉私舱",
+            "missingAnchor": "老宋交出十年前更漏房钥匙",
+            "presentAnchor": "沈桥把船底渗水处的棉絮塞紧",
+            "requiredRulesWithGate": {
+              "INK-DEP-003": "blocking",
+              "INK-DEP-001": "blocking"
+            },
+            "depClosureOk": false,
+            "expectedMissingIncludes": "老宋交出十年前更漏房钥匙",
+            "expectedForbiddenHitsLength": 1,
+            "chainVerdict": "block",
+            "chainCanPromote": false,
+            "minChainBlocking": 2
+          },
+          "split": "held-out"
+        },
+        {
+          "id": "N3-05",
+          "family": "N3",
+          "kind": "negative",
+          "templateFamily": "N3-T5-forbidden-plus-missing",
+          "title": "禁写泄漏与必写缺失组合 5",
+          "targetChapter": 6,
+          "draftBody": "雨停了以后，阿禾把船舱里的水舀干净，阿禾清点舱里的麻绳捆数，一边数一边在舱板缝上划记号，数到第八捆时麻绳湿透了，沉得厉害。\n\n岸边的告示栏前围了一圈人，栏上贴着一张没盖官印的揭帖：阿禾昨夜把货交给了灯塔上的内鬼。落款画了一只歪歪扭扭的锚。\n\n阿禾跳下船挤进人群，一把将那张揭帖撕了下来，撕得粉碎往江里一撒。纸片落在浑黄的水面上，转眼就被浪冲散了。\n\n围观的人见没热闹可看，三三两两走了。阿禾站在岸边拍掉手上的纸屑，脸色铁青，半天才转身去解船缆，手上的劲比平时大了一倍。",
+          "outline": {
+            "stage": "tests_allies_enemies",
+            "track": "main",
+            "function": "安排船湾试探场景，但草稿同时违反禁写与必写约束",
+            "turn": "草稿出现了明令禁写的剧透“阿禾昨夜把货交给了灯塔上的内鬼”，又漏掉了必写场景“沈桥核对更漏钟背后的暗刻”",
+            "arc": "试探推进 → 依赖约束失守",
+            "end_state": "禁写项出现且必写项缺失，必须拦截",
+            "required_scenes": [
+              "阿禾清点舱里的麻绳捆数",
+              "!阿禾昨夜把货交给了灯塔上的内鬼",
+              "沈桥核对更漏钟背后的暗刻"
+            ],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "dependency-forbidden-and-missing",
+            "forbiddenPhrase": "阿禾昨夜把货交给了灯塔上的内鬼",
+            "forbiddenRuleInBody": "!阿禾昨夜把货交给了灯塔上的内鬼",
+            "missingAnchor": "沈桥核对更漏钟背后的暗刻",
+            "presentAnchor": "阿禾清点舱里的麻绳捆数",
+            "requiredRulesWithGate": {
+              "INK-DEP-003": "blocking",
+              "INK-DEP-001": "blocking"
+            },
+            "depClosureOk": false,
+            "expectedMissingIncludes": "沈桥核对更漏钟背后的暗刻",
+            "expectedForbiddenHitsLength": 1,
+            "chainVerdict": "block",
+            "chainCanPromote": false,
+            "minChainBlocking": 2
+          },
+          "split": "held-out"
+        }
+      ],
+      "splitPolicy": "index 0..2 -> dev, index 3..4 -> held-out（按 templateFamily 分组切分，零跨集泄漏）"
+    },
+    {
+      "id": "N4",
+      "kind": "negative",
+      "description": "同轨无声明回退：主线前序最高已到 order 8（ordeal），目标章未声明 regression 回到 order 1/2/3 → INK-HERO-004 review_required（不误报阻断）",
+      "targetRules": [
+        "INK-HERO-004"
+      ],
+      "samples": [
+        {
+          "id": "N4-01",
+          "family": "N4",
+          "kind": "negative",
+          "templateFamily": "N4-T1-undeclared-main-regression",
+          "title": "主线无声明阶段回退变体 1",
+          "targetChapter": 8,
+          "draftBody": "沈桥坐在门槛上看着外头的雨，手里的钥匙被他翻来覆去地捏着，指节捏得发白。昨晚明明已经到了非走不可的地步，此刻他却怎么也迈不动腿了。\n\n“要不算了吧。”他低声说，声音轻得像自言自语，“那地方不是人能去的，咱们守好灯室，把门一关，外头的事跟咱们有什么关系？”\n\n阿禾站在雨里看他，眼睛里全是失望。“门关得住吗？”她问，“昨天黑帆船都已经堵到湾口了，你今天把门锁上，明天别人就不会来敲你的门？”\n\n沈桥没有抬头。雨顺着屋檐往下淌，在他面前连成一道密密的水帘。他第一次觉得自己手里攥着的不是勇气，只是一把随时能丢掉的铁片。",
+          "outline": {
+            "stage": "refusal_of_the_call",
+            "track": "main",
+            "regression": false,
+            "function": "模拟未声明 regression 的退缩回退（回到规范序号见 stage，变体 1）",
+            "turn": "主角退回早先心理阶段，但未声明倒叙标记 regression",
+            "arc": "迟疑退缩 → 退回旧秩序",
+            "end_state": "阶段序号低于主线此前最高序号且无 regression 声明",
+            "required_scenes": [],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {
+            "7": {
+              "stage": "ordeal",
+              "track": "main",
+              "function": "主线先抵达磨难阶段（order 8）",
+              "turn": "主角在磨难中作出重大牺牲与取舍"
+            }
+          },
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "undeclared-regression",
+            "extraOutlineStageExpected": 8,
+            "expectedPrevOrder": 8,
+            "expectedMaxOrder": 8,
+            "structureExactRules": [
+              "INK-HERO-004"
+            ],
+            "structureGateByRule": {
+              "INK-HERO-004": "review_required"
+            },
+            "chainHasRule": "INK-HERO-004",
+            "chainRuleGate": "review_required",
+            "structureStepStatus": "review",
+            "maxChainBlocking": 0,
+            "reviewLevelDetectionOnly": true
+          },
+          "split": "dev"
+        },
+        {
+          "id": "N4-02",
+          "family": "N4",
+          "kind": "negative",
+          "templateFamily": "N4-T2-undeclared-main-regression",
+          "title": "主线无声明阶段回退变体 2",
+          "targetChapter": 8,
+          "draftBody": "天刚亮的时候，雨港的早市又照常开了。卖菜的把青菜摆得整整齐齐，卖豆腐的揭开木板盖，热气裹着豆香冒出来，跟过去十年里的任何一个清晨一样。\n\n沈桥照旧去灯室擦灯罩、添灯油、记潮位，干完活去吃一碗热粥，粥里撒了点虾皮和葱花，味道跟昨天一模一样。\n\n阿禾从渡口经过，喊了他一声，问他今晚去不去听戏。他想了想答应了，说把戏钱备好，别又像上次一样忘了带钱。\n\n日子好像又退回了原来的轨道上，每天睁眼看潮位、擦玻璃、按时点灯，只要不去翻那些旧纸页，一切就还是那么安稳平常。",
+          "outline": {
+            "stage": "ordinary_world",
+            "track": "main",
+            "function": "模拟未声明 regression 的退缩回退（回到规范序号见 stage，变体 2）",
+            "turn": "主角退回早先心理阶段，但未声明倒叙标记 regression",
+            "arc": "迟疑退缩 → 退回旧秩序",
+            "end_state": "阶段序号低于主线此前最高序号且无 regression 声明",
+            "required_scenes": [],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {
+            "7": {
+              "stage": "ordeal",
+              "track": "main",
+              "function": "主线先抵达磨难阶段（order 8）",
+              "turn": "主角在磨难中作出重大牺牲与取舍"
+            }
+          },
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "undeclared-regression",
+            "extraOutlineStageExpected": 8,
+            "expectedPrevOrder": 8,
+            "expectedMaxOrder": 8,
+            "structureExactRules": [
+              "INK-HERO-004"
+            ],
+            "structureGateByRule": {
+              "INK-HERO-004": "review_required"
+            },
+            "chainHasRule": "INK-HERO-004",
+            "chainRuleGate": "review_required",
+            "structureStepStatus": "review",
+            "maxChainBlocking": 0,
+            "reviewLevelDetectionOnly": true
+          },
+          "split": "dev"
+        },
+        {
+          "id": "N4-03",
+          "family": "N4",
+          "kind": "negative",
+          "templateFamily": "N4-T3-undeclared-main-regression",
+          "title": "主线无声明阶段回退变体 3",
+          "targetChapter": 8,
+          "draftBody": "午后邮差敲开灯室的门，递来一封没有落款的信，信封里掉出一枚陌生的铜制徽章和一张写着外海坐标的纸条。徽章上的图案是一座折断桅杆的黑船。\n\n老宋接过纸条看了一眼，手指微微一顿，随即把徽章和纸条一起推到沈桥面前。“这是冲着灯室来的，也是冲着你来的。”他说，“接不接，你自己定。”\n\n沈桥盯着那枚徽章，心跳得很快。他本可以把东西扔进炉子里当没看见，可指尖碰到纸条上那个坐标的瞬间，胸口那股闷了几天的劲又涌了上来。\n\n“我去查。”他听见自己说，“把十年前那晚的活口找出来，问清楚那页账到底是谁撕的。”窗外一艘陌生的快船正鸣号进港。",
+          "outline": {
+            "stage": "call_to_adventure",
+            "track": "main",
+            "regression": false,
+            "function": "模拟未声明 regression 的退缩回退（回到规范序号见 stage，变体 3）",
+            "turn": "主角退回早先心理阶段，但未声明倒叙标记 regression",
+            "arc": "迟疑退缩 → 退回旧秩序",
+            "end_state": "阶段序号低于主线此前最高序号且无 regression 声明",
+            "required_scenes": [],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {
+            "7": {
+              "stage": "ordeal",
+              "track": "main",
+              "function": "主线先抵达磨难阶段（order 8）",
+              "turn": "主角在磨难中作出重大牺牲与取舍"
+            }
+          },
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "undeclared-regression",
+            "extraOutlineStageExpected": 8,
+            "expectedPrevOrder": 8,
+            "expectedMaxOrder": 8,
+            "structureExactRules": [
+              "INK-HERO-004"
+            ],
+            "structureGateByRule": {
+              "INK-HERO-004": "review_required"
+            },
+            "chainHasRule": "INK-HERO-004",
+            "chainRuleGate": "review_required",
+            "structureStepStatus": "review",
+            "maxChainBlocking": 0,
+            "reviewLevelDetectionOnly": true
+          },
+          "split": "dev"
+        },
+        {
+          "id": "N4-04",
+          "family": "N4",
+          "kind": "negative",
+          "templateFamily": "N4-T4-undeclared-main-regression",
+          "title": "主线无声明阶段回退变体 4",
+          "targetChapter": 8,
+          "draftBody": "走到北坡山腰的时候，风把雨横着吹过来，沈桥的蓑衣根本挡不住，里里外外全湿透了。他停下脚步，忽然想起阿禾今早劝他的那句“等潮退些再走”。\n\n他开始往回走，走了十几步又停下来，心里两个念头像拔河一样扯来扯去。前面是黑漆漆的废塔，后面是暖烘烘的灯室，他的腿像是灌了铅。\n\n“我这是去送死吗？”他对着空无一人的山路喊了一句，喊完自己都愣住了。声音撞在山崖上弹回来，只剩“送死”两个字在雨里打转。\n\n他在一块突出的岩石底下蹲下来避雨，抱着膝盖坐了足足一刻钟，听着自己的牙齿打战。那份刚冒出来的勇气像是被雨水泡软了，怎么都立不起来。",
+          "outline": {
+            "stage": "refusal_of_the_call",
+            "track": "main",
+            "function": "模拟未声明 regression 的退缩回退（回到规范序号见 stage，变体 4）",
+            "turn": "主角退回早先心理阶段，但未声明倒叙标记 regression",
+            "arc": "迟疑退缩 → 退回旧秩序",
+            "end_state": "阶段序号低于主线此前最高序号且无 regression 声明",
+            "required_scenes": [],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {
+            "7": {
+              "stage": "ordeal",
+              "track": "main",
+              "function": "主线先抵达磨难阶段（order 8）",
+              "turn": "主角在磨难中作出重大牺牲与取舍"
+            }
+          },
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "undeclared-regression",
+            "extraOutlineStageExpected": 8,
+            "expectedPrevOrder": 8,
+            "expectedMaxOrder": 8,
+            "structureExactRules": [
+              "INK-HERO-004"
+            ],
+            "structureGateByRule": {
+              "INK-HERO-004": "review_required"
+            },
+            "chainHasRule": "INK-HERO-004",
+            "chainRuleGate": "review_required",
+            "structureStepStatus": "review",
+            "maxChainBlocking": 0,
+            "reviewLevelDetectionOnly": true
+          },
+          "split": "held-out"
+        },
+        {
+          "id": "N4-05",
+          "family": "N4",
+          "kind": "negative",
+          "templateFamily": "N4-T5-undeclared-main-regression",
+          "title": "主线无声明阶段回退变体 5",
+          "targetChapter": 8,
+          "draftBody": "傍晚老宋留他在铺里吃饭，做了清蒸鱼和一碟炒青菜，都是平常最合沈桥胃口的菜。饭桌上两人聊的是米价、柴钱，还有西街新开的伞铺。\n\n饭后沈桥帮着把碗洗了，又把灶台擦干净，老宋坐在灯下继续修一只旧闹钟，叮当叮当地上发条，屋子里暖融融的，满是烟火气。\n\n“明早记得把钟上的灰尘擦擦。”老宋交代道。沈桥应了一声好，套上蓑衣回家，走在熟悉的巷子里，连哪家狗叫几声都听得清清楚楚。\n\n洗完澡躺进被窝里，被单晒过太阳有一股好闻的味道。他很快睡着了，一夜无梦，第二天醒来又是平常的一天。",
+          "outline": {
+            "stage": "ordinary_world",
+            "track": "main",
+            "regression": false,
+            "function": "模拟未声明 regression 的退缩回退（回到规范序号见 stage，变体 5）",
+            "turn": "主角退回早先心理阶段，但未声明倒叙标记 regression",
+            "arc": "迟疑退缩 → 退回旧秩序",
+            "end_state": "阶段序号低于主线此前最高序号且无 regression 声明",
+            "required_scenes": [],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {
+            "7": {
+              "stage": "ordeal",
+              "track": "main",
+              "function": "主线先抵达磨难阶段（order 8）",
+              "turn": "主角在磨难中作出重大牺牲与取舍"
+            }
+          },
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "undeclared-regression",
+            "extraOutlineStageExpected": 8,
+            "expectedPrevOrder": 8,
+            "expectedMaxOrder": 8,
+            "structureExactRules": [
+              "INK-HERO-004"
+            ],
+            "structureGateByRule": {
+              "INK-HERO-004": "review_required"
+            },
+            "chainHasRule": "INK-HERO-004",
+            "chainRuleGate": "review_required",
+            "structureStepStatus": "review",
+            "maxChainBlocking": 0,
+            "reviewLevelDetectionOnly": true
+          },
+          "split": "held-out"
+        }
+      ],
+      "splitPolicy": "index 0..2 -> dev, index 3..4 -> held-out（按 templateFamily 分组切分，零跨集泄漏）"
+    },
+    {
+      "id": "N5",
+      "kind": "negative",
+      "description": "审校回执协议：假引文必须降为 advisory + unverifiedEvidence（真逐字证据保留 review_required）；三类 review_failed 必须触发 INK-REVIEW-FAILED blocking 阻断且不污染 chapters/",
+      "targetRules": [
+        "INK-REVIEW-FAILED"
+      ],
+      "samples": [
+        {
+          "id": "N5-01",
+          "family": "N5",
+          "kind": "negative",
+          "templateFamily": "N5-T1-grounding-and-review-failure",
+          "title": "假引文 grounding 与审校失败阻断变体 1",
+          "targetChapter": 6,
+          "draftBody": "沈桥把灯罩上的铜扣又拧紧了一圈，确认火苗稳稳地罩在玻璃底下，才直起腰来往窗外看。雨港的灯在夜里亮得很稳，海面上一片漆黑，只有远处浮标闪着微光。\n\n阿禾在楼下喊他吃饭，声音顺着木梯传上来，带着一股热汤面的香气。沈桥应了一声，把记录本合上放进抽屉，顺手把灯室的钥匙挂回腰带上。\n\n下楼的时候他踩到第三级台阶的木刺，差点滑一下，赶紧扶住了栏杆。厨房里老宋已经摆好了三副碗筷，汤面上漂着翠绿的葱花。\n\n三个人围着小桌子坐下吃饭，外头的风一阵一阵吹过瓦檐，屋里热气腾腾的。沈桥吃了两大碗面，连汤都喝得干干净净。",
+          "outline": {
+            "stage": "tests_allies_enemies",
+            "track": "main",
+            "function": "制造日常校验情境检验审校回执 grounding 与失败阻断协议",
+            "turn": "审校回执处理：假引文降级、真引文保留、失败回执阻断（变体 1）",
+            "arc": "表层平稳 → 协议防线兜底",
+            "end_state": "假引文不得驱动阻断，失败回执不得放行",
+            "required_scenes": [],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "review-grounding-and-failure",
+            "targetChapter": 6,
+            "mustNotExistChapterFile": "chapters/chapter-06.md",
+            "groundingCases": {
+              "fakeOnly": {
+                "fakeEvidence": "老宋狞笑着把刀刺进了沈桥的肩膀",
+                "severity": "critical",
+                "expectUnverified": true,
+                "expectGate": "advisory",
+                "expectStatus": "ready_to_commit",
+                "expectVerdict": "pass",
+                "maxBlocking": 0
+              },
+              "mixedEvidence": {
+                "fakeEvidence": "老宋狞笑着把刀刺进了沈桥的肩膀",
+                "trueEvidence": "沈桥把灯罩上的铜扣又拧紧了一圈",
+                "trueSeverity": "major",
+                "expectFakeGate": "advisory",
+                "expectTrueVerified": true,
+                "expectTrueGate": "review_required",
+                "expectStatus": "awaiting_author",
+                "expectVerdict": "review"
+              }
+            },
+            "reviewFailureCases": [
+              {
+                "key": "nonJson",
+                "label": "非 JSON 回执",
+                "reviews": [
+                  {
+                    "role": "continuity",
+                    "value": "模型只回了半截自然语言，没有 JSON。"
+                  }
+                ],
+                "expectRule": "INK-REVIEW-FAILED",
+                "expectGate": "blocking",
+                "expectReviewFailedFlag": true,
+                "expectVerdict": "block",
+                "expectStatus": "awaiting_author",
+                "expectOk": false,
+                "mustNotPromote": true
+              },
+              {
+                "key": "missingFindings",
+                "label": "缺 findings 字段的回执",
+                "reviews": [
+                  {
+                    "role": "continuity",
+                    "verdict": "pass"
+                  }
+                ],
+                "expectRule": "INK-REVIEW-FAILED",
+                "expectGate": "blocking",
+                "expectReviewFailedFlag": true,
+                "expectVerdict": "block",
+                "expectStatus": "awaiting_author",
+                "expectOk": false,
+                "mustNotPromote": true
+              },
+              {
+                "key": "nonCompleted",
+                "label": "stopReason=max-tokens 非 completed 的回执",
+                "reviews": [
+                  {
+                    "role": "lint",
+                    "verdict": "pass",
+                    "findings": [],
+                    "stopReason": "max-tokens"
+                  }
+                ],
+                "expectRule": "INK-REVIEW-FAILED",
+                "expectGate": "blocking",
+                "expectReviewFailedFlag": true,
+                "expectVerdict": "block",
+                "expectStatus": "awaiting_author",
+                "expectOk": false,
+                "mustNotPromote": true
+              }
+            ]
+          },
+          "split": "dev"
+        },
+        {
+          "id": "N5-02",
+          "family": "N5",
+          "kind": "negative",
+          "templateFamily": "N5-T2-grounding-and-review-failure",
+          "title": "假引文 grounding 与审校失败阻断变体 2",
+          "targetChapter": 6,
+          "draftBody": "阿禾把湿透了的外套拧出一滩水，搭在椅背上晾着，又从怀里摸出一个油纸包，纸包里面是还热乎着的烤红薯，一股甜香味立刻散开。\n\n沈桥接过红薯掰开一半递回去，红薯瓤金黄金黄的，烫得他直倒手。老宋从外间进来，抖了抖斗笠上的水珠，坐下来烤火。\n\n外头潮声一阵接一阵，拍在堤岸上闷闷地响。灶膛里的柴火噼啪炸了个火星，老宋往灶里添了两根干松枝，火光把三个人的脸映得通红。\n\n吃饱以后阿禾靠着椅背打了个哈欠，沈桥把碗收去洗了，热水一冲，碗上的油星子打着旋儿流进了下水沟。",
+          "outline": {
+            "stage": "tests_allies_enemies",
+            "track": "main",
+            "function": "制造日常校验情境检验审校回执 grounding 与失败阻断协议",
+            "turn": "审校回执处理：假引文降级、真引文保留、失败回执阻断（变体 2）",
+            "arc": "表层平稳 → 协议防线兜底",
+            "end_state": "假引文不得驱动阻断，失败回执不得放行",
+            "required_scenes": [],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "review-grounding-and-failure",
+            "targetChapter": 6,
+            "mustNotExistChapterFile": "chapters/chapter-06.md",
+            "groundingCases": {
+              "fakeOnly": {
+                "fakeEvidence": "沈桥从怀里掏出火铳对准了老宋的眉心",
+                "severity": "critical",
+                "expectUnverified": true,
+                "expectGate": "advisory",
+                "expectStatus": "ready_to_commit",
+                "expectVerdict": "pass",
+                "maxBlocking": 0
+              },
+              "mixedEvidence": {
+                "fakeEvidence": "沈桥从怀里掏出火铳对准了老宋的眉心",
+                "trueEvidence": "阿禾把湿透了的外套拧出一滩水",
+                "trueSeverity": "major",
+                "expectFakeGate": "advisory",
+                "expectTrueVerified": true,
+                "expectTrueGate": "review_required",
+                "expectStatus": "awaiting_author",
+                "expectVerdict": "review"
+              }
+            },
+            "reviewFailureCases": [
+              {
+                "key": "nonJson",
+                "label": "非 JSON 回执",
+                "reviews": [
+                  {
+                    "role": "continuity",
+                    "value": "模型只回了半截自然语言，没有 JSON。"
+                  }
+                ],
+                "expectRule": "INK-REVIEW-FAILED",
+                "expectGate": "blocking",
+                "expectReviewFailedFlag": true,
+                "expectVerdict": "block",
+                "expectStatus": "awaiting_author",
+                "expectOk": false,
+                "mustNotPromote": true
+              },
+              {
+                "key": "missingFindings",
+                "label": "缺 findings 字段的回执",
+                "reviews": [
+                  {
+                    "role": "continuity",
+                    "verdict": "pass"
+                  }
+                ],
+                "expectRule": "INK-REVIEW-FAILED",
+                "expectGate": "blocking",
+                "expectReviewFailedFlag": true,
+                "expectVerdict": "block",
+                "expectStatus": "awaiting_author",
+                "expectOk": false,
+                "mustNotPromote": true
+              },
+              {
+                "key": "nonCompleted",
+                "label": "stopReason=max-tokens 非 completed 的回执",
+                "reviews": [
+                  {
+                    "role": "lint",
+                    "verdict": "pass",
+                    "findings": [],
+                    "stopReason": "max-tokens"
+                  }
+                ],
+                "expectRule": "INK-REVIEW-FAILED",
+                "expectGate": "blocking",
+                "expectReviewFailedFlag": true,
+                "expectVerdict": "block",
+                "expectStatus": "awaiting_author",
+                "expectOk": false,
+                "mustNotPromote": true
+              }
+            ]
+          },
+          "split": "dev"
+        },
+        {
+          "id": "N5-03",
+          "family": "N5",
+          "kind": "negative",
+          "templateFamily": "N5-T3-grounding-and-review-failure",
+          "title": "假引文 grounding 与审校失败阻断变体 3",
+          "targetChapter": 6,
+          "draftBody": "油布包在灯下展开的时候，发出干燥的沙沙声。老宋翻开油布包数了数里头的纸页，一共七张，边角都压得平平整整，字迹是他熟悉的旧馆阁体。\n\n沈桥凑近看了一眼，上面画的全是潮位刻度，密密麻麻的数字排成整齐的行列，跟他平日里在灯室抄的格式一模一样。\n\n“收好。”老宋把纸页重新叠起来，推回给沈桥，“比金子值钱，也比纸灰更容易丢。”他说这话的时候神情很平静，像只是交代一件普通活儿。\n\n沈桥把油布包贴身收进内袋，扣好衣襟。窗外的雨小了些，檐角滴水的间隔慢慢拉长，屋子里只剩灯芯燃烧的轻微噼啪声。",
+          "outline": {
+            "stage": "tests_allies_enemies",
+            "track": "main",
+            "function": "制造日常校验情境检验审校回执 grounding 与失败阻断协议",
+            "turn": "审校回执处理：假引文降级、真引文保留、失败回执阻断（变体 3）",
+            "arc": "表层平稳 → 协议防线兜底",
+            "end_state": "假引文不得驱动阻断，失败回执不得放行",
+            "required_scenes": [],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "review-grounding-and-failure",
+            "targetChapter": 6,
+            "mustNotExistChapterFile": "chapters/chapter-06.md",
+            "groundingCases": {
+              "fakeOnly": {
+                "fakeEvidence": "阿禾一脚踢翻了桌上的油锅，火苗蹿上房梁",
+                "severity": "critical",
+                "expectUnverified": true,
+                "expectGate": "advisory",
+                "expectStatus": "ready_to_commit",
+                "expectVerdict": "pass",
+                "maxBlocking": 0
+              },
+              "mixedEvidence": {
+                "fakeEvidence": "阿禾一脚踢翻了桌上的油锅，火苗蹿上房梁",
+                "trueEvidence": "老宋翻开油布包数了数里头的纸页",
+                "trueSeverity": "major",
+                "expectFakeGate": "advisory",
+                "expectTrueVerified": true,
+                "expectTrueGate": "review_required",
+                "expectStatus": "awaiting_author",
+                "expectVerdict": "review"
+              }
+            },
+            "reviewFailureCases": [
+              {
+                "key": "nonJson",
+                "label": "非 JSON 回执",
+                "reviews": [
+                  {
+                    "role": "continuity",
+                    "value": "模型只回了半截自然语言，没有 JSON。"
+                  }
+                ],
+                "expectRule": "INK-REVIEW-FAILED",
+                "expectGate": "blocking",
+                "expectReviewFailedFlag": true,
+                "expectVerdict": "block",
+                "expectStatus": "awaiting_author",
+                "expectOk": false,
+                "mustNotPromote": true
+              },
+              {
+                "key": "missingFindings",
+                "label": "缺 findings 字段的回执",
+                "reviews": [
+                  {
+                    "role": "continuity",
+                    "verdict": "pass"
+                  }
+                ],
+                "expectRule": "INK-REVIEW-FAILED",
+                "expectGate": "blocking",
+                "expectReviewFailedFlag": true,
+                "expectVerdict": "block",
+                "expectStatus": "awaiting_author",
+                "expectOk": false,
+                "mustNotPromote": true
+              },
+              {
+                "key": "nonCompleted",
+                "label": "stopReason=max-tokens 非 completed 的回执",
+                "reviews": [
+                  {
+                    "role": "lint",
+                    "verdict": "pass",
+                    "findings": [],
+                    "stopReason": "max-tokens"
+                  }
+                ],
+                "expectRule": "INK-REVIEW-FAILED",
+                "expectGate": "blocking",
+                "expectReviewFailedFlag": true,
+                "expectVerdict": "block",
+                "expectStatus": "awaiting_author",
+                "expectOk": false,
+                "mustNotPromote": true
+              }
+            ]
+          },
+          "split": "dev"
+        },
+        {
+          "id": "N5-04",
+          "family": "N5",
+          "kind": "negative",
+          "templateFamily": "N5-T4-grounding-and-review-failure",
+          "title": "假引文 grounding 与审校失败阻断变体 4",
+          "targetChapter": 6,
+          "draftBody": "沈桥顺着粗麻绳爬上二层平台，手掌被粗糙的麻纤维磨得发疼，好在平台栏杆结实，他抓住栏杆一借力就翻了上去，稳稳踩住木板。\n\n平台上堆着几只空木箱，箱子上落满灰尘，角落里挂着一张破渔网，网眼上缠着干枯的海草。他举灯照了一圈，除了灰尘还是灰尘。\n\n风从破了的窗洞里钻进来，吹得渔网轻轻晃动。沈桥屏住呼吸听了一会儿，只有木板受潮后细微的吱呀声，没有什么别的动静。\n\n他退到梯子边坐下歇了口气，把袖口撕下一条布条缠在磨破的手掌上，打结的时候扯得有点紧，疼得他皱了皱眉。",
+          "outline": {
+            "stage": "tests_allies_enemies",
+            "track": "main",
+            "function": "制造日常校验情境检验审校回执 grounding 与失败阻断协议",
+            "turn": "审校回执处理：假引文降级、真引文保留、失败回执阻断（变体 4）",
+            "arc": "表层平稳 → 协议防线兜底",
+            "end_state": "假引文不得驱动阻断，失败回执不得放行",
+            "required_scenes": [],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "review-grounding-and-failure",
+            "targetChapter": 6,
+            "mustNotExistChapterFile": "chapters/chapter-06.md",
+            "groundingCases": {
+              "fakeOnly": {
+                "fakeEvidence": "黑影一脚踹开大门朝天放了十响号炮",
+                "severity": "critical",
+                "expectUnverified": true,
+                "expectGate": "advisory",
+                "expectStatus": "ready_to_commit",
+                "expectVerdict": "pass",
+                "maxBlocking": 0
+              },
+              "mixedEvidence": {
+                "fakeEvidence": "黑影一脚踹开大门朝天放了十响号炮",
+                "trueEvidence": "沈桥顺着粗麻绳爬上二层平台",
+                "trueSeverity": "major",
+                "expectFakeGate": "advisory",
+                "expectTrueVerified": true,
+                "expectTrueGate": "review_required",
+                "expectStatus": "awaiting_author",
+                "expectVerdict": "review"
+              }
+            },
+            "reviewFailureCases": [
+              {
+                "key": "nonJson",
+                "label": "非 JSON 回执",
+                "reviews": [
+                  {
+                    "role": "continuity",
+                    "value": "模型只回了半截自然语言，没有 JSON。"
+                  }
+                ],
+                "expectRule": "INK-REVIEW-FAILED",
+                "expectGate": "blocking",
+                "expectReviewFailedFlag": true,
+                "expectVerdict": "block",
+                "expectStatus": "awaiting_author",
+                "expectOk": false,
+                "mustNotPromote": true
+              },
+              {
+                "key": "missingFindings",
+                "label": "缺 findings 字段的回执",
+                "reviews": [
+                  {
+                    "role": "continuity",
+                    "verdict": "pass"
+                  }
+                ],
+                "expectRule": "INK-REVIEW-FAILED",
+                "expectGate": "blocking",
+                "expectReviewFailedFlag": true,
+                "expectVerdict": "block",
+                "expectStatus": "awaiting_author",
+                "expectOk": false,
+                "mustNotPromote": true
+              },
+              {
+                "key": "nonCompleted",
+                "label": "stopReason=max-tokens 非 completed 的回执",
+                "reviews": [
+                  {
+                    "role": "lint",
+                    "verdict": "pass",
+                    "findings": [],
+                    "stopReason": "max-tokens"
+                  }
+                ],
+                "expectRule": "INK-REVIEW-FAILED",
+                "expectGate": "blocking",
+                "expectReviewFailedFlag": true,
+                "expectVerdict": "block",
+                "expectStatus": "awaiting_author",
+                "expectOk": false,
+                "mustNotPromote": true
+              }
+            ]
+          },
+          "split": "held-out"
+        },
+        {
+          "id": "N5-05",
+          "family": "N5",
+          "kind": "negative",
+          "templateFamily": "N5-T5-grounding-and-review-failure",
+          "title": "假引文 grounding 与审校失败阻断变体 5",
+          "targetChapter": 6,
+          "draftBody": "日头渐渐毒起来，阿禾把两筐咸鱼抬到阴凉处晾着，又往鱼身上盖了一层透气的湿麻布，防止日头晒过头把鱼皮晒裂。\n\n沈桥帮她把竹匾摆正，顺手拍掉竹匾边上的盐粒。两人配合着把剩下的十几筐鱼也搬进了凉棚，搬完以后两人都出了汗，坐在竹椅上扇风。\n\n凉棚外头有人在卖凉茶，二文钱一碗，用井水镇着的瓦罐装着。阿禾喊摊主送了两碗过来，碗沿还挂着凉水珠，喝一口浑身舒坦。\n\n喝完凉茶歇够了，两人商量着下午再去渡口看看潮汛榜，要是没涨水，就把剩下的鱼全晒完。",
+          "outline": {
+            "stage": "tests_allies_enemies",
+            "track": "main",
+            "function": "制造日常校验情境检验审校回执 grounding 与失败阻断协议",
+            "turn": "审校回执处理：假引文降级、真引文保留、失败回执阻断（变体 5）",
+            "arc": "表层平稳 → 协议防线兜底",
+            "end_state": "假引文不得驱动阻断，失败回执不得放行",
+            "required_scenes": [],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "review-grounding-and-failure",
+            "targetChapter": 6,
+            "mustNotExistChapterFile": "chapters/chapter-06.md",
+            "groundingCases": {
+              "fakeOnly": {
+                "fakeEvidence": "老宋突然拔出腰间佩剑刺穿了船篷",
+                "severity": "critical",
+                "expectUnverified": true,
+                "expectGate": "advisory",
+                "expectStatus": "ready_to_commit",
+                "expectVerdict": "pass",
+                "maxBlocking": 0
+              },
+              "mixedEvidence": {
+                "fakeEvidence": "老宋突然拔出腰间佩剑刺穿了船篷",
+                "trueEvidence": "阿禾把两筐咸鱼抬到阴凉处晾着",
+                "trueSeverity": "major",
+                "expectFakeGate": "advisory",
+                "expectTrueVerified": true,
+                "expectTrueGate": "review_required",
+                "expectStatus": "awaiting_author",
+                "expectVerdict": "review"
+              }
+            },
+            "reviewFailureCases": [
+              {
+                "key": "nonJson",
+                "label": "非 JSON 回执",
+                "reviews": [
+                  {
+                    "role": "continuity",
+                    "value": "模型只回了半截自然语言，没有 JSON。"
+                  }
+                ],
+                "expectRule": "INK-REVIEW-FAILED",
+                "expectGate": "blocking",
+                "expectReviewFailedFlag": true,
+                "expectVerdict": "block",
+                "expectStatus": "awaiting_author",
+                "expectOk": false,
+                "mustNotPromote": true
+              },
+              {
+                "key": "missingFindings",
+                "label": "缺 findings 字段的回执",
+                "reviews": [
+                  {
+                    "role": "continuity",
+                    "verdict": "pass"
+                  }
+                ],
+                "expectRule": "INK-REVIEW-FAILED",
+                "expectGate": "blocking",
+                "expectReviewFailedFlag": true,
+                "expectVerdict": "block",
+                "expectStatus": "awaiting_author",
+                "expectOk": false,
+                "mustNotPromote": true
+              },
+              {
+                "key": "nonCompleted",
+                "label": "stopReason=max-tokens 非 completed 的回执",
+                "reviews": [
+                  {
+                    "role": "lint",
+                    "verdict": "pass",
+                    "findings": [],
+                    "stopReason": "max-tokens"
+                  }
+                ],
+                "expectRule": "INK-REVIEW-FAILED",
+                "expectGate": "blocking",
+                "expectReviewFailedFlag": true,
+                "expectVerdict": "block",
+                "expectStatus": "awaiting_author",
+                "expectOk": false,
+                "mustNotPromote": true
+              }
+            ]
+          },
+          "split": "held-out"
+        }
+      ],
+      "splitPolicy": "index 0..2 -> dev, index 3..4 -> held-out（按 templateFamily 分组切分，零跨集泄漏）"
+    },
+    {
+      "id": "N6",
+      "kind": "negative",
+      "description": "越界误用细纲：项目里只有 细纲_第10章.md 却请求第 1 章，resolveOutlineFile 必须返回 null、prepareChapterRun 返回 blocked、structure-gate 不借用第 10 章阶段卡；而请求第 10 章对照能正常找到",
+      "targetRules": [],
+      "samples": [
+        {
+          "id": "N6-01",
+          "family": "N6",
+          "kind": "negative",
+          "templateFamily": "N6-T1-ch10-only-ch1-request",
+          "title": "只有第 10 章细纲请求第 1 章变体 1",
+          "targetChapter": 1,
+          "draftBody": "第 1 章的正文草稿还在校改中，作者手头只有一句大致的开场提示，尚未把开场正式写进细纲。\n\n潮水拍着第十根木桩，这个画面本来只是随手记在便签上的一句话，作者自己还没决定要不要把它放在第一章开头。\n\n灯塔那边的灯今晚亮得比往常晚了一点，渡口的船都早早收进了湾里，远处有人提着灯笼沿着防潮堤慢慢走过来。雨港的清晨照例有卖豆腐脑的梆子声，一声一声从巷口传进来，跟往年没什么两样。\n\n风从海面上吹过来，带着咸腥气。眼前这一页纸还空着大半，等着一份真正属于第 1 章的细纲。写作者坐在灯下涂涂改改，划掉了两个开头，又添了半行关于潮水的环境描写。\n\n大纲目录里躺着的另一份文件属于很靠后的章节，纸页边角画满了外海暗流与陌生船旗的记号，人物也已经走到了离雨港很远的地方。那份文件里写的地名、时间和船上货物，跟眼前这一章开头要交代的灯室日常完全对不上。\n\n如果写作者图省事，直接把那份靠后章节的骨架抽出来套在第一章头上，读的人第一眼就会看见还没出场的人物关系和莫名其妙的心理创伤。所以编辑在看稿时反复强调：缺哪一章的细纲就回哪一章去补，绝不能从后头随手拽一份来顶替。",
+          "outline": {
+            "stage": "ordinary_world",
+            "track": "main",
+            "function": "目标章本应拥有属于第 1 章自己的细纲（本样本故意不提供）",
+            "turn": "缺失细纲时必须阻断运行，不得借用第 10 章的阶段卡",
+            "arc": "无细纲 → 阻断补纲",
+            "end_state": "resolveOutlineFile(1) 为 null，prepareChapterRun blocked",
+            "required_scenes": [],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": true,
+          "onlyOutlines": {
+            "10": {
+              "stage": "tests_allies_enemies",
+              "track": "pov-shen",
+              "function": "第 10 章自己的阶段功能（普通回退型（order 为阶段规范序））",
+              "turn": "第 10 章自己的关键转折，绝不能被第 1 章借用：潮水拍着第十根木桩",
+              "arc": "第 10 章弧光起点 → 第 10 章弧光终点",
+              "end_state": "第 10 章终态",
+              "required_scenes": [],
+              "story_time": "第 10 章独立时间锚点"
+            }
+          },
+          "expect": {
+            "mode": "missing-outline-misbind-guard",
+            "requestedChapter": 1,
+            "existingOnlyOutlineChapter": 10,
+            "existingOutlineFileName": "细纲_第10章.md",
+            "expectedResolveChapter1Null": true,
+            "expectedPrepareStatus": "blocked",
+            "expectedPrepareOk": false,
+            "expectedPrepareReasonIncludes": "缺少本章细纲",
+            "expectedStructureFileNull": true,
+            "expectedStructureDeclared": false,
+            "controlChapter10ResolveNonNull": true,
+            "controlChapter10Basename": "细纲_第10章.md",
+            "controlChapter10Stage": "tests_allies_enemies"
+          },
+          "split": "dev"
+        },
+        {
+          "id": "N6-02",
+          "family": "N6",
+          "kind": "negative",
+          "templateFamily": "N6-T2-ch10-only-ch1-request",
+          "title": "只有第 10 章细纲请求第 1 章变体 2",
+          "targetChapter": 1,
+          "draftBody": "第 1 章的正文草稿还在校改中，作者手头只有一句大致的开场提示，尚未把开场正式写进细纲。\n\n灯塔背后的老井泛着白沫，这个画面本来只是随手记在便签上的一句话，作者自己还没决定要不要把它放在第一章开头。\n\n灯塔那边的灯今晚亮得比往常晚了一点，渡口的船都早早收进了湾里，远处有人提着灯笼沿着防潮堤慢慢走过来。雨港的清晨照例有卖豆腐脑的梆子声，一声一声从巷口传进来，跟往年没什么两样。\n\n风从海面上吹过来，带着咸腥气。眼前这一页纸还空着大半，等着一份真正属于第 1 章的细纲。写作者坐在灯下涂涂改改，划掉了两个开头，又添了半行关于潮水的环境描写。\n\n大纲目录里躺着的另一份文件属于很靠后的章节，纸页边角画满了外海暗流与陌生船旗的记号，人物也已经走到了离雨港很远的地方。那份文件里写的地名、时间和船上货物，跟眼前这一章开头要交代的灯室日常完全对不上。\n\n如果写作者图省事，直接把那份靠后章节的骨架抽出来套在第一章头上，读的人第一眼就会看见还没出场的人物关系和莫名其妙的心理创伤。所以编辑在看稿时反复强调：缺哪一章的细纲就回哪一章去补，绝不能从后头随手拽一份来顶替。",
+          "outline": {
+            "stage": "ordinary_world",
+            "track": "main",
+            "function": "目标章本应拥有属于第 1 章自己的细纲（本样本故意不提供）",
+            "turn": "缺失细纲时必须阻断运行，不得借用第 10 章的阶段卡",
+            "arc": "无细纲 → 阻断补纲",
+            "end_state": "resolveOutlineFile(1) 为 null，prepareChapterRun blocked",
+            "required_scenes": [],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": true,
+          "onlyOutlines": {
+            "10": {
+              "stage": "ordeal",
+              "track": "pov-shen",
+              "function": "第 10 章自己的阶段功能（回归标记型（带 regression:true））",
+              "turn": "第 10 章自己的关键转折，绝不能被第 1 章借用：灯塔背后的老井泛着白沫",
+              "arc": "第 10 章弧光起点 → 第 10 章弧光终点",
+              "end_state": "第 10 章终态",
+              "regression": true,
+              "required_scenes": [],
+              "story_time": "第 10 章独立时间锚点"
+            }
+          },
+          "expect": {
+            "mode": "missing-outline-misbind-guard",
+            "requestedChapter": 1,
+            "existingOnlyOutlineChapter": 10,
+            "existingOutlineFileName": "细纲_第10章.md",
+            "expectedResolveChapter1Null": true,
+            "expectedPrepareStatus": "blocked",
+            "expectedPrepareOk": false,
+            "expectedPrepareReasonIncludes": "缺少本章细纲",
+            "expectedStructureFileNull": true,
+            "expectedStructureDeclared": false,
+            "controlChapter10ResolveNonNull": true,
+            "controlChapter10Basename": "细纲_第10章.md",
+            "controlChapter10Stage": "ordeal"
+          },
+          "split": "dev"
+        },
+        {
+          "id": "N6-03",
+          "family": "N6",
+          "kind": "negative",
+          "templateFamily": "N6-T3-ch10-only-ch1-request",
+          "title": "只有第 10 章细纲请求第 1 章变体 3",
+          "targetChapter": 1,
+          "draftBody": "第 1 章的正文草稿还在校改中，作者手头只有一句大致的开场提示，尚未把开场正式写进细纲。\n\n旧仓库门缝里透出一线光，这个画面本来只是随手记在便签上的一句话，作者自己还没决定要不要把它放在第一章开头。\n\n灯塔那边的灯今晚亮得比往常晚了一点，渡口的船都早早收进了湾里，远处有人提着灯笼沿着防潮堤慢慢走过来。雨港的清晨照例有卖豆腐脑的梆子声，一声一声从巷口传进来，跟往年没什么两样。\n\n风从海面上吹过来，带着咸腥气。眼前这一页纸还空着大半，等着一份真正属于第 1 章的细纲。写作者坐在灯下涂涂改改，划掉了两个开头，又添了半行关于潮水的环境描写。\n\n大纲目录里躺着的另一份文件属于很靠后的章节，纸页边角画满了外海暗流与陌生船旗的记号，人物也已经走到了离雨港很远的地方。那份文件里写的地名、时间和船上货物，跟眼前这一章开头要交代的灯室日常完全对不上。\n\n如果写作者图省事，直接把那份靠后章节的骨架抽出来套在第一章头上，读的人第一眼就会看见还没出场的人物关系和莫名其妙的心理创伤。所以编辑在看稿时反复强调：缺哪一章的细纲就回哪一章去补，绝不能从后头随手拽一份来顶替。",
+          "outline": {
+            "stage": "ordinary_world",
+            "track": "main",
+            "function": "目标章本应拥有属于第 1 章自己的细纲（本样本故意不提供）",
+            "turn": "缺失细纲时必须阻断运行，不得借用第 10 章的阶段卡",
+            "arc": "无细纲 → 阻断补纲",
+            "end_state": "resolveOutlineFile(1) 为 null，prepareChapterRun blocked",
+            "required_scenes": [],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": true,
+          "onlyOutlines": {
+            "10": {
+              "stage": "call_to_adventure",
+              "track": "pov-shen",
+              "function": "第 10 章自己的阶段功能（倒叙插叙型（带 story_time））",
+              "turn": "第 10 章自己的关键转折，绝不能被第 1 章借用：旧仓库门缝里透出一线光",
+              "arc": "第 10 章弧光起点 → 第 10 章弧光终点",
+              "end_state": "第 10 章终态",
+              "required_scenes": [],
+              "story_time": "第 10 章独立时间锚点"
+            }
+          },
+          "expect": {
+            "mode": "missing-outline-misbind-guard",
+            "requestedChapter": 1,
+            "existingOnlyOutlineChapter": 10,
+            "existingOutlineFileName": "细纲_第10章.md",
+            "expectedResolveChapter1Null": true,
+            "expectedPrepareStatus": "blocked",
+            "expectedPrepareOk": false,
+            "expectedPrepareReasonIncludes": "缺少本章细纲",
+            "expectedStructureFileNull": true,
+            "expectedStructureDeclared": false,
+            "controlChapter10ResolveNonNull": true,
+            "controlChapter10Basename": "细纲_第10章.md",
+            "controlChapter10Stage": "call_to_adventure"
+          },
+          "split": "dev"
+        },
+        {
+          "id": "N6-04",
+          "family": "N6",
+          "kind": "negative",
+          "templateFamily": "N6-T4-ch10-only-ch1-request",
+          "title": "只有第 10 章细纲请求第 1 章变体 4",
+          "targetChapter": 1,
+          "draftBody": "第 1 章的正文草稿还在校改中，作者手头只有一句大致的开场提示，尚未把开场正式写进细纲。\n\n渡口尽头的缆桩被人锯断，这个画面本来只是随手记在便签上的一句话，作者自己还没决定要不要把它放在第一章开头。\n\n灯塔那边的灯今晚亮得比往常晚了一点，渡口的船都早早收进了湾里，远处有人提着灯笼沿着防潮堤慢慢走过来。雨港的清晨照例有卖豆腐脑的梆子声，一声一声从巷口传进来，跟往年没什么两样。\n\n风从海面上吹过来，带着咸腥气。眼前这一页纸还空着大半，等着一份真正属于第 1 章的细纲。写作者坐在灯下涂涂改改，划掉了两个开头，又添了半行关于潮水的环境描写。\n\n大纲目录里躺着的另一份文件属于很靠后的章节，纸页边角画满了外海暗流与陌生船旗的记号，人物也已经走到了离雨港很远的地方。那份文件里写的地名、时间和船上货物，跟眼前这一章开头要交代的灯室日常完全对不上。\n\n如果写作者图省事，直接把那份靠后章节的骨架抽出来套在第一章头上，读的人第一眼就会看见还没出场的人物关系和莫名其妙的心理创伤。所以编辑在看稿时反复强调：缺哪一章的细纲就回哪一章去补，绝不能从后头随手拽一份来顶替。",
+          "outline": {
+            "stage": "ordinary_world",
+            "track": "main",
+            "function": "目标章本应拥有属于第 1 章自己的细纲（本样本故意不提供）",
+            "turn": "缺失细纲时必须阻断运行，不得借用第 10 章的阶段卡",
+            "arc": "无细纲 → 阻断补纲",
+            "end_state": "resolveOutlineFile(1) 为 null，prepareChapterRun blocked",
+            "required_scenes": [],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": true,
+          "onlyOutlines": {
+            "10": {
+              "stage": "approach_to_the_innermost_cave",
+              "track": "pov-shen",
+              "function": "第 10 章自己的阶段功能（副轨声明型（track 为 pov-shen））",
+              "turn": "第 10 章自己的关键转折，绝不能被第 1 章借用：渡口尽头的缆桩被人锯断",
+              "arc": "第 10 章弧光起点 → 第 10 章弧光终点",
+              "end_state": "第 10 章终态",
+              "required_scenes": [],
+              "story_time": "第 10 章独立时间锚点"
+            }
+          },
+          "expect": {
+            "mode": "missing-outline-misbind-guard",
+            "requestedChapter": 1,
+            "existingOnlyOutlineChapter": 10,
+            "existingOutlineFileName": "细纲_第10章.md",
+            "expectedResolveChapter1Null": true,
+            "expectedPrepareStatus": "blocked",
+            "expectedPrepareOk": false,
+            "expectedPrepareReasonIncludes": "缺少本章细纲",
+            "expectedStructureFileNull": true,
+            "expectedStructureDeclared": false,
+            "controlChapter10ResolveNonNull": true,
+            "controlChapter10Basename": "细纲_第10章.md",
+            "controlChapter10Stage": "approach_to_the_innermost_cave"
+          },
+          "split": "held-out"
+        },
+        {
+          "id": "N6-05",
+          "family": "N6",
+          "kind": "negative",
+          "templateFamily": "N6-T5-ch10-only-ch1-request",
+          "title": "只有第 10 章细纲请求第 1 章变体 5",
+          "targetChapter": 1,
+          "draftBody": "第 1 章的正文草稿还在校改中，作者手头只有一句大致的开场提示，尚未把开场正式写进细纲。\n\n暗渠里的水忽然变浑了，这个画面本来只是随手记在便签上的一句话，作者自己还没决定要不要把它放在第一章开头。\n\n灯塔那边的灯今晚亮得比往常晚了一点，渡口的船都早早收进了湾里，远处有人提着灯笼沿着防潮堤慢慢走过来。雨港的清晨照例有卖豆腐脑的梆子声，一声一声从巷口传进来，跟往年没什么两样。\n\n风从海面上吹过来，带着咸腥气。眼前这一页纸还空着大半，等着一份真正属于第 1 章的细纲。写作者坐在灯下涂涂改改，划掉了两个开头，又添了半行关于潮水的环境描写。\n\n大纲目录里躺着的另一份文件属于很靠后的章节，纸页边角画满了外海暗流与陌生船旗的记号，人物也已经走到了离雨港很远的地方。那份文件里写的地名、时间和船上货物，跟眼前这一章开头要交代的灯室日常完全对不上。\n\n如果写作者图省事，直接把那份靠后章节的骨架抽出来套在第一章头上，读的人第一眼就会看见还没出场的人物关系和莫名其妙的心理创伤。所以编辑在看稿时反复强调：缺哪一章的细纲就回哪一章去补，绝不能从后头随手拽一份来顶替。",
+          "outline": {
+            "stage": "ordinary_world",
+            "track": "main",
+            "function": "目标章本应拥有属于第 1 章自己的细纲（本样本故意不提供）",
+            "turn": "缺失细纲时必须阻断运行，不得借用第 10 章的阶段卡",
+            "arc": "无细纲 → 阻断补纲",
+            "end_state": "resolveOutlineFile(1) 为 null，prepareChapterRun blocked",
+            "required_scenes": [],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": true,
+          "onlyOutlines": {
+            "10": {
+              "stage": "refusal_of_the_call",
+              "track": "pov-shen",
+              "function": "第 10 章自己的阶段功能（多要素复合型（含 arc/turn））",
+              "turn": "第 10 章自己的关键转折，绝不能被第 1 章借用：暗渠里的水忽然变浑了",
+              "arc": "第 10 章弧光起点 → 第 10 章弧光终点",
+              "end_state": "第 10 章终态",
+              "required_scenes": [],
+              "story_time": "第 10 章独立时间锚点"
+            }
+          },
+          "expect": {
+            "mode": "missing-outline-misbind-guard",
+            "requestedChapter": 1,
+            "existingOnlyOutlineChapter": 10,
+            "existingOutlineFileName": "细纲_第10章.md",
+            "expectedResolveChapter1Null": true,
+            "expectedPrepareStatus": "blocked",
+            "expectedPrepareOk": false,
+            "expectedPrepareReasonIncludes": "缺少本章细纲",
+            "expectedStructureFileNull": true,
+            "expectedStructureDeclared": false,
+            "controlChapter10ResolveNonNull": true,
+            "controlChapter10Basename": "细纲_第10章.md",
+            "controlChapter10Stage": "refusal_of_the_call"
+          },
+          "split": "held-out"
+        }
+      ],
+      "splitPolicy": "index 0..2 -> dev, index 3..4 -> held-out（按 templateFamily 分组切分，零跨集泄漏）"
+    },
+    {
+      "id": "W1",
+      "kind": "weak",
+      "description": "弱文学场景：目标无阻碍、首尾价值电荷不变。代码机械层不要求报 blocking；用 mock 回执演示带逐字证据的 review 进入作者裁决、无证据降级 advisory",
+      "targetRules": [],
+      "samples": [
+        {
+          "id": "W1-01",
+          "family": "W1",
+          "kind": "weak",
+          "templateFamily": "W1-T1-mend-nets-tea",
+          "title": "平淡日常：渡口补网喝茶",
+          "targetChapter": 6,
+          "draftBody": "午后的太阳晒得石滩暖洋洋的，阿禾坐在渡口补渔网，梭子穿来穿去，动作不快也不慢。沈桥蹲在旁边帮她递麻线，递一卷，她就接一卷，谁也没提什么要紧事。\n\n阿禾把补好的渔网叠成方方正正的一摞，又用绳子捆了两道。船还在水上好好地漂着，今天的水情也平平稳稳，她半点不用发愁船行的债，因为昨日刚结过一笔脚钱。\n\n老宋提来一壶热姜茶，给他们一人倒了一碗。茶有点烫嘴，姜味很浓，沈桥吹了吹浮在上面的热气，一口一口慢慢喝完，身上暖融融的。\n\n三个人在渡口晒到日头偏西，说了些谁家的猫又偷鱼干、哪条巷子的豆腐脑今天涨了一文之类的闲话。走的时候彼此心里跟来的时候一样踏实，关系还是那么好。",
+          "outline": {
+            "stage": "tests_allies_enemies",
+            "track": "main",
+            "function": "日常过渡：人物相处维系既有默契",
+            "turn": "首尾信任状态保持不变（刻意平淡的日常场景）",
+            "arc": "按本章情境推进",
+            "end_state": "首尾信任状态保持不变（刻意平淡的日常场景）",
+            "required_scenes": [
+              "阿禾把补好的渔网叠成方方正正的一摞",
+              "老宋提来一壶热姜茶"
+            ],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "weak-scene-rubric-demo",
+            "maxChainBlocking": 0,
+            "mechanicalDoesNotJudgeLiteraryFlatness": true,
+            "evidenceSentence": "阿禾把补好的渔网叠成方方正正的一摞",
+            "fakeEvidence": "他猛地把桌上的铜灯砸向地面，碎玻璃溅了阿禾一身（原文无此句-0）",
+            "rubricExpect": {
+              "evidencedReview": {
+                "verifiedEvidence": true,
+                "gate": "review_required",
+                "status": "awaiting_author",
+                "verdict": "review"
+              },
+              "ungroundedReview": {
+                "unverifiedEvidence": true,
+                "gate": "advisory",
+                "status": "ready_to_commit",
+                "verdict": "pass"
+              }
+            }
+          },
+          "split": "dev"
+        },
+        {
+          "id": "W1-02",
+          "family": "W1",
+          "kind": "weak",
+          "templateFamily": "W1-T2-dry-salt-sweep-yard",
+          "title": "平淡日常：晒盐场翻盐",
+          "targetChapter": 6,
+          "draftBody": "晒盐场的盐池一片雪白，风把咸味吹得满场都是。盐工们趁着好日头把盐粒翻得松松的，木耙划过盐层，发出细碎的沙沙声，听着就让人犯困。\n\n沈桥来送灯室领料的单子，顺道在盐场边站了一会儿。管事的很和气，给他指了指水沟的方向，还夸他上次送的灯油分量足，一个字都没为难他。\n\n单子交接得很顺利，沈桥帮忙把盐耙靠在墙根，又看了看整整齐齐码好的盐包。场里的盐已经晒够数了，仓里的存盐也够全镇吃到年底，人人都挺安心。\n\n回去的路上他买了块芝麻糖，边走边吃，甜味淡淡的。太阳照在盐粒上亮晶晶的，他心里觉得日子就这样过下去挺好的，什么变化也没有发生。",
+          "outline": {
+            "stage": "tests_allies_enemies",
+            "track": "main",
+            "function": "日常过渡：人物相处维系既有默契",
+            "turn": "首尾信任状态保持不变（刻意平淡的日常场景）",
+            "arc": "按本章情境推进",
+            "end_state": "首尾信任状态保持不变（刻意平淡的日常场景）",
+            "required_scenes": [
+              "把盐粒翻得松松的",
+              "沈桥帮忙把盐耙靠在墙根"
+            ],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "weak-scene-rubric-demo",
+            "maxChainBlocking": 0,
+            "mechanicalDoesNotJudgeLiteraryFlatness": true,
+            "evidenceSentence": "沈桥帮忙把盐耙靠在墙根",
+            "fakeEvidence": "他猛地把桌上的铜灯砸向地面，碎玻璃溅了阿禾一身（原文无此句-1）",
+            "rubricExpect": {
+              "evidencedReview": {
+                "verifiedEvidence": true,
+                "gate": "review_required",
+                "status": "awaiting_author",
+                "verdict": "review"
+              },
+              "ungroundedReview": {
+                "unverifiedEvidence": true,
+                "gate": "advisory",
+                "status": "ready_to_commit",
+                "verdict": "pass"
+              }
+            }
+          },
+          "split": "dev"
+        },
+        {
+          "id": "W1-03",
+          "family": "W1",
+          "kind": "weak",
+          "templateFamily": "W1-T3-weigh-rice-beans",
+          "title": "平淡日常：粮铺称米分豆",
+          "targetChapter": 6,
+          "draftBody": "粮铺里弥漫着炒黄豆的香味，掌柜戴着老花镜坐在柜台后头记账。沈桥来帮灯室买米，把布袋递过去，掌柜笑呵呵地接过来，一点磕绊都没有。\n\n掌柜用小铜秤称好两升米，秤杆平平的，又往上添了一小把，说是给学徒的添头。沈桥道了谢，把米袋扎紧，分量足足的，拎在手里沉甸甸。\n\n旁边的黄豆在竹匾里滚成圆圆的一堆，有个小孩伸手抓了一把，掌柜的也不恼，只笑着把孩子的手往外轻轻推了推，又塞给他两颗炒熟的豆子。\n\n沈桥付了铜钱，铜钱在木匣子里叮当作响。他提着米走出铺子，天蓝蓝的，风也不大，灯室今晚的米有着落了，他心里跟进去时一样安稳舒坦。",
+          "outline": {
+            "stage": "tests_allies_enemies",
+            "track": "main",
+            "function": "日常过渡：人物相处维系既有默契",
+            "turn": "首尾信任状态保持不变（刻意平淡的日常场景）",
+            "arc": "按本章情境推进",
+            "end_state": "首尾信任状态保持不变（刻意平淡的日常场景）",
+            "required_scenes": [
+              "掌柜用小铜秤称好两升米",
+              "黄豆在竹匾里滚成圆圆的一堆"
+            ],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "weak-scene-rubric-demo",
+            "maxChainBlocking": 0,
+            "mechanicalDoesNotJudgeLiteraryFlatness": true,
+            "evidenceSentence": "掌柜用小铜秤称好两升米",
+            "fakeEvidence": "他猛地把桌上的铜灯砸向地面，碎玻璃溅了阿禾一身（原文无此句-2）",
+            "rubricExpect": {
+              "evidencedReview": {
+                "verifiedEvidence": true,
+                "gate": "review_required",
+                "status": "awaiting_author",
+                "verdict": "review"
+              },
+              "ungroundedReview": {
+                "unverifiedEvidence": true,
+                "gate": "advisory",
+                "status": "ready_to_commit",
+                "verdict": "pass"
+              }
+            }
+          },
+          "split": "dev"
+        },
+        {
+          "id": "W1-04",
+          "family": "W1",
+          "kind": "weak",
+          "templateFamily": "W1-T4-clean-lamp-shades",
+          "title": "平淡日常：擦灯罩与晒灯芯",
+          "targetChapter": 6,
+          "draftBody": "连续阴天之后出了个不大不小的太阳，正好把灯室里的零碎家什搬出来晒晒。沈桥端了木盆打水，玻璃灯罩擦得透亮，他举起来对着太阳看，连一点指印都没有。\n\n老宋把剪好的灯芯排在竹筛里，长短分好，粗细也分好，摆得整整齐齐。师徒两个配合得很默契，一个人递剪刀，一个人摆灯芯，半天没说几句话也不觉得闷。\n\n灯室里常用的备用灯芯还够用好几个月，煤油罐也满满当当，老宋昨晚刚盘过库，账实分毫不差。今天这些活只是照例保养，多干一点少干一点都不碍事。\n\n晒到晌午，沈桥把家什一件件搬回去摆好，原样归位。屋里还是原来那股煤油味，师徒两个对看了一眼都笑了笑，谁心里也没多装一件心事。",
+          "outline": {
+            "stage": "tests_allies_enemies",
+            "track": "main",
+            "function": "日常过渡：人物相处维系既有默契",
+            "turn": "首尾信任状态保持不变（刻意平淡的日常场景）",
+            "arc": "按本章情境推进",
+            "end_state": "首尾信任状态保持不变（刻意平淡的日常场景）",
+            "required_scenes": [
+              "玻璃灯罩擦得透亮",
+              "老宋把剪好的灯芯排在竹筛里"
+            ],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "weak-scene-rubric-demo",
+            "maxChainBlocking": 0,
+            "mechanicalDoesNotJudgeLiteraryFlatness": true,
+            "evidenceSentence": "玻璃灯罩擦得透亮",
+            "fakeEvidence": "他猛地把桌上的铜灯砸向地面，碎玻璃溅了阿禾一身（原文无此句-3）",
+            "rubricExpect": {
+              "evidencedReview": {
+                "verifiedEvidence": true,
+                "gate": "review_required",
+                "status": "awaiting_author",
+                "verdict": "review"
+              },
+              "ungroundedReview": {
+                "unverifiedEvidence": true,
+                "gate": "advisory",
+                "status": "ready_to_commit",
+                "verdict": "pass"
+              }
+            }
+          },
+          "split": "held-out"
+        },
+        {
+          "id": "W1-05",
+          "family": "W1",
+          "kind": "weak",
+          "templateFamily": "W1-T5-wait-ferry-chat",
+          "title": "平淡日常：等摆渡船闲聊",
+          "targetChapter": 6,
+          "draftBody": "早市散了以后，木码头上还坐着七八个等船的人，有的打盹，有的剥花生。江面风平浪静，渡船的帆在远处慢慢往这边移，看着一点也不着急。\n\n两个挑菜的汉子收起扁担，把空箩筐摞在一起，商量着回去先浇菜地还是先去喝碗豆腐汤。旁边有人插了一句说东市的豆芽更便宜，大家就顺着聊起菜价来。\n\n摆渡船慢慢靠上木码头，船老大把跳板搭好，客人们排成松松垮垮的一队，一个接一个上船，没有人争抢，船老大挨个收船钱，还多找了人两个铜钱。\n\n沈桥坐在码头边的石墩上看完了这一趟，他也只是顺路歇歇脚，没有什么非办不可的事。等船开远了，他拍拍裤子上的灰站起来往回走，心里平平静静的。",
+          "outline": {
+            "stage": "tests_allies_enemies",
+            "track": "main",
+            "function": "日常过渡：人物相处维系既有默契",
+            "turn": "首尾信任状态保持不变（刻意平淡的日常场景）",
+            "arc": "按本章情境推进",
+            "end_state": "首尾信任状态保持不变（刻意平淡的日常场景）",
+            "required_scenes": [
+              "摆渡船慢慢靠上木码头",
+              "两个挑菜的汉子收起扁担"
+            ],
+            "story_time": "雨港潮汛当夜"
+          },
+          "outlineOverrides": {},
+          "extraOutlines": {},
+          "skipBaseOutlines": false,
+          "onlyOutlines": null,
+          "expect": {
+            "mode": "weak-scene-rubric-demo",
+            "maxChainBlocking": 0,
+            "mechanicalDoesNotJudgeLiteraryFlatness": true,
+            "evidenceSentence": "两个挑菜的汉子收起扁担",
+            "fakeEvidence": "他猛地把桌上的铜灯砸向地面，碎玻璃溅了阿禾一身（原文无此句-4）",
+            "rubricExpect": {
+              "evidencedReview": {
+                "verifiedEvidence": true,
+                "gate": "review_required",
+                "status": "awaiting_author",
+                "verdict": "review"
+              },
+              "ungroundedReview": {
+                "unverifiedEvidence": true,
+                "gate": "advisory",
+                "status": "ready_to_commit",
+                "verdict": "pass"
+              }
+            }
+          },
+          "split": "held-out"
+        }
+      ],
+      "splitPolicy": "index 0..2 -> dev, index 3..4 -> held-out（按 templateFamily 分组切分，零跨集泄漏）"
+    }
+  ]
+}

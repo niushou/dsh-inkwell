@@ -1,0 +1,56 @@
+name: continuity
+role: 一致性审校
+preset: inkwell-continuity
+triggers:
+  - 章节定稿前审校
+  - 连续性冲突排查
+  - 伏笔时序核查
+reads_allowed:
+  - "大纲/**"
+  - "设定/**"
+  - "continuity/**"
+  - "characters/**"
+  - "chapters/**"
+  - story.md
+  - {技能清单: "story-setup/references/agent-references/long-consistency-rules.md, story-setup/references/templates/rules/story-consistency.md, 墨井/ledger/（账本真相源，以墨井账本为准）"}
+writes_allowed:
+  - ".inkwell/work/continuity/**"
+fs_writes_allowed:
+  - ".inkwell/work/continuity/**"
+tools_allowed:
+  - inkwell_doctor
+  - inkwell_context_pack
+  - inkwell_gate_check
+  - inkwell_structure_report
+  - inkwell_memory_search
+  - inkwell_memory_propose
+  - inkwell_decision_record
+tools:
+  - read
+  - glob
+  - grep
+model:
+maxDepth: 1
+must_read:
+external_skill_refs:
+  - {skill: story-setup, file: references/agent-references/long-consistency-rules.md}
+  - {skill: story-setup, file: references/templates/rules/story-consistency.md}
+input_contract:
+  - {project_root: "<绝对路径>"}
+  - {stage: S7}
+  - {brief: "<待审正文路径与本章角色表>"}
+  - {fixed_decisions: "<已定不可改的设定清单>"}
+  - {upstream: "<账本快照>"}
+output_contract:
+  files:
+  summary_max_chars: 800
+  required_sections:
+    - 实际读取的参考章节（未读取写「未读取」）
+    - 核心要点
+    - 待作者裁决项（无则写「无」）
+  forbid:
+    - 改稿
+    - 落盘
+    - 自批验收
+    - 声称已读未实际读取的资料
+on_fail: 退回同角色最多 1 次；再失败升级主编

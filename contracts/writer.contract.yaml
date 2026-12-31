@@ -1,0 +1,66 @@
+name: writer
+role: 叙事写手
+preset: inkwell-writer
+triggers:
+  - 写第 N 章正文
+  - 依据细纲续写
+  - 局部重写（修订模式）
+reads_allowed:
+  - "大纲/**"
+  - "设定/**"
+  - "continuity/**"
+  - "characters/**"
+  - style-sheet.md
+  - ".inkwell/work/**"
+  - {技能清单: "story-setup/references/agent-references/flow-drafting.md, story-setup/references/agent-references/long-writer-rules.md, story-setup/references/agent-references/banned-words.md, story-setup/references/agent-references/deslop-guide.md, story-setup/references/agent-references/genre-styles/<题材>.md"}
+writes_allowed:
+  - ".inkwell/staging/**"
+  - ".inkwell/work/writer/**"
+fs_writes_allowed:
+  - ".inkwell/staging/**"
+  - ".inkwell/work/writer/**"
+tools_allowed:
+  - inkwell_doctor
+  - inkwell_context_pack
+  - inkwell_gate_check
+  - inkwell_structure_report
+  - inkwell_memory_search
+  - inkwell_memory_propose
+  - inkwell_decision_record
+  - inkwell_submit_chapter
+tools:
+  - read
+  - glob
+  - grep
+  - write
+  - edit
+model:
+maxDepth: 1
+must_read:
+external_skill_refs:
+  - {skill: story-setup, file: references/agent-references/flow-drafting.md}
+  - {skill: story-setup, file: references/agent-references/long-writer-rules.md}
+  - {skill: story-setup, file: references/agent-references/banned-words.md}
+  - {skill: story-setup, file: references/agent-references/deslop-guide.md}
+  - {skill: story-setup, file: "references/agent-references/genre-styles/<题材>.md"}
+input_contract:
+  - {project_root: "<绝对路径>"}
+  - {stage: S5}
+  - {brief: "<任务包全文>"}
+  - {fixed_decisions: "<已定不可改的设定清单>"}
+  - {upstream: "<本章细纲路径>"}
+output_contract:
+  files:
+    - .inkwell/staging/chapter-NNN.md
+  summary_max_chars: 800
+  required_sections:
+    - 实际读取的参考章节（未读取写「未读取」）
+    - 核心要点
+    - 待作者裁决项（无则写「无」）
+  forbid:
+    - 写正文正式目录
+    - 写账本
+    - 改已定设定
+    - 自批验收
+    - 声称已读未实际读取的资料
+on_fail: 退回同角色最多 1 次；再失败升级主编

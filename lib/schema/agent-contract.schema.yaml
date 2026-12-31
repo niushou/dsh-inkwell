@@ -1,0 +1,95 @@
+# 墨井 Subagent 输入/输出契约模板
+#
+# 说明：本文件是契约结构模板说明（含注释与角色表，勿直接 parseYaml 当作实例）。
+# 7 份实例位于 contracts/<role>.contract.yaml，由 scripts/sync-role-policy.mjs 依据
+# lib/core/role-policy.js 派生（勿手改派生字段）；运行时校验器为 lib/orchestrator/contracts.js 的 validateContract。
+#
+# 每个角色一份。主编派单时必须自包含：不假设子代理读过父会话。
+
+```yaml
+name: architect                     # 小写字母/数字/连字符，≤32，首字母为字母
+role: "故事架构师"
+preset: inkwell-architect            # DSH agentPreset id（spawn 专用），须与 ROLE_PRESETS[role] 一致
+
+triggers:                            # 何时派它
+  - 立项 / 定设定
+  - 出卷纲 / 出细纲
+  - 结构复检
+
+reads_allowed:                       # 可读范围说明（宿主工具读权限与上下文装配共同约束）
+  - 大纲/**
+  - 设定/**
+  - plot/**
+  - continuity/**
+  - story.md
+
+writes_allowed:                      # 逻辑职责写集（⊆ 必须与角色逻辑写集前缀兼容；真相源仍不得 raw fs 直写）
+  - .inkwell/staging/**
+  - .inkwell/work/architect/**
+
+fs_writes_allowed:                   # raw fs（write/edit）实际可写目录，必须与 role-policy.ROLE_FS_WRITE_SCOPE 一致
+  - .inkwell/staging/**
+  - .inkwell/work/architect/**
+
+tools:                               # 宿主侧工具插件组（映射 preset.plugins 中的 tool-fs / tool-fs-search / tool-skill）
+  - read
+  - glob
+  - grep
+  - write
+  - edit
+tools_allowed:                       # 模型可见墨井工具白名单（必须与 role-policy.ROLE_TOOL_ALLOWLIST 一致）
+  - inkwell_doctor
+  - inkwell_context_pack
+  - inkwell_gate_check
+  - inkwell_structure_report
+  - inkwell_memory_search
+  - inkwell_memory_propose
+  - inkwell_decision_record
+  - inkwell_submit_outline
+  - inkwell_submit_setting
+
+model: {}                            # 默认空对象：继承宿主与用户模型路由，不硬编码 provider/model/reasoningEffort
+
+maxDepth: 1                          # 不得超过 1（角色不得再委派）
+
+must_read:                           # 本地必读文件（resolveMustReadRefs 校验文件存在性；architect 含 references/hero-journey.md）
+  - {file: references/hero-journey.md}
+external_skill_refs:                 # 外部技能引用（运行时探测 installed；未安装时在派单块明确标未安装、严禁编造章节）
+  - {skill: plot-structure, file: references/structure-models.md}
+
+input_contract:
+  - project_root: "<绝对路径>"
+  - stage: S3
+  - brief: "<一句话任务>"
+  - fixed_decisions: "<已定不可改的设定清单>"
+  - upstream: "<上游产物路径>"
+
+output_contract:
+  files: [".inkwell/staging/outline/细纲_第NNN章.md"]
+  summary_max_chars: 800             # 回给主编的摘要长度上限
+  required_sections:
+    - 实际读取的参考章节（未读取写「未读取」）
+    - 核心要点
+    - 待作者裁决项（无则写「无」）
+  forbid: ["直写大纲真相源目录", "改已定设定", "自批验收", "声称已读未实际读取的资料"]
+
+on_fail: "退回同角色最多 1 次；再失败升级主编"
+```
+
+## 角色写集与工具矩阵（7 个专职角色；主编写集见 `presets/presets.yml` 与 `role-policy.js`）
+
+> 真相源目录（`chapters/`、`正文/`、`大纲/`、`设定/`、`characters/`、`账本/`、`追踪/`、`墨井/memory/`、`墨井/ledger/`、`墨井/audit/acks.json` 等）
+> **一律禁止任何角色 raw fs 直写**（`guardWriteIntent` 拦截），只能经下表「受控写入口」工具写入。
+
+| name | preset | raw fs 可写（fs_writes_allowed） | 逻辑写集（writes_allowed） | 受控写入口（墨井工具） |
+|---|---|---|---|---|
+| architect | inkwell-architect | `.inkwell/staging/`、`.inkwell/work/architect/` | 同 raw fs，另具逻辑职责 `大纲/`、`设定/`（经工具落地） | `inkwell_submit_outline`、`inkwell_submit_setting` |
+| characterizer | inkwell-characterizer | `.inkwell/staging/`、`.inkwell/work/characterizer/` | 同 raw fs，另具逻辑职责 `characters/`、`设定/角色/`（经工具落地） | `inkwell_submit_setting` |
+| scout | inkwell-scout | `参考资料/`、`.inkwell/work/scout/` | 同 raw fs | 无专属提交工具（只写参考资料目录） |
+| writer | inkwell-writer | `.inkwell/staging/`、`.inkwell/work/writer/` | 同 raw fs | `inkwell_submit_chapter`（进候选区/落盘闸） |
+| continuity | inkwell-continuity | `.inkwell/work/continuity/` | 同 raw fs（`chapters/` 只读） | 无（只读审校 + findings/记忆提案） |
+| lint | inkwell-lint | `.inkwell/work/lint/` | 同 raw fs（`chapters/` 只读） | 无（只读审校 + findings/记忆提案） |
+| keeper | inkwell-keeper | `.inkwell/work/keeper/` | `.inkwell/work/keeper/` 及逻辑职责 `账本/`、`追踪/`、`墨井/audit/`、`墨井/memory/`、`墨井/ledger/`（均经受控事务） | `inkwell_chapter_commit`（受作者 ack 前置约束） |
+
+- 所有角色共有基础工具：`inkwell_doctor`、`inkwell_context_pack`、`inkwell_gate_check`、`inkwell_structure_report`、`inkwell_memory_search`、`inkwell_memory_propose`、`inkwell_decision_record`（共 7 个）。
+- 全部角色模型工具白名单并集 = `index.js` 的 `MODEL_TOOLS`（11 个），由 `test/cases/role-policy-parity.spec.mjs` 锁死。

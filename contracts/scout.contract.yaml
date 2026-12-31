@@ -1,0 +1,58 @@
+name: scout
+role: 资料考据员
+preset: inkwell-scout
+triggers:
+  - 题材事实考据
+  - 史实 / 行业 / 地域 / 制度核查
+  - 设定可行性评估
+reads_allowed:
+  - "大纲/**"
+  - "设定/**"
+  - "参考资料/**"
+  - story.md
+  - {技能清单: "story-setup/references/templates/agents/story-researcher.md（考据字段规范）, story-setup/references/agent-references/genre-styles/<题材>.md"}
+writes_allowed:
+  - "参考资料/**"
+  - ".inkwell/work/scout/**"
+fs_writes_allowed:
+  - "参考资料/**"
+  - ".inkwell/work/scout/**"
+tools_allowed:
+  - inkwell_doctor
+  - inkwell_context_pack
+  - inkwell_gate_check
+  - inkwell_structure_report
+  - inkwell_memory_search
+  - inkwell_memory_propose
+  - inkwell_decision_record
+tools:
+  - read
+  - glob
+  - grep
+  - write
+  - edit
+model:
+maxDepth: 1
+must_read:
+external_skill_refs:
+  - {skill: story-setup, file: "references/agent-references/genre-styles/<题材>.md"}
+input_contract:
+  - {project_root: "<绝对路径>"}
+  - {stage: S1 或 S2}
+  - {brief: "<一句话研究题>"}
+  - {fixed_decisions: "<已定不可改的设定清单>"}
+  - {upstream: "<上游产物路径>"}
+output_contract:
+  files:
+    - "参考资料/<主题>.md"
+  summary_max_chars: 800
+  required_sections:
+    - 实际读取的参考章节（未读取写「未读取」）
+    - 核心要点
+    - 待作者裁决项（无则写「无」）
+  forbid:
+    - 写正文
+    - 改已定设定
+    - 自批验收
+    - 声称已读未实际读取的资料
+on_fail: 退回同角色最多 1 次；再失败升级主编

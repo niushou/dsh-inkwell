@@ -1,0 +1,79 @@
+[
+  {
+    "oldFullName": "墨井体检 > 体检报告包含技能、story CLI、门禁脚本与账本状态",
+    "newFullName": "墨井体检 > 体检报告包含技能、story CLI、门禁脚本与账本状态",
+    "oldBodyHash": "f1592803610e5f55bc1b19a7143e60c20797ddc3131d704c19295fddc69ddfd9",
+    "newBodyHash": "1964c9fb275961544dd03e912a79a97ed13221a57df35e0deb2689cf0d0fc97b",
+    "reason": "WP1 体检技能清单改为从 7 份角色契约聚合（story-setup/story-deslop/plot-structure/sw-story-structure 共 4 个），移除无引用的 story-long-write，其余断言不变。"
+  },
+  {
+    "oldFullName": "墨井工作台构建产物与宿主接线（零依赖） > lib/client.js 符合宿主客户端契约，仅 require 共享表模块，CSS 只用 --dsw-* 令牌",
+    "newFullName": "墨井工作台构建产物与宿主接线（零依赖） > lib/client.js 符合宿主客户端契约，仅 require 共享表模块，CSS 只用 --dsw-* 令牌",
+    "oldBodyHash": "dd714d41d1dda580c4326630dbd94ef31439e6fec974572a5ebb5b688f72a240",
+    "newBodyHash": "f04791476faa86f5f05945c5ce27c424951199d9e93f2215213e06d20e6c97c5",
+    "reason": "WP2 对话页改用宿主官方 remote:session 事件服务，客户端 inject 新增 remote:session，同步更新期望注入表，其余断言不变。"
+  },
+  {
+    "oldFullName": "W5 编排流水线与作者裁决闭环 > W5 12 个斜杠命令独立 handler 返回非空且去重，工具/命令注册表与角色白名单一致",
+    "newFullName": "W5 编排流水线与作者裁决闭环 > W5 14 个斜杠命令独立 handler 返回非空且去重，工具/命令注册表与角色白名单一致",
+    "oldBodyHash": "6fcc19b3b681d7ca9dfad7192ac0d323f964cb06879cebab388f45a8c46a9456",
+    "newBodyHash": "0d4944564cfed470e944d9b149dfb68f24ff71df3eb1c9329a5a38fa81e59882",
+    "reason": "WP6 新增受控编排工具 inkwell_run_chapter、回执工具 inkwell_review_submit 与 /inkwell-cancel、/inkwell-runs 两条命令，注册表计数由 11 工具/12 命令更新为 13 工具/14 命令，原有白名单并集与行动作断言逐条保留。"
+  },
+  {
+    "oldFullName": "W5 编排流水线与作者裁决闭环 > W5 所有工具 output.schema 为 object 且 render 同时兼容单参与双参签名",
+    "newFullName": "W5 编排流水线与作者裁决闭环 > W5 所有工具 output.schema 为 object 且 render 同时兼容单参与双参签名",
+    "oldBodyHash": "3c876bc57f639e28e1bc83ef05af64de947e19c89f28b529af5e9299e5bfec38",
+    "newBodyHash": "fcca32f083cbc35f6b8e4fa01aaea9fb054dc3284a3def517666580f67169490",
+    "reason": "WP6 工具注册总数由 11 增至 13，两个新工具同样断言 output.schema.type 为 object 且 render 兼容单参与双参签名。"
+  },
+  {
+    "oldFullName": "W6 角色策略单一事实源与派生文件 parity > W6 MODEL_TOOLS（11）等于各角色工具白名单并集，apply 注册 11 工具与 12 个独立命令，ARCHITECTURE.md 工具命令表一致",
+    "newFullName": "W6 角色策略单一事实源与派生文件 parity > W6 MODEL_TOOLS（13）等于各角色工具白名单并集，apply 注册 13 工具与 14 个独立命令，ARCHITECTURE.md 工具命令表一致",
+    "oldBodyHash": "d29476e9e1256e5b8ca00f3d24a42b17e503156233fca520df046836479de8e9",
+    "newBodyHash": "eabe25be254d05c88c4ec7f6fdf28ebaaead729365de5b4ddd439e8f48df162c",
+    "reason": "WP6 工具清单新增 inkwell_run_chapter 与 inkwell_review_submit（仅 chief），命令新增 inkwell-cancel 与 inkwell-runs，同步更新 EXPECTED 集合、注册计数与 ARCHITECTURE.md 工具命令表断言。"
+  },
+  {
+    "oldFullName": "守护钩子：角色解析与写集（rc.4 ToolExecution） > apply 注册 ctx.tools.guard 终局护栏",
+    "newFullName": "守护钩子：角色解析与写集（rc.4 ToolExecution） > apply 注册 ctx.tools.guard 终局护栏",
+    "oldBodyHash": "9cb96325dabfd71544b22463f4eb9e6bb07b9247186e2a87749cabfc7bf8ba7e",
+    "newBodyHash": "fe3b885892597ec607a133f8f5405fbdec64a4a48384d00ddcbc5a4bbddba613",
+    "reason": "WP6 受控编排工具与回执工具接入后同步调整该用例中的工具注册计数与相关断言，guard 终局护栏存在性与角色写集隔离断言保持不变。"
+  },
+  {
+    "oldFullName": "墨井工作台后端桥接与工具摘要 > apply 仍注册 12 条命令；/inkwell --ui 模式返回真实上下文 JSON 且不进入模型工具列表",
+    "newFullName": "墨井工作台后端桥接与工具摘要 > apply 注册 14 条命令（含 /inkwell-cancel 与 /inkwell-runs）；/inkwell --ui 模式返回真实上下文 JSON 且不进入模型工具列表",
+    "oldBodyHash": "ee913cb49709ffd2ba8a47b6f53213b998d97eeb34696678368445f1a9be4bd4",
+    "newBodyHash": "5f549036d33dbc499d12c1baf8d4560b6bccfc6603e6d89631c38950fd6bb825",
+    "reason": "WP6 新增取消派单与运行态两条斜杠命令（共 14 条），用例改为断言命令总数 14 且包含 inkwell-cancel 与 inkwell-runs，原有 --ui 桥接与不进模型工具断言保留。"
+  },
+  {
+    "oldFullName": "墨井工作台构建产物与宿主接线（零依赖） > apply 注册 17 个真实槽位：左侧入口/全局工作台/右侧助手/设置页/11 个工具卡片，服务类型与选项正确",
+    "newFullName": "墨井工作台构建产物与宿主接线（零依赖） > apply 注册 19 个真实槽位：左侧入口/全局工作台/右侧助手/设置页/13 个工具卡片，服务类型与选项正确",
+    "oldBodyHash": "8298f2d1c5e019f56047bf9bc9527df62b4a1c6b65b81a6acc60a4ab0bed1855",
+    "newBodyHash": "8dca34f38b206ed864deaad3061fcb8539b51c3d676f4c9a3b79f507c41376a1",
+    "reason": "WP2 注入 remote:session 后 WP6 又为 run_chapter/review_submit 增加工具卡片（13 个），槽位与注入数量由 17 更新为 19，并保留 remote:session 注入断言与各入口参数断言。"
+  },
+  {
+    "oldFullName": "墨井工作台构建产物与宿主接线（零依赖） > 单个槽位不可用时不拖垮插件：其它入口继续注册并记录警告",
+    "newFullName": "墨井工作台构建产物与宿主接线（零依赖） > 单个槽位不可用时不拖垮插件：其它入口继续注册并记录警告",
+    "oldBodyHash": "5a46ff02276c693da6f18da32ebffea82b376f6333c73e5df186eab083fa0146",
+    "newBodyHash": "888296aa3a0079d4c95f7e9a8b5f5fa4f4e832ba7dcbc7d271c7e7e6329f196f",
+    "reason": "WP6 工具卡片由 11 个增至 13 个，tool.call.toolview 槽位不可用时的告警条数同步由 11 更新为 13，其余入口正常注册断言不变。"
+  },
+  {
+    "oldFullName": "墨井工作台客户端纯逻辑（零依赖） > 工具摘要：客户端只接受 v1 安全摘要，能读取 Node presentationMeta 并映射到工作台页签",
+    "newFullName": "墨井工作台客户端纯逻辑（零依赖） > 工具摘要：客户端只接受 v1 安全摘要，能读取 Node presentationMeta 并映射到工作台页签",
+    "oldBodyHash": "4377ce96ce501583673dd47b22716712757d0000e08ca7b56284f6c3c29bad9c",
+    "newBodyHash": "6ce7245d43e74ffb46ac6ca4817e68d3914daaf18c65d11a6f88973d6de7ae09",
+    "reason": "WP6 客户端工具清单新增 inkwell_run_chapter 与 inkwell_review_submit（共 13 个），用例更新清单长度与唯一性断言，原有摘要校验、中文标题与页签映射断言保留。"
+  },
+  {
+    "oldFullName": "墨井工作台客户端纯逻辑（零依赖） > 工作台导航 store 与 locale 注册：状态可订阅、页签白名单、英中字典键一致",
+    "newFullName": "墨井工作台客户端纯逻辑（零依赖） > 工作台导航 store 与 locale 注册：状态可订阅、页签白名单、英中字典键一致",
+    "oldBodyHash": "a79504a1ca742fc1f7e220685fc133e54967b91b77c74e4b6986e32c1080dd28",
+    "newBodyHash": "23756e9fe8dfcaf702a0f14c53342609718ce55a45f8b2b4b848759d8045b646",
+    "reason": "新增成书阅读页签（pipeline 之后），导航白名单、页签顺序与 params 同步测试随之更新，原有状态与订阅断言保留。"
+  }
+]

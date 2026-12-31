@@ -1,0 +1,2429 @@
+{
+  "passed": 296,
+  "failed": 0,
+  "executed": 296,
+  "registered": 296,
+  "filtered": 0,
+  "totals": {
+    "passed": 296,
+    "failed": 0,
+    "executed": 296,
+    "registered": 296,
+    "filtered": 0
+  },
+  "filters": [],
+  "timeoutMs": 30000,
+  "durationMs": 16146,
+  "failures": [],
+  "tests": [
+    {
+      "suite": "W2 放行凭据",
+      "name": "acks.json 损坏抛 ACK_STORE_CORRUPT、不被写入覆盖且门禁 fail-closed",
+      "fullName": "W2 放行凭据 > acks.json 损坏抛 ACK_STORE_CORRUPT、不被写入覆盖且门禁 fail-closed",
+      "status": "passed",
+      "durationMs": 41,
+      "bodyHash": "67c593171809d0cf996e3771ed1f27c2a0c89df5e5e94f1c7f9723025e176872"
+    },
+    {
+      "suite": "W2 放行凭据",
+      "name": "非法 scope/by/chapter/sha/reason 一律 ACK_INVALID 且不产生落盘副作用",
+      "fullName": "W2 放行凭据 > 非法 scope/by/chapter/sha/reason 一律 ACK_INVALID 且不产生落盘副作用",
+      "status": "passed",
+      "durationMs": 3,
+      "bodyHash": "6d41c2319d80ec7c63c654629e2e29a1b2622c5c34eec839d6c371705fc56290"
+    },
+    {
+      "suite": "W2 放行凭据",
+      "name": "篡改条目（by=model、scope=project、错章号、过期、错 sha）均不命中，正确凭据命中后改一字即失效",
+      "fullName": "W2 放行凭据 > 篡改条目（by=model、scope=project、错章号、过期、错 sha）均不命中，正确凭据命中后改一字即失效",
+      "status": "passed",
+      "durationMs": 60,
+      "bodyHash": "b47a36c1550b9656fc3b8280bceec501df0f8546f44c4a7bb05259df98e6ca72"
+    },
+    {
+      "suite": "W2 放行凭据",
+      "name": "scope=finding 只放行指纹完全一致的 finding 且落盘 schema_version=1",
+      "fullName": "W2 放行凭据 > scope=finding 只放行指纹完全一致的 finding 且落盘 schema_version=1",
+      "status": "passed",
+      "durationMs": 45,
+      "bodyHash": "3911aa5e38f3ee6fc18b3a93708c1cf7836fec35538e34a228458d14a2111eef"
+    },
+    {
+      "suite": "W2 放行凭据",
+      "name": "并发 10 次写入不同 ack 无丢失且同身份重复写幂等 upsert",
+      "fullName": "W2 放行凭据 > 并发 10 次写入不同 ack 无丢失且同身份重复写幂等 upsert",
+      "status": "passed",
+      "durationMs": 57,
+      "bodyHash": "8f4ddc3496d62e7beb85b133b22efef8390985d3acb694ce08e64162827b4949"
+    },
+    {
+      "suite": "W2 放行凭据",
+      "name": "覆盖不全 INK-GATE-COVERAGE 默认 review_required，作者 chapter ack 后转 advisory 且可晋升",
+      "fullName": "W2 放行凭据 > 覆盖不全 INK-GATE-COVERAGE 默认 review_required，作者 chapter ack 后转 advisory 且可晋升",
+      "status": "passed",
+      "durationMs": 29,
+      "bodyHash": "10ca71fd75b59f39a6c18b1b8212a5ae7129f98113364120a43f5c67945d9991"
+    },
+    {
+      "suite": "W2 放行凭据",
+      "name": "本地核心门禁步骤抛异常记 INK-GATE-INTERNAL 且 strict=false 也绝不放行晋升",
+      "fullName": "W2 放行凭据 > 本地核心门禁步骤抛异常记 INK-GATE-INTERNAL 且 strict=false 也绝不放行晋升",
+      "status": "passed",
+      "durationMs": 13,
+      "bodyHash": "b34956a8c310f9a5dfcd19389a9f4edf781a0656eccadf1b8560fc9bdb87b5e4"
+    },
+    {
+      "suite": "W2 放行凭据",
+      "name": "revision 模式自动降级文案自洽且不误伤非重复阻断项",
+      "fullName": "W2 放行凭据 > revision 模式自动降级文案自洽且不误伤非重复阻断项",
+      "status": "passed",
+      "durationMs": 16,
+      "bodyHash": "b1a33dc7d25c78825186b577797265ed103075b942aee8d367eb53d877b2e92e"
+    },
+    {
+      "suite": "W2 放行凭据",
+      "name": "作者 CLI ack 子进程：--k=v 解析成功签发，缺 reason 与 project scope 退出码为 2，gate 退出码映射正确",
+      "fullName": "W2 放行凭据 > 作者 CLI ack 子进程：--k=v 解析成功签发，缺 reason 与 project scope 退出码为 2，gate 退出码映射正确",
+      "status": "passed",
+      "durationMs": 647,
+      "bodyHash": "2f0b5bc3bedb44b3d2acfd55b0bfbdcc948ca54e4fc78b03f297330b3cccdbd6"
+    },
+    {
+      "suite": "门禁放行与修订语义",
+      "name": "显式放行后 blocking 降级为 advisory，裁决不再阻断",
+      "fullName": "门禁放行与修订语义 > 显式放行后 blocking 降级为 advisory，裁决不再阻断",
+      "status": "passed",
+      "durationMs": 25,
+      "bodyHash": "75fdca3e8a85329ac3196a4c6d500527bcb7dc20db9a131eebbfc77479bf859f"
+    },
+    {
+      "suite": "门禁放行与修订语义",
+      "name": "放行凭据落盘且可读回",
+      "fullName": "门禁放行与修订语义 > 放行凭据落盘且可读回",
+      "status": "passed",
+      "durationMs": 9,
+      "bodyHash": "0e98ec24de0dc7bd81b06ac464429656aaf2ce0107b408fabd19e553d75db26d"
+    },
+    {
+      "suite": "门禁放行与修订语义",
+      "name": "放行必须带规则编号与理由",
+      "fullName": "门禁放行与修订语义 > 放行必须带规则编号与理由",
+      "status": "passed",
+      "durationMs": 2,
+      "bodyHash": "d44791f1700b13a33adc3719d6ef004d93f9fd254186fe2fba6cfe187828b17b"
+    },
+    {
+      "suite": "门禁放行与修订语义",
+      "name": "修订模式下重复类判定自动降级",
+      "fullName": "门禁放行与修订语义 > 修订模式下重复类判定自动降级",
+      "status": "passed",
+      "durationMs": 17,
+      "bodyHash": "00a8fec0a503d0912b75312fb62f0af27c121892247e4fa71f4f7ba3c000a0a4"
+    },
+    {
+      "suite": "门禁放行与修订语义",
+      "name": "追加模式下重复类判定保持 blocking",
+      "fullName": "门禁放行与修订语义 > 追加模式下重复类判定保持 blocking",
+      "status": "passed",
+      "durationMs": 14,
+      "bodyHash": "5420b289789e9bf5a3471fe569a8888cb7d7f76bb89a1e9225e913d974fb8ebd"
+    },
+    {
+      "suite": "门禁放行与修订语义",
+      "name": "放行留痕进审计",
+      "fullName": "门禁放行与修订语义 > 放行留痕进审计",
+      "status": "passed",
+      "durationMs": 24,
+      "bodyHash": "b57cfc7e4bb17f60a50e6e2f1e5716bd914d1f6e9af8c7aca2024afc82bcbe2b"
+    },
+    {
+      "suite": "唯一判定链",
+      "name": "复读被判 blocking，整体裁决为 block",
+      "fullName": "唯一判定链 > 复读被判 blocking，整体裁决为 block",
+      "status": "passed",
+      "durationMs": 13,
+      "bodyHash": "61ae4c0bd380e52d0fa21e37b60e67d0b764c904bb9f220561a3c737f31e168b"
+    },
+    {
+      "suite": "唯一判定链",
+      "name": "复读判定归入 repeat 类别（供修订模式降级）",
+      "fullName": "唯一判定链 > 复读判定归入 repeat 类别（供修订模式降级）",
+      "status": "passed",
+      "durationMs": 13,
+      "bodyHash": "1012f763db4a238f316be86fa121d8ee05868588b146a385c6ab0e1e24b7f5f6"
+    },
+    {
+      "suite": "唯一判定链",
+      "name": "AI 腔被判 review_required",
+      "fullName": "唯一判定链 > AI 腔被判 review_required",
+      "status": "passed",
+      "durationMs": 15,
+      "bodyHash": "7b294af3c3f104e0061a194e9564b28399aadaf35924c72388e19bb70e87faad"
+    },
+    {
+      "suite": "唯一判定链",
+      "name": "干净正文不产生 blocking",
+      "fullName": "唯一判定链 > 干净正文不产生 blocking",
+      "status": "passed",
+      "durationMs": 14,
+      "bodyHash": "98f01c0dacfee3f7231e5feb743fb08799bf46ed5c5eee8c48f81a36c9c992c4"
+    },
+    {
+      "suite": "唯一判定链",
+      "name": "隐藏人物（未申报却出现）被判 blocking",
+      "fullName": "唯一判定链 > 隐藏人物（未申报却出现）被判 blocking",
+      "status": "passed",
+      "durationMs": 15,
+      "bodyHash": "8ebe62882d41540c76ba1581b318bf430c4a98aba678c68d4b5b66fba5725750"
+    },
+    {
+      "suite": "唯一判定链",
+      "name": "依赖闭合：细纲要求的场景缺失即 blocking",
+      "fullName": "唯一判定链 > 依赖闭合：细纲要求的场景缺失即 blocking",
+      "status": "passed",
+      "durationMs": 15,
+      "bodyHash": "49becb2cc05890dd961226d0bf00b23639424a72eba518600a9aead4f363b3b3"
+    },
+    {
+      "suite": "唯一判定链",
+      "name": "字数区间越界被判 blocking",
+      "fullName": "唯一判定链 > 字数区间越界被判 blocking",
+      "status": "passed",
+      "durationMs": 14,
+      "bodyHash": "fbb7cb480bf490e7db96c3981c9b1222905f980211e9affd67017f4451d6ef94"
+    },
+    {
+      "suite": "唯一判定链",
+      "name": "宽松模式只告警不阻断",
+      "fullName": "唯一判定链 > 宽松模式只告警不阻断",
+      "status": "passed",
+      "durationMs": 15,
+      "bodyHash": "f906e71c9cbd9f2f68254949becc0d1fb476403eeb9c1debc4c00dcd608ee3a3"
+    },
+    {
+      "suite": "唯一判定链",
+      "name": "判定链步骤被记录进审计",
+      "fullName": "唯一判定链 > 判定链步骤被记录进审计",
+      "status": "passed",
+      "durationMs": 16,
+      "bodyHash": "75a4ca3c69d99123c8680cb4838b1a2e94310c6d8f4f930a494caf928dd17ba3"
+    },
+    {
+      "suite": "唯一判定链",
+      "name": "单步失败降级为 unavailable，不中断整条链",
+      "fullName": "唯一判定链 > 单步失败降级为 unavailable，不中断整条链",
+      "status": "passed",
+      "durationMs": 15,
+      "bodyHash": "87f8a8cceaa9f36aa41add40a9f90b0b5ca2c90ec00351d79e128d118aa3d814"
+    },
+    {
+      "suite": "唯一判定链",
+      "name": "跳过标记只认文件前 6 行（草稿区文件没有 frontmatter）",
+      "fullName": "唯一判定链 > 跳过标记只认文件前 6 行（草稿区文件没有 frontmatter）",
+      "status": "passed",
+      "durationMs": 4,
+      "bodyHash": "e0f2503c3547dfb0301936b8cf4bd4ea30037008149cf328fb4e1e9e69d7638e"
+    },
+    {
+      "suite": "唯一判定链",
+      "name": "门禁步骤表固定为 12 段（细纲契约与结构层排在最前）",
+      "fullName": "唯一判定链 > 门禁步骤表固定为 12 段（细纲契约与结构层排在最前）",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "880f43c3c4d1dd613776957bf9fe88c8a7773a29e03a1574c95196dcda8815e6"
+    },
+    {
+      "suite": "唯一判定链",
+      "name": "prose / names 输出映射可单测",
+      "fullName": "唯一判定链 > prose / names 输出映射可单测",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "f0b740896c4afc0ae073550ee46266f852b4b2b1fb21f92c4cc40805bd0cd215"
+    },
+    {
+      "suite": "角色契约",
+      "name": "七份契约全部符合结构要求",
+      "fullName": "角色契约 > 七份契约全部符合结构要求",
+      "status": "passed",
+      "durationMs": 4,
+      "bodyHash": "ca131fc74115e0152c96bcf63f239e40be5f7ecb344214193bb6d0c92436f2c0"
+    },
+    {
+      "suite": "角色契约",
+      "name": "缺字段会被指名道姓地报出来",
+      "fullName": "角色契约 > 缺字段会被指名道姓地报出来",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "2655fb35cb6d0fde6d9bae779bee99f4c6c5bbc4ee95fc73bd0415c35edb3d88"
+    },
+    {
+      "suite": "角色契约",
+      "name": "角色不得写账本（除 keeper）",
+      "fullName": "角色契约 > 角色不得写账本（除 keeper）",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "44e768f7a959f7529ebb0720a8dedf9d5d3ed54a2e78ac7802239d15e34ff049"
+    },
+    {
+      "suite": "角色契约",
+      "name": "maxDepth 不得超过 1",
+      "fullName": "角色契约 > maxDepth 不得超过 1",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "9819dd458aba94e55437ed70689afb00744c554c429cb763d1a0afdbf4bf103c"
+    },
+    {
+      "suite": "角色契约",
+      "name": "七个角色各有一个 preset",
+      "fullName": "角色契约 > 七个角色各有一个 preset",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "e7e263f5f054d0d3d8bee8a73b51362bf9e3e30f409d106f54e565e8fe8a54b5"
+    },
+    {
+      "suite": "cordis.patch.yml Loader insert 挂载完整性（INKV5-023）",
+      "name": "cordis.patch.yml 顶层 patch 项全部为无 id 根级 insert，模拟 applyPatches 零 entry not found 警告",
+      "fullName": "cordis.patch.yml Loader insert 挂载完整性（INKV5-023） > cordis.patch.yml 顶层 patch 项全部为无 id 根级 insert，模拟 applyPatches 零 entry not found 警告",
+      "status": "passed",
+      "durationMs": 1,
+      "bodyHash": "a5cebc2e02a076b012540046f1d982d0672d63ef10a218ae787c582778435214"
+    },
+    {
+      "suite": "cordis.patch.yml Loader insert 挂载完整性（INKV5-023）",
+      "name": "cordis.patch.yml 经 applyPatches 语义挂载后恰好新增 inkwell 与 8 个 preset-inkwell-* 共 9 个唯一 id 且不碰宿主行",
+      "fullName": "cordis.patch.yml Loader insert 挂载完整性（INKV5-023） > cordis.patch.yml 经 applyPatches 语义挂载后恰好新增 inkwell 与 8 个 preset-inkwell-* 共 9 个唯一 id 且不碰宿主行",
+      "status": "passed",
+      "durationMs": 1,
+      "bodyHash": "6490d6a02045d459d03a395131f180be4bee5a1937f6f3a42f18fb5a7abd77ac"
+    },
+    {
+      "suite": "cordis.patch.yml Loader insert 挂载完整性（INKV5-023）",
+      "name": "cordis.patch.yml 各 insert 条目 name/config.id/委派数正确且无 agentOptions 与 shell 插件",
+      "fullName": "cordis.patch.yml Loader insert 挂载完整性（INKV5-023） > cordis.patch.yml 各 insert 条目 name/config.id/委派数正确且无 agentOptions 与 shell 插件",
+      "status": "passed",
+      "durationMs": 1,
+      "bodyHash": "e34da4cfbc02cc928b22631aa3807c121b2cd0e1d1c494bec0c3f0d0ee050277"
+    },
+    {
+      "suite": "W5 子代理能力与派单契约",
+      "name": "W5 宿主支持 outputSchema 时透传原生 schema 且不重复拼回执说明",
+      "fullName": "W5 子代理能力与派单契约 > W5 宿主支持 outputSchema 时透传原生 schema 且不重复拼回执说明",
+      "status": "passed",
+      "durationMs": 3,
+      "bodyHash": "e472cc3984cf7e1d116a56d13cf54e57365e6ed8f52edc721fdb7de1c2e19006"
+    },
+    {
+      "suite": "W5 子代理能力与派单契约",
+      "name": "W5 宿主不支持 outputSchema 时回退提示词格式说明且省略 name 与 agentOptions",
+      "fullName": "W5 子代理能力与派单契约 > W5 宿主不支持 outputSchema 时回退提示词格式说明且省略 name 与 agentOptions",
+      "status": "passed",
+      "durationMs": 1,
+      "bodyHash": "4385b3a1b866a9ff71412133ed8810fbbabd2deaa425844431fb17c6e67225b1"
+    },
+    {
+      "suite": "W5 子代理能力与派单契约",
+      "name": "W5 无 capabilities 元数据的老宿主不启用原生 schema 但派单不崩",
+      "fullName": "W5 子代理能力与派单契约 > W5 无 capabilities 元数据的老宿主不启用原生 schema 但派单不崩",
+      "status": "passed",
+      "durationMs": 2,
+      "bodyHash": "6a70458eec9716df6adccd82a0698f7b17b282cdfcc8382562f3cf9ae03b7e31"
+    },
+    {
+      "suite": "W5 子代理能力与派单契约",
+      "name": "W5 namePrefix 生成合法且互不相同的子代理名且不含 lead",
+      "fullName": "W5 子代理能力与派单契约 > W5 namePrefix 生成合法且互不相同的子代理名且不含 lead",
+      "status": "passed",
+      "durationMs": 5,
+      "bodyHash": "7f489ee39a7689da806c35d9d2fbf60d8ef33fc52e70f8d1227636177bdf84da"
+    },
+    {
+      "suite": "W5 子代理能力与派单契约",
+      "name": "W5 stopReason 非 completed（max-tokens/refusal/未知值）映射为 SUBAGENT_INCOMPLETE",
+      "fullName": "W5 子代理能力与派单契约 > W5 stopReason 非 completed（max-tokens/refusal/未知值）映射为 SUBAGENT_INCOMPLETE",
+      "status": "passed",
+      "durationMs": 3,
+      "bodyHash": "9641c43f62127ed64c80ed588c782e61b08fb005f1abb04683aaff69ec97b659"
+    },
+    {
+      "suite": "W5 子代理能力与派单契约",
+      "name": "W5 outputSchema 不符时 parseSubagentResult 与 dispatch 均判 SUBAGENT_SCHEMA_MISMATCH",
+      "fullName": "W5 子代理能力与派单契约 > W5 outputSchema 不符时 parseSubagentResult 与 dispatch 均判 SUBAGENT_SCHEMA_MISMATCH",
+      "status": "passed",
+      "durationMs": 1,
+      "bodyHash": "373eba1fb07a68690f04a37664543edab084ad04f3e65a71d791f8779a8ab335"
+    },
+    {
+      "suite": "W5 子代理能力与派单契约",
+      "name": "W5 maxParallel=2 时 5 个派单在飞并发峰值不超过 2",
+      "fullName": "W5 子代理能力与派单契约 > W5 maxParallel=2 时 5 个派单在飞并发峰值不超过 2",
+      "status": "passed",
+      "durationMs": 127,
+      "bodyHash": "424ed44384a9714d94c7ec213516350d3a8a926fe56394de061cf1ae7af85154"
+    },
+    {
+      "suite": "W5 子代理能力与派单契约",
+      "name": "W5 ACTIVATION_LIMIT_REACHED 触发指数退避重试且注入 sleep 生效",
+      "fullName": "W5 子代理能力与派单契约 > W5 ACTIVATION_LIMIT_REACHED 触发指数退避重试且注入 sleep 生效",
+      "status": "passed",
+      "durationMs": 2,
+      "bodyHash": "a98783b634d89779bbd2101295e97e2f202f7b02fc9622f2307a423d534702fb"
+    },
+    {
+      "suite": "W5 子代理能力与派单契约",
+      "name": "W5 非法契约（maxDepth>1 或写手越权写正文）在启动子代理前拒绝",
+      "fullName": "W5 子代理能力与派单契约 > W5 非法契约（maxDepth>1 或写手越权写正文）在启动子代理前拒绝",
+      "status": "passed",
+      "durationMs": 1,
+      "bodyHash": "105b8fd5e5d75e0f29f30fe16be41b5d026d2a2f17d845014fc31bf16e77fbb4"
+    },
+    {
+      "suite": "W5 子代理能力与派单契约",
+      "name": "W5 子代理超时抛 SUBAGENT_TIMEOUT 并恰好回收 dispose 一次",
+      "fullName": "W5 子代理能力与派单契约 > W5 子代理超时抛 SUBAGENT_TIMEOUT 并恰好回收 dispose 一次",
+      "status": "passed",
+      "durationMs": 193,
+      "bodyHash": "85bfdda79d7af602829ef60cbb520649b3fd5f15a0127eef6619e55513605402"
+    },
+    {
+      "suite": "墨井体检",
+      "name": "体检报告包含技能、story CLI、门禁脚本与账本状态",
+      "fullName": "墨井体检 > 体检报告包含技能、story CLI、门禁脚本与账本状态",
+      "status": "passed",
+      "durationMs": 164,
+      "bodyHash": "f1592803610e5f55bc1b19a7143e60c20797ddc3131d704c19295fddc69ddfd9"
+    },
+    {
+      "suite": "墨井体检",
+      "name": "体检能指出 story-skills 家族缺口",
+      "fullName": "墨井体检 > 体检能指出 story-skills 家族缺口",
+      "status": "passed",
+      "durationMs": 29,
+      "bodyHash": "04f021123230587e6e5c2c84183c520713f8f4b3f72c5b776f02be023d2e0d7d"
+    },
+    {
+      "suite": "墨井体检",
+      "name": "旁路封堵：原始 fs 工具写真相源目录被拒绝",
+      "fullName": "墨井体检 > 旁路封堵：原始 fs 工具写真相源目录被拒绝",
+      "status": "passed",
+      "durationMs": 4,
+      "bodyHash": "3e4bfc006c2ae02fd558153bae526d27b8dba22fe06344b93638aef4fa967ee9"
+    },
+    {
+      "suite": "墨井体检",
+      "name": "草稿区写入放行",
+      "fullName": "墨井体检 > 草稿区写入放行",
+      "status": "passed",
+      "durationMs": 4,
+      "bodyHash": "2ab1b5072cff556d930ceff8fc316f27a1a8f4d13363f1a4b8ecdb6ac8289595"
+    },
+    {
+      "suite": "墨井体检",
+      "name": "非写操作不受影响",
+      "fullName": "墨井体检 > 非写操作不受影响",
+      "status": "passed",
+      "durationMs": 2,
+      "bodyHash": "6bfce5f2994127e710333073c374aa97d85b11019b932db1774687cd4ed2bae2"
+    },
+    {
+      "suite": "墨井体检",
+      "name": "宪法文本恒定且包含十条铁律要点",
+      "fullName": "墨井体检 > 宪法文本恒定且包含十条铁律要点",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "3163d06be6b40ef19ef7de2b597a762292826233f6f676eaed135c30a6906fdc"
+    },
+    {
+      "suite": "路径安全",
+      "name": "拒绝目录逃逸",
+      "fullName": "路径安全 > 拒绝目录逃逸",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "655692d3ea06a345d88d4852e768b181a6c3185e2945868a53732e360e9e979d"
+    },
+    {
+      "suite": "路径安全",
+      "name": "拒绝绝对路径",
+      "fullName": "路径安全 > 拒绝绝对路径",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "b6922b770a9906c3411f750ce2a0462267c0c8a6c62cf6c6b28332d072f91acb"
+    },
+    {
+      "suite": "路径安全",
+      "name": "允许根内的相对路径",
+      "fullName": "路径安全 > 允许根内的相对路径",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "3ffbc87904b09f90112d616a9247f7024e3f0e099eb90bd6babd491841e33e89"
+    },
+    {
+      "suite": "路径安全",
+      "name": "前缀判定不误判同名目录",
+      "fullName": "路径安全 > 前缀判定不误判同名目录",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "e9fbfd8ecb01faea507a972ec6829fffa6f53cd99f40b57a494b04940157fb83"
+    },
+    {
+      "suite": "路径安全",
+      "name": "Windows 下大小写不敏感",
+      "fullName": "路径安全 > Windows 下大小写不敏感",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "6edcd81839c8251bf44f13dc6f255bda0104b20da22dc5fcbc591e33442ecb26"
+    },
+    {
+      "suite": "路径安全",
+      "name": "relativeInside 在目录外返回 null",
+      "fullName": "路径安全 > relativeInside 在目录外返回 null",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "a57be9f23226a555188060e959424a6833a170a88db7ccebf0ece369e6d57e81"
+    },
+    {
+      "suite": "路径安全",
+      "name": "归一化与分隔符统一",
+      "fullName": "路径安全 > 归一化与分隔符统一",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "5ea17b0d733dc6232f19bbc89be24ca2c2c8b3fd22d03b576e10c02b6eaa3082"
+    },
+    {
+      "suite": "真相源目录与角色写集",
+      "name": "真相源目录被识别",
+      "fullName": "真相源目录与角色写集 > 真相源目录被识别",
+      "status": "passed",
+      "durationMs": 1,
+      "bodyHash": "4d7417816c2e35ced4ff63dd63507e0996cb56b98c94098a872a357d84bbb335"
+    },
+    {
+      "suite": "真相源目录与角色写集",
+      "name": "写手只能写草稿区",
+      "fullName": "真相源目录与角色写集 > 写手只能写草稿区",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "aee87d64f671fc8e26980416cbf2b186dec8a0158e7a3a3a27c81a87e26cab09"
+    },
+    {
+      "suite": "真相源目录与角色写集",
+      "name": "账本管理员可写账本与镜像",
+      "fullName": "真相源目录与角色写集 > 账本管理员可写账本与镜像",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "f29fd2130543557d7139dbe370982a496ab002269706602b753b1c1cd505e218"
+    },
+    {
+      "suite": "真相源目录与角色写集",
+      "name": "每个角色都有写集定义",
+      "fullName": "真相源目录与角色写集 > 每个角色都有写集定义",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "d3df83f31d014c16c299f7a484c5ff4b3f10401bc6e8a472d0ba8be609e6ca5d"
+    },
+    {
+      "suite": "W3 统一门禁输入与门禁状态机",
+      "name": "W3 五路径（工具/CLI/submit/commit/pipeline）inputSummary 完全一致",
+      "fullName": "W3 统一门禁输入与门禁状态机 > W3 五路径（工具/CLI/submit/commit/pipeline）inputSummary 完全一致",
+      "status": "passed",
+      "durationMs": 368,
+      "bodyHash": "5024f80bf6f3ecfb43126ce57960803a89a85d0db6fe22e6b338c2206372ab38"
+    },
+    {
+      "suite": "W3 统一门禁输入与门禁状态机",
+      "name": "W3 目标字数优先级（细纲 fm > 细纲正文 > story.md）与 word-count 实跑/跳过",
+      "fullName": "W3 统一门禁输入与门禁状态机 > W3 目标字数优先级（细纲 fm > 细纲正文 > story.md）与 word-count 实跑/跳过",
+      "status": "passed",
+      "durationMs": 41,
+      "bodyHash": "f70631437a2d9a03ec9ff888012f7db3aed676dcfa7fa422941db83467efaeb5"
+    },
+    {
+      "suite": "W3 统一门禁输入与门禁状态机",
+      "name": "W3 names 用候选稿名单不空跑且 forCommit 纳入 continuity/clues 步骤",
+      "fullName": "W3 统一门禁输入与门禁状态机 > W3 names 用候选稿名单不空跑且 forCommit 纳入 continuity/clues 步骤",
+      "status": "passed",
+      "durationMs": 22,
+      "bodyHash": "2bf0baa0b9f548162e439cb8eab3f64a84b3ee51e8cb1c5f5f91ebbb07498657"
+    },
+    {
+      "suite": "W3 统一门禁输入与门禁状态机",
+      "name": "W3 forCommit 候选稿连续性预检拦截已故角色入现实 cast（不误伤回忆提及）",
+      "fullName": "W3 统一门禁输入与门禁状态机 > W3 forCommit 候选稿连续性预检拦截已故角色入现实 cast（不误伤回忆提及）",
+      "status": "passed",
+      "durationMs": 33,
+      "bodyHash": "4ca162f590b10336704e672a1744e659cb8ac53ff557dad7209fd0282c9022b8"
+    },
+    {
+      "suite": "W3 统一门禁输入与门禁状态机",
+      "name": "W3 显式 false 覆盖配置 true 且 maxStageJump 覆盖生效",
+      "fullName": "W3 统一门禁输入与门禁状态机 > W3 显式 false 覆盖配置 true 且 maxStageJump 覆盖生效",
+      "status": "passed",
+      "durationMs": 55,
+      "bodyHash": "694c962f63250c9155a6c98b47155172ab2b633cde1b5f5ead8b4b4a795180e9"
+    },
+    {
+      "suite": "W3 统一门禁输入与门禁状态机",
+      "name": "W3 本地步骤抛错 fail-closed 且工具忽略模型传入的 stepOverrides",
+      "fullName": "W3 统一门禁输入与门禁状态机 > W3 本地步骤抛错 fail-closed 且工具忽略模型传入的 stepOverrides",
+      "status": "passed",
+      "durationMs": 68,
+      "bodyHash": "920f720a8d818bfe42bf44711afa50b81c72de7effa9c7c3af2bb82afc20e2df"
+    },
+    {
+      "suite": "W3 统一门禁输入与门禁状态机",
+      "name": "W3 外部源不可用默认 INK-GATE-COVERAGE review_required 且作者 chapter ack 后 pass",
+      "fullName": "W3 统一门禁输入与门禁状态机 > W3 外部源不可用默认 INK-GATE-COVERAGE review_required 且作者 chapter ack 后 pass",
+      "status": "passed",
+      "durationMs": 35,
+      "bodyHash": "5eac900be550ccfea10352652891a4b78311aa42d637aaae416c6172004e2c9d"
+    },
+    {
+      "suite": "W3 统一门禁输入与门禁状态机",
+      "name": "W3 细纲精确章号匹配、唯一生效稿、多候选标注与路径逃逸拒绝",
+      "fullName": "W3 统一门禁输入与门禁状态机 > W3 细纲精确章号匹配、唯一生效稿、多候选标注与路径逃逸拒绝",
+      "status": "passed",
+      "durationMs": 30,
+      "bodyHash": "523630cb9cfe353ec8acd2221046679b986f880839558b3b46932117ac2c7886"
+    },
+    {
+      "suite": "W3 统一门禁输入与门禁状态机",
+      "name": "W3 GATE_STEPS 契约保持 12 步与 word-count id",
+      "fullName": "W3 统一门禁输入与门禁状态机 > W3 GATE_STEPS 契约保持 12 步与 word-count id",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "216e92099407b15e648e69ce4ac127f2ede9b228ac37c4c2a6db49207e66b018"
+    },
+    {
+      "suite": "加固回归：边界条件、路径安全与口径一致",
+      "name": "自定义 proseDir：写入与读取（listChapters/readChapter/commit）口径一致",
+      "fullName": "加固回归：边界条件、路径安全与口径一致 > 自定义 proseDir：写入与读取（listChapters/readChapter/commit）口径一致",
+      "status": "passed",
+      "durationMs": 21,
+      "bodyHash": "584febc28129a686d740bb37dcd99478ced636047ce7754a87ddd424c7007884"
+    },
+    {
+      "suite": "加固回归：边界条件、路径安全与口径一致",
+      "name": "proseDir 校验拒绝保留名与隐藏目录，避免把正文写进结构目录",
+      "fullName": "加固回归：边界条件、路径安全与口径一致 > proseDir 校验拒绝保留名与隐藏目录，避免把正文写进结构目录",
+      "status": "passed",
+      "durationMs": 1,
+      "bodyHash": "1ab68735e521aa1ba571980f29762d190be2eba838dc92436a0a1008d7f1c7fc"
+    },
+    {
+      "suite": "加固回归：边界条件、路径安全与口径一致",
+      "name": "记忆 scope.value 路径穿越被 validateRecord / writeRecord / recordDir 拒绝",
+      "fullName": "加固回归：边界条件、路径安全与口径一致 > 记忆 scope.value 路径穿越被 validateRecord / writeRecord / recordDir 拒绝",
+      "status": "passed",
+      "durationMs": 10,
+      "bodyHash": "7a4ea0e6d5c7ee0f355e97c11b4446da8f59069794fa6517004e5d2cc585ac6d"
+    },
+    {
+      "suite": "加固回归：边界条件、路径安全与口径一致",
+      "name": "yaml-lite：映射列表项内的同缩进嵌套序列可解析",
+      "fullName": "加固回归：边界条件、路径安全与口径一致 > yaml-lite：映射列表项内的同缩进嵌套序列可解析",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "1f1dfbe2f1e626d3f6c74b763459f200122c77e63862183f8611ea66757d492f"
+    },
+    {
+      "suite": "加固回归：边界条件、路径安全与口径一致",
+      "name": "任务包装配：修订第一章时前章摘录不得误取最后一章",
+      "fullName": "加固回归：边界条件、路径安全与口径一致 > 任务包装配：修订第一章时前章摘录不得误取最后一章",
+      "status": "passed",
+      "durationMs": 12,
+      "bodyHash": "a0b4c748e99985f695819122d4e8baafcbcd8033c941ca364d304dc3dfb4f8fc"
+    },
+    {
+      "suite": "加固回归：边界条件、路径安全与口径一致",
+      "name": "工具分类与路径提取覆盖 delete/move/rename 类工具与目标参数",
+      "fullName": "加固回归：边界条件、路径安全与口径一致 > 工具分类与路径提取覆盖 delete/move/rename 类工具与目标参数",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "8597392bbf3004caad4a744d9b272dff531a7faee0941a68cd041d90d60793fc"
+    },
+    {
+      "suite": "加固回归：边界条件、路径安全与口径一致",
+      "name": "审校 grounding 严重度与门禁级别同口径：S1 视为 blocking，minor 保持待裁决",
+      "fullName": "加固回归：边界条件、路径安全与口径一致 > 审校 grounding 严重度与门禁级别同口径：S1 视为 blocking，minor 保持待裁决",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "60a0d898ebc2a60d24e6b7a2b85214a333bc0ea77a122af481db57f08ad94f2d"
+    },
+    {
+      "suite": "加固回归：边界条件、路径安全与口径一致",
+      "name": "场景需求对象形式支持 regex 字符串与正文字符串形式等价",
+      "fullName": "加固回归：边界条件、路径安全与口径一致 > 场景需求对象形式支持 regex 字符串与正文字符串形式等价",
+      "status": "passed",
+      "durationMs": 1,
+      "bodyHash": "53054a4d458e30bf94516fa7f1d561f47306bfbc9c051621537134b3e3e1a899"
+    },
+    {
+      "suite": "加固回归：边界条件、路径安全与口径一致",
+      "name": "story CLI 缓存内容指纹：稳定可复算，改内容/增删文件都失效",
+      "fullName": "加固回归：边界条件、路径安全与口径一致 > story CLI 缓存内容指纹：稳定可复算，改内容/增删文件都失效",
+      "status": "passed",
+      "durationMs": 28,
+      "bodyHash": "fcf63d339c8beea27cb47d0283b4a8dc643ae58ac5eec3316aba2acbae3568f6"
+    },
+    {
+      "suite": "W3 英雄之旅多轨与解析修正",
+      "name": "W3 5-4-3 分幕归属、第 8 阶段非铁律文案与任务包轨道行",
+      "fullName": "W3 英雄之旅多轨与解析修正 > W3 5-4-3 分幕归属、第 8 阶段非铁律文案与任务包轨道行",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "7eaf2635ffa46d92e137d30b8051ae5fe4a04d3b3136682985f6a36eaf1b6468"
+    },
+    {
+      "suite": "W3 英雄之旅多轨与解析修正",
+      "name": "W3 normalizeStage 否定语境不误判且保留精确/编号兼容",
+      "fullName": "W3 英雄之旅多轨与解析修正 > W3 normalizeStage 否定语境不误判且保留精确/编号兼容",
+      "status": "passed",
+      "durationMs": 1,
+      "bodyHash": "72eaf2b904d5e32b6234e34aab35d251d5e8d9d4e52a6003d3124c2d801145f5"
+    },
+    {
+      "suite": "W3 英雄之旅多轨与解析修正",
+      "name": "W3 chapterNumberFromName 锚定真实章号不误取卷号或年份",
+      "fullName": "W3 英雄之旅多轨与解析修正 > W3 chapterNumberFromName 锚定真实章号不误取卷号或年份",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "08df59e600ece6bf5f04194ea8d49cea898c43ee4f29fe7e13a30f9b5907be0a"
+    },
+    {
+      "suite": "W3 英雄之旅多轨与解析修正",
+      "name": "W3 track 隔离 previousHeroStage 与 004、regression 豁免及分轨覆盖",
+      "fullName": "W3 英雄之旅多轨与解析修正 > W3 track 隔离 previousHeroStage 与 004、regression 豁免及分轨覆盖",
+      "status": "passed",
+      "durationMs": 9,
+      "bodyHash": "381b02a85e80bcca4bcedf483d281e1727392191fc71467c3d12f71eac1faf6d"
+    },
+    {
+      "suite": "W3 英雄之旅多轨与解析修正",
+      "name": "W3 INK-HERO-006 校验显式 order 不一致且 canonical order 不被覆盖",
+      "fullName": "W3 英雄之旅多轨与解析修正 > W3 INK-HERO-006 校验显式 order 不一致且 canonical order 不被覆盖",
+      "status": "passed",
+      "durationMs": 1,
+      "bodyHash": "5ecfb97709475958faff823f33c9bceb7216e8f395a56838939371b8f7fa5a07"
+    },
+    {
+      "suite": "W3 英雄之旅多轨与解析修正",
+      "name": "W3 inspectStructure 恒等式、INK-HERO-002 入册、跨卷同名不遮蔽与真实 location",
+      "fullName": "W3 英雄之旅多轨与解析修正 > W3 inspectStructure 恒等式、INK-HERO-002 入册、跨卷同名不遮蔽与真实 location",
+      "status": "passed",
+      "durationMs": 7,
+      "bodyHash": "94403f122d9c32da1f00bdd6f7ff789476001a380789c2185212a66567a55382"
+    },
+    {
+      "suite": "W3 英雄之旅多轨与解析修正",
+      "name": "W3 细纲读失败与 YAML 损坏必报 INK-STRUCT-READ / INK-STRUCT-YAML 不静默当未声明",
+      "fullName": "W3 英雄之旅多轨与解析修正 > W3 细纲读失败与 YAML 损坏必报 INK-STRUCT-READ / INK-STRUCT-YAML 不静默当未声明",
+      "status": "passed",
+      "durationMs": 10,
+      "bodyHash": "e8e4ac36cec9a27f1d56cd00a55de1a95e0c9dd40bbb77345e65fd3c00036174"
+    },
+    {
+      "suite": "宿主契约与角色隔离修复（host-contract-fixes）",
+      "name": "optionalService / sessionCwdOf / resolveSessionRole 在严格 Cordis Proxy 下不直接读取未注入属性",
+      "fullName": "宿主契约与角色隔离修复（host-contract-fixes） > optionalService / sessionCwdOf / resolveSessionRole 在严格 Cordis Proxy 下不直接读取未注入属性",
+      "status": "passed",
+      "durationMs": 2,
+      "bodyHash": "52e1532d54d901d08e1f7c62fb857c55cdcafa2404e15384f1115f707f78fc25"
+    },
+    {
+      "suite": "宿主契约与角色隔离修复（host-contract-fixes）",
+      "name": "resolveRoleIdCore 优先同步 composedPreset，不把 remoteComposedPreset 的 Promise 当角色对象",
+      "fullName": "宿主契约与角色隔离修复（host-contract-fixes） > resolveRoleIdCore 优先同步 composedPreset，不把 remoteComposedPreset 的 Promise 当角色对象",
+      "status": "passed",
+      "durationMs": 1,
+      "bodyHash": "aa80b5fd0e1551c12d19b8eff001d1a351d2e1625f1b962d02aeec7be7c46ada"
+    },
+    {
+      "suite": "宿主契约与角色隔离修复（host-contract-fixes）",
+      "name": "真实 CommandInvocation 形状：无 cwd/session 字段时通过 workingDirectory/agent.session 解析项目根",
+      "fullName": "宿主契约与角色隔离修复（host-contract-fixes） > 真实 CommandInvocation 形状：无 cwd/session 字段时通过 workingDirectory/agent.session 解析项目根",
+      "status": "passed",
+      "durationMs": 27,
+      "bodyHash": "2924aee5a2183a3681a92cd4ce989166cf253bdacf768740438ecf19b6ea92ce"
+    },
+    {
+      "suite": "宿主契约与角色隔离修复（host-contract-fixes）",
+      "name": "模型工具缺省项目根取真实 sessions header/workingDirectory，首调 projectRoot 不得脱离会话根",
+      "fullName": "宿主契约与角色隔离修复（host-contract-fixes） > 模型工具缺省项目根取真实 sessions header/workingDirectory，首调 projectRoot 不得脱离会话根",
+      "status": "passed",
+      "durationMs": 4,
+      "bodyHash": "8ea1c1b78f56c93c6ba72bfeaea85daa9db127459fb05c432f1ce2b3466becaf"
+    },
+    {
+      "suite": "宿主契约与角色隔离修复（host-contract-fixes）",
+      "name": "真实 apply_patch 参数 input 形状被解析，混合真假目标整批拒绝",
+      "fullName": "宿主契约与角色隔离修复（host-contract-fixes） > 真实 apply_patch 参数 input 形状被解析，混合真假目标整批拒绝",
+      "status": "passed",
+      "durationMs": 4,
+      "bodyHash": "e5f711920b5e352e9e41bfdb722bc94edb9990055c10cd9d0afb3cdb49d61079"
+    },
+    {
+      "suite": "宿主契约与角色隔离修复（host-contract-fixes）",
+      "name": "角色读取守卫：记忆只能四视投影、读范围生效、无路径搜索与硬链接别名被拒",
+      "fullName": "宿主契约与角色隔离修复（host-contract-fixes） > 角色读取守卫：记忆只能四视投影、读范围生效、无路径搜索与硬链接别名被拒",
+      "status": "passed",
+      "durationMs": 8,
+      "bodyHash": "1a454d931f3429aa6d981fbeb18b40d6f60c6d5b447d1a2efc8de33941d1f160"
+    },
+    {
+      "suite": "宿主契约与角色隔离修复（host-contract-fixes）",
+      "name": "写守卫：agent 的 shell 一律拒绝；硬链接别名写真相源被拒；非 story 仓库不干扰",
+      "fullName": "宿主契约与角色隔离修复（host-contract-fixes） > 写守卫：agent 的 shell 一律拒绝；硬链接别名写真相源被拒；非 story 仓库不干扰",
+      "status": "passed",
+      "durationMs": 6,
+      "bodyHash": "e1c4dd9af7957a47e07de441cb44aa64612d4eb51c7f2eac815f3e3e82451cec"
+    },
+    {
+      "suite": "宿主契约与角色隔离修复（host-contract-fixes）",
+      "name": "配置损坏时只读 inkwell_doctor 仍可通过 pre-execute 白名单",
+      "fullName": "宿主契约与角色隔离修复（host-contract-fixes） > 配置损坏时只读 inkwell_doctor 仍可通过 pre-execute 白名单",
+      "status": "passed",
+      "durationMs": 6,
+      "bodyHash": "6c069551fbe92484a124261ca11c50027e35fd5f968da5e094a95c557e6bfaa1"
+    },
+    {
+      "suite": "宿主契约与角色隔离修复（host-contract-fixes）",
+      "name": "cordis.patch.yml 每个 preset 有真实 native registry allow、tool-fs-search/tool-todo 必填 config，且 allow 与 role-policy 一致",
+      "fullName": "宿主契约与角色隔离修复（host-contract-fixes） > cordis.patch.yml 每个 preset 有真实 native registry allow、tool-fs-search/tool-todo 必填 config，且 allow 与 role-policy 一致",
+      "status": "passed",
+      "durationMs": 1,
+      "bodyHash": "b4800ba87b1ab34a11f25aa3a8d3f12d586c570a7609466bef97d3c1e62f0eb2"
+    },
+    {
+      "suite": "W7 宿主 Loader 插件激活回归（INKV5-024 / INKV5-025）",
+      "name": "INKV5-024 apply(ctx, config) 经 Cordis Context Proxy 激活且不读取未声明 inject 的 ctx.config",
+      "fullName": "W7 宿主 Loader 插件激活回归（INKV5-024 / INKV5-025） > INKV5-024 apply(ctx, config) 经 Cordis Context Proxy 激活且不读取未声明 inject 的 ctx.config",
+      "status": "passed",
+      "durationMs": 4,
+      "bodyHash": "1bda0db7d7426375382b49a7fa207e1213c7dc355ce83f29fcc8df923a47588f"
+    },
+    {
+      "suite": "W7 宿主 Loader 插件激活回归（INKV5-024 / INKV5-025）",
+      "name": "INKV5-025 全部模型工具定义通过宿主严格 defineTool schema DSL 编译且 JSON Schema 合法",
+      "fullName": "W7 宿主 Loader 插件激活回归（INKV5-024 / INKV5-025） > INKV5-025 全部模型工具定义通过宿主严格 defineTool schema DSL 编译且 JSON Schema 合法",
+      "status": "passed",
+      "durationMs": 36,
+      "bodyHash": "1141c6c87604039b76126d18f9265782afc94ba014a678f0e0474222701930d5"
+    },
+    {
+      "suite": "W7 宿主 Loader 插件激活回归（INKV5-024 / INKV5-025）",
+      "name": "INKV5-025 本地兜底 defineTool 产出 JSON Schema parameters/output.schema 并正确校验必填与类型",
+      "fullName": "W7 宿主 Loader 插件激活回归（INKV5-024 / INKV5-025） > INKV5-025 本地兜底 defineTool 产出 JSON Schema parameters/output.schema 并正确校验必填与类型",
+      "status": "passed",
+      "durationMs": 1,
+      "bodyHash": "9397156cfa1881724e0cdf8bded0973cfd2824179722dbeb11508e1211388d0b"
+    },
+    {
+      "suite": "端到端：真实 story 项目 + 真实 story CLI",
+      "name": "矛盾注入能被判定链抓住",
+      "fullName": "端到端：真实 story 项目 + 真实 story CLI > 矛盾注入能被判定链抓住",
+      "status": "passed",
+      "durationMs": 1199,
+      "bodyHash": "6d7655b8ecbda529d79dae6dc7c7d17428417644ad21b245c94857df786c53be"
+    },
+    {
+      "suite": "端到端：真实 story 项目 + 真实 story CLI",
+      "name": "story CLI 输出的严重度映射到门禁级别",
+      "fullName": "端到端：真实 story 项目 + 真实 story CLI > story CLI 输出的严重度映射到门禁级别",
+      "status": "passed",
+      "durationMs": 307,
+      "bodyHash": "75b046caf2b8c1304a8905257f45fa1dcf691b532d796d355b2b0e812dbf8c82"
+    },
+    {
+      "suite": "关键词命中（中文免分词）",
+      "name": "任一命中即算命中",
+      "fullName": "关键词命中（中文免分词） > 任一命中即算命中",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "d727c1a6367e542ac37196d479acb576ae9304a2afa06e03743f2385962a03ef"
+    },
+    {
+      "suite": "关键词命中（中文免分词）",
+      "name": "全部命中才算命中",
+      "fullName": "关键词命中（中文免分词） > 全部命中才算命中",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "79442daeff89f263ab84d8a0576c18aaf5b0590c73fbaff69ce6216e2d5484f0"
+    },
+    {
+      "suite": "关键词命中（中文免分词）",
+      "name": "缺一项则不命中",
+      "fullName": "关键词命中（中文免分词） > 缺一项则不命中",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "95ec1dd6b693bccb9618bfa9c0fe2677ff2b3c85a3d2d053f89d86990bdb5874"
+    },
+    {
+      "suite": "关键词命中（中文免分词）",
+      "name": "排除词优先于任一命中",
+      "fullName": "关键词命中（中文免分词） > 排除词优先于任一命中",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "26d819ec72fa12a8239b91138903aab0be43bbe2e81aff0d1722a48ad0703181"
+    },
+    {
+      "suite": "关键词命中（中文免分词）",
+      "name": "中文短语无需分词即可命中",
+      "fullName": "关键词命中（中文免分词） > 中文短语无需分词即可命中",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "b80ec89bad368519b8e69f0284da1c5af36497d37ecbcd8f78d07e8f8e16e3fa"
+    },
+    {
+      "suite": "关键词命中（中文免分词）",
+      "name": "大小写不敏感",
+      "fullName": "关键词命中（中文免分词） > 大小写不敏感",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "7e2b2bfd467d5aaa733a43e49a923be176250d67511455ed78050a08ee5dce03"
+    },
+    {
+      "suite": "关键词命中（中文免分词）",
+      "name": "检索文本包含断言、引文与标签",
+      "fullName": "关键词命中（中文免分词） > 检索文本包含断言、引文与标签",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "1a1a18a7da1ac897c94a68963abd4cb18fc1b01be8619d1bda1d6ce9ed8213f2"
+    },
+    {
+      "suite": "关键词命中（中文免分词）",
+      "name": "searchRecords 按重要度与时效排序并限流",
+      "fullName": "关键词命中（中文免分词） > searchRecords 按重要度与时效排序并限流",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "2ce7d6226db363d218ff879cdcd67fbe11f833c3bd8c70ffaebba3bb6f24703c"
+    },
+    {
+      "suite": "账本提交与体检完整性修复回归",
+      "name": "readState 严格校验：仅缺失 state 文件返回 0；{}、缺 revision、坏类型与坏 JSON 均 LEDGER_STATE_CORRUPT",
+      "fullName": "账本提交与体检完整性修复回归 > readState 严格校验：仅缺失 state 文件返回 0；{}、缺 revision、坏类型与坏 JSON 均 LEDGER_STATE_CORRUPT",
+      "status": "passed",
+      "durationMs": 13,
+      "bodyHash": "eda32702c714d2dbe9460579d22403ac427915574f956bbd686eedbe72395e2e"
+    },
+    {
+      "suite": "账本提交与体检完整性修复回归",
+      "name": "doctor acks 损坏 fail-closed；CLI doctor 健康 exit 0、不健康 exit 1",
+      "fullName": "账本提交与体检完整性修复回归 > doctor acks 损坏 fail-closed；CLI doctor 健康 exit 0、不健康 exit 1",
+      "status": "passed",
+      "durationMs": 407,
+      "bodyHash": "dc39555bdaf85131c8c58815a09a8e259a261711e5d7591765cd1df676a91e8d"
+    },
+    {
+      "suite": "账本提交与体检完整性修复回归",
+      "name": "commitApprovedRun 在晋升前拒绝坏 state / {} state / 坏 acks，不产生半提交",
+      "fullName": "账本提交与体检完整性修复回归 > commitApprovedRun 在晋升前拒绝坏 state / {} state / 坏 acks，不产生半提交",
+      "status": "passed",
+      "durationMs": 168,
+      "bodyHash": "74f1a27405149d4e851b998ff964796c9afa5737e1973afd9edf699751a38550"
+    },
+    {
+      "suite": "账本提交与体检完整性修复回归",
+      "name": "commitApprovedRun 在晋升前拒绝非法 delta 与 expectedRevision 冲突，不写正文",
+      "fullName": "账本提交与体检完整性修复回归 > commitApprovedRun 在晋升前拒绝非法 delta 与 expectedRevision 冲突，不写正文",
+      "status": "passed",
+      "durationMs": 101,
+      "bodyHash": "0d582240f530be793a3a19017ba757db3b2318635be31332f2a1d54743c3d4b7"
+    },
+    {
+      "suite": "账本提交与体检完整性修复回归",
+      "name": "commitApprovedRun 晋升后提交失败时补偿回滚旧正文、注册表、manifest、staging 与归档",
+      "fullName": "账本提交与体检完整性修复回归 > commitApprovedRun 晋升后提交失败时补偿回滚旧正文、注册表、manifest、staging 与归档",
+      "status": "passed",
+      "durationMs": 126,
+      "bodyHash": "b5414058140b574d978c96a18af6fedd51e935ac48a0a972d9bfeeca1929a8b3"
+    },
+    {
+      "suite": "账本提交与体检完整性修复回归",
+      "name": "commitApprovedRun 晋升后门禁复核失败也回滚并回到 awaiting_author，不留下半晋升正文",
+      "fullName": "账本提交与体检完整性修复回归 > commitApprovedRun 晋升后门禁复核失败也回滚并回到 awaiting_author，不留下半晋升正文",
+      "status": "passed",
+      "durationMs": 128,
+      "bodyHash": "89fa92c6a68fbcefbee164d36ee3455333c962fd0602fa61fb5c20bcd8c02b73"
+    },
+    {
+      "suite": "账本提交与体检完整性修复回归",
+      "name": "成功提交写 manifest committed/committedRevision；重复提交幂等且不推进 revision",
+      "fullName": "账本提交与体检完整性修复回归 > 成功提交写 manifest committed/committedRevision；重复提交幂等且不推进 revision",
+      "status": "passed",
+      "durationMs": 152,
+      "bodyHash": "a73c03e799c06888a800697e3a701a03f703c021c6403514406805c589da41ca"
+    },
+    {
+      "suite": "W4 两阶段落盘与账本事务",
+      "name": "W4 review 草稿不写入 chapters 生效区而进入候选区并保留 staging",
+      "fullName": "W4 两阶段落盘与账本事务 > W4 review 草稿不写入 chapters 生效区而进入候选区并保留 staging",
+      "status": "passed",
+      "durationMs": 31,
+      "bodyHash": "df77cea5d128e60fd7e96c374ad16585c9fdcd5b8d78c1db9ab7b77fb29f00fc"
+    },
+    {
+      "suite": "W4 两阶段落盘与账本事务",
+      "name": "W4 作者 ack 后 promoteCandidate 原子晋升、旧稿快照字节一致且 staging 归档",
+      "fullName": "W4 两阶段落盘与账本事务 > W4 作者 ack 后 promoteCandidate 原子晋升、旧稿快照字节一致且 staging 归档",
+      "status": "passed",
+      "durationMs": 95,
+      "bodyHash": "07d0f28e19ac824dc30d31d8de33e9a98200d93021f04bcd2d4dca3b86c06cdb"
+    },
+    {
+      "suite": "W4 两阶段落盘与账本事务",
+      "name": "W4 候选稿被改一个字节后 promoteCandidate 拒绝晋升且 ack 不覆盖新字节",
+      "fullName": "W4 两阶段落盘与账本事务 > W4 候选稿被改一个字节后 promoteCandidate 拒绝晋升且 ack 不覆盖新字节",
+      "status": "passed",
+      "durationMs": 52,
+      "bodyHash": "e54bd83473f1fc0afcfda51b6b0199a33c194b491f139c66eeab622a76bf384a"
+    },
+    {
+      "suite": "W4 两阶段落盘与账本事务",
+      "name": "W4 commit 对不存在章 chapter-not-found 不 bumpState 不抽记忆且 applyDeltaToStory 返回 applied:false",
+      "fullName": "W4 两阶段落盘与账本事务 > W4 commit 对不存在章 chapter-not-found 不 bumpState 不抽记忆且 applyDeltaToStory 返回 applied:false",
+      "status": "passed",
+      "durationMs": 5,
+      "bodyHash": "20d0d9db9d7901d871d8a1980ea283d604a4a4b8f0baca928ffe9a81d3160712"
+    },
+    {
+      "suite": "W4 两阶段落盘与账本事务",
+      "name": "W4 skipGate:true 不能跳过 review/block 门禁且审计标记 skipGateIgnored",
+      "fullName": "W4 两阶段落盘与账本事务 > W4 skipGate:true 不能跳过 review/block 门禁且审计标记 skipGateIgnored",
+      "status": "passed",
+      "durationMs": 109,
+      "bodyHash": "90c54d6b0ffe46fb7bd4866c65c2c748c8894e29720e691805304bd2f4ab22e3"
+    },
+    {
+      "suite": "W4 两阶段落盘与账本事务",
+      "name": "W4 validateDelta 缺 delta.result 或缺 source 拒绝提交且零文件变更",
+      "fullName": "W4 两阶段落盘与账本事务 > W4 validateDelta 缺 delta.result 或缺 source 拒绝提交且零文件变更",
+      "status": "passed",
+      "durationMs": 6,
+      "bodyHash": "acb802c7774ace8828eec947d5c7b0a2f4cf96b92b827bd573be96be7a87a715"
+    },
+    {
+      "suite": "W4 两阶段落盘与账本事务",
+      "name": "W4 两个并发同 expected_state_revision 提交只有一个成功另一个抛 LEDGER_REVISION_CONFLICT 且 revision 只 +1",
+      "fullName": "W4 两阶段落盘与账本事务 > W4 两个并发同 expected_state_revision 提交只有一个成功另一个抛 LEDGER_REVISION_CONFLICT 且 revision 只 +1",
+      "status": "passed",
+      "durationMs": 74,
+      "bodyHash": "75dc2c737dbbe4a4910f5ccb92d3600a8b5a7f78db4cf2fbf86cd94594648727"
+    },
+    {
+      "suite": "W4 两阶段落盘与账本事务",
+      "name": "W4 state.json 损坏时 readState 与 commit 抛 LEDGER_STATE_CORRUPT 且不归零覆盖",
+      "fullName": "W4 两阶段落盘与账本事务 > W4 state.json 损坏时 readState 与 commit 抛 LEDGER_STATE_CORRUPT 且不归零覆盖",
+      "status": "passed",
+      "durationMs": 8,
+      "bodyHash": "50c4e87b18ae3c7dd626a5d42e450791f817cc1c0e9aae13d365920f928691ae"
+    },
+    {
+      "suite": "W4 两阶段落盘与账本事务",
+      "name": "W4 front matter 嵌套数组对象 round-trip 字段不丢且正文 body 字节原样不动",
+      "fullName": "W4 两阶段落盘与账本事务 > W4 front matter 嵌套数组对象 round-trip 字段不丢且正文 body 字节原样不动",
+      "status": "passed",
+      "durationMs": 72,
+      "bodyHash": "105b057d1f52ebeca9371b08ed474246129943b04c1797fa87222203fd182b30"
+    },
+    {
+      "suite": "W4 两阶段落盘与账本事务",
+      "name": "W4 连续 120 次修订快照无覆盖且生效稿始终唯一",
+      "fullName": "W4 两阶段落盘与账本事务 > W4 连续 120 次修订快照无覆盖且生效稿始终唯一",
+      "status": "passed",
+      "durationMs": 2271,
+      "bodyHash": "897318d6add8d1be63e5b0df7f82c9a28cfa2856e8e886282507da6353e6a972"
+    },
+    {
+      "suite": "W4 两阶段落盘与账本事务",
+      "name": "W4 extractMemory 深拷贝不污染入参、标记 disputed 且幂等去重并校验 source/schema",
+      "fullName": "W4 两阶段落盘与账本事务 > W4 extractMemory 深拷贝不污染入参、标记 disputed 且幂等去重并校验 source/schema",
+      "status": "passed",
+      "durationMs": 19,
+      "bodyHash": "6a909abfb4ed4f95fd7abefa04054dde3a5b816b9fffffd41900ba007a85bc1b"
+    },
+    {
+      "suite": "W4 两阶段落盘与账本事务",
+      "name": "W4 派生 reindex 失败记显式 warnings 与 postOpsOk:false 但核心提交仍成立且记忆带来源",
+      "fullName": "W4 两阶段落盘与账本事务 > W4 派生 reindex 失败记显式 warnings 与 postOpsOk:false 但核心提交仍成立且记忆带来源",
+      "status": "passed",
+      "durationMs": 73,
+      "bodyHash": "d05afa35ede818a9029d6b9af7167c695de4d8b780da6edcbfb4a1b111108f5e"
+    },
+    {
+      "suite": "W4 两阶段落盘与账本事务",
+      "name": "W4 staging 目录外路径与项目外 symlink/junction 草稿一律拒绝且不移动原文件",
+      "fullName": "W4 两阶段落盘与账本事务 > W4 staging 目录外路径与项目外 symlink/junction 草稿一律拒绝且不移动原文件",
+      "status": "passed",
+      "durationMs": 6,
+      "bodyHash": "37b1d9bf59635b01a5da0ae84cd455d84f201e8272318a451dc65dc256845116"
+    },
+    {
+      "suite": "W4 两阶段落盘与账本事务",
+      "name": "W4 commit 后生效稿被外部篡改时 commit 以哈希不一致拒绝防审 A 提 B",
+      "fullName": "W4 两阶段落盘与账本事务 > W4 commit 后生效稿被外部篡改时 commit 以哈希不一致拒绝防审 A 提 B",
+      "status": "passed",
+      "durationMs": 165,
+      "bodyHash": "af7a4b3d9ab50c99b67ea789a802d865bbd128485e169a7b95ba586f52b3ee37"
+    },
+    {
+      "suite": "W6 文学评测（离线合成 fixture）",
+      "name": "W6 文学评测 dev 集按 templateFamily 60% 切分且机械指标全达标",
+      "fullName": "W6 文学评测（离线合成 fixture） > W6 文学评测 dev 集按 templateFamily 60% 切分且机械指标全达标",
+      "status": "passed",
+      "durationMs": 2123,
+      "bodyHash": "2b3963d4f1610103d4125a7a7ad28f88ccdf84f9a856e38aa138969300595784"
+    },
+    {
+      "suite": "W6 文学评测（离线合成 fixture）",
+      "name": "W6 文学评测 held-out 集参数冻结单次终评达标",
+      "fullName": "W6 文学评测（离线合成 fixture） > W6 文学评测 held-out 集参数冻结单次终评达标",
+      "status": "passed",
+      "durationMs": 1442,
+      "bodyHash": "ae9e862a9ef532844706563b9547fede2bff848876bf02ab44e1e28ba42febac"
+    },
+    {
+      "suite": "W6 文学评测（离线合成 fixture）",
+      "name": "W6 文学评测 fixture SHA256 稳定可复算且不含真实书稿路径",
+      "fullName": "W6 文学评测（离线合成 fixture） > W6 文学评测 fixture SHA256 稳定可复算且不含真实书稿路径",
+      "status": "passed",
+      "durationMs": 8,
+      "bodyHash": "da1c12c632eee607e0c52adf53ec9c08fb2155fd62497e2abc44996ad27f1ec9"
+    },
+    {
+      "suite": "W6 文学评测（离线合成 fixture）",
+      "name": "W6 文学评测 P3 多轨 track 隔离与不填 track 旧单轨回退行为分离",
+      "fullName": "W6 文学评测（离线合成 fixture） > W6 文学评测 P3 多轨 track 隔离与不填 track 旧单轨回退行为分离",
+      "status": "passed",
+      "durationMs": 10,
+      "bodyHash": "b0037b096897d380573123142ceeb59dbb4b52c566f0e18ff94a0ea3c7a35262"
+    },
+    {
+      "suite": "W6 文学评测（离线合成 fixture）",
+      "name": "W6 文学评测未验证指标如实标 UNVERIFIED 且 mock 与 W1 边界声明完整",
+      "fullName": "W6 文学评测（离线合成 fixture） > W6 文学评测未验证指标如实标 UNVERIFIED 且 mock 与 W1 边界声明完整",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "fdff25b49bbd425d1f9746bd56c68fcf8eab95a226b2378b61d69e41f7e8cc2a"
+    },
+    {
+      "suite": "W6 文学评测（离线合成 fixture）",
+      "name": "W6 文学归属参考文档标明特鲁比非麦基与三套结构体系来源",
+      "fullName": "W6 文学评测（离线合成 fixture） > W6 文学归属参考文档标明特鲁比非麦基与三套结构体系来源",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "95bf3f25b37f3724ca904a2fdd436d9b8cd13681429e7b693d37db4c80640076"
+    },
+    {
+      "suite": "记忆层",
+      "name": "写入后可读回",
+      "fullName": "记忆层 > 写入后可读回",
+      "status": "passed",
+      "durationMs": 10,
+      "bodyHash": "34a6c1490a00d76581664c2126525992de1fef255e502c2bf9ee29cc1d18ee13"
+    },
+    {
+      "suite": "记忆层",
+      "name": "缺少来源的记忆被拒绝写入",
+      "fullName": "记忆层 > 缺少来源的记忆被拒绝写入",
+      "status": "passed",
+      "durationMs": 2,
+      "bodyHash": "df169262065ffe4b3910b56bf8f3a0764339af8e4a9786802ee8005312851f5c"
+    },
+    {
+      "suite": "记忆层",
+      "name": "未知字段被拒绝（additionalProperties: false）",
+      "fullName": "记忆层 > 未知字段被拒绝（additionalProperties: false）",
+      "status": "passed",
+      "durationMs": 2,
+      "bodyHash": "6e4c177d28ac0063ecb48492fb0e7a5b6f8c4ea5e1f5a14658fd66241250effc"
+    },
+    {
+      "suite": "记忆层",
+      "name": "id 必须符合 mem-YYYYMMDD-xxxx",
+      "fullName": "记忆层 > id 必须符合 mem-YYYYMMDD-xxxx",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "12c9b15938e3aa348af2c81be9e93d7a742afd91638ecc29f16ce3708dc18c1b"
+    },
+    {
+      "suite": "记忆层",
+      "name": "scope 隔离：本书记录不串到全局检索",
+      "fullName": "记忆层 > scope 隔离：本书记录不串到全局检索",
+      "status": "passed",
+      "durationMs": 16,
+      "bodyHash": "bb643d6436864eae64d4288039a931f16006dfe935d5df68c515924ff73e0b1c"
+    },
+    {
+      "suite": "记忆层",
+      "name": "四视隔离：写手看不到叙事进展与假想续写",
+      "fullName": "记忆层 > 四视隔离：写手看不到叙事进展与假想续写",
+      "status": "passed",
+      "durationMs": 1,
+      "bodyHash": "2d2db8c68552b271720d406c3d84bc4c43d7a981f70d18b2eebecba470182e8a"
+    },
+    {
+      "suite": "记忆层",
+      "name": "常驻块恒定且受字节预算约束",
+      "fullName": "记忆层 > 常驻块恒定且受字节预算约束",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "51638500c78f07df09876a97f9ffa697ba73410ec62f52e520767d7e1c2ff40f"
+    },
+    {
+      "suite": "记忆层",
+      "name": "触发块按关键词命中并记录省略",
+      "fullName": "记忆层 > 触发块按关键词命中并记录省略",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "babda8079c5a25c61494c92ceb023254ded7f0cd326a593700ea405334315af3"
+    },
+    {
+      "suite": "记忆层",
+      "name": "排除词命中的记忆不进入触发块",
+      "fullName": "记忆层 > 排除词命中的记忆不进入触发块",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "07de4ae2aef42114c66e865097c7fdd91818b8206467082bac44fc603b1794fb"
+    },
+    {
+      "suite": "记忆层",
+      "name": "记忆文件落在 墨井/memory 之下",
+      "fullName": "记忆层 > 记忆文件落在 墨井/memory 之下",
+      "status": "passed",
+      "durationMs": 9,
+      "bodyHash": "a4008a1c5ff8de9c489ed66f35b9ae81c4bcb0952bbf417f246ae83aa8826403"
+    },
+    {
+      "suite": "派生镜像（单向 story → oh）",
+      "name": "生成的镜像标注来源为 story",
+      "fullName": "派生镜像（单向 story → oh） > 生成的镜像标注来源为 story",
+      "status": "passed",
+      "durationMs": 5,
+      "bodyHash": "3f2b1f87555b903d3935f44585d8f8fc654296ceb7276ae7bb4d29ed11b98aff"
+    },
+    {
+      "suite": "派生镜像（单向 story → oh）",
+      "name": "写入后镜像与账本一致",
+      "fullName": "派生镜像（单向 story → oh） > 写入后镜像与账本一致",
+      "status": "passed",
+      "durationMs": 13,
+      "bodyHash": "0a2088769f025578172b002f3192afb3ec2c04de507936cd71b95fd6e41f26a0"
+    },
+    {
+      "suite": "派生镜像（单向 story → oh）",
+      "name": "账本变化后镜像被检出偏差",
+      "fullName": "派生镜像（单向 story → oh） > 账本变化后镜像被检出偏差",
+      "status": "passed",
+      "durationMs": 14,
+      "bodyHash": "94ea2936dc2174ab1ea1ea8a947356e086fe205650f0a49ec45d708eb3573a52"
+    },
+    {
+      "suite": "派生镜像（单向 story → oh）",
+      "name": "不提供任何反向写入函数",
+      "fullName": "派生镜像（单向 story → oh） > 不提供任何反向写入函数",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "c94f13e4cfab61fa415f47fba0b5b61291d97077a7784491a4ceebb18083f4b4"
+    },
+    {
+      "suite": "派生镜像（单向 story → oh）",
+      "name": "镜像落在 墨井/ledger/mirror 之下",
+      "fullName": "派生镜像（单向 story → oh） > 镜像落在 墨井/ledger/mirror 之下",
+      "status": "passed",
+      "durationMs": 7,
+      "bodyHash": "51889c300d0268c20f25151ef5f7c7522dc7582740e7edf7d0ab0f4ad0ad47ff"
+    },
+    {
+      "suite": "W2 路径与角色矩阵",
+      "name": "assertRealInside 拒绝指向项目外的 junction 逃逸与链接内不存在的新路径",
+      "fullName": "W2 路径与角色矩阵 > assertRealInside 拒绝指向项目外的 junction 逃逸与链接内不存在的新路径",
+      "status": "passed",
+      "durationMs": 8,
+      "bodyHash": "8f0e9fe401df96a9d98d806428d7d68751e42fc86d4e46501923129f83241b80"
+    },
+    {
+      "suite": "W2 路径与角色矩阵",
+      "name": "项目内指向 chapters 的 junction 穿透写入被 realpath 识别为真相源拒绝",
+      "fullName": "W2 路径与角色矩阵 > 项目内指向 chapters 的 junction 穿透写入被 realpath 识别为真相源拒绝",
+      "status": "passed",
+      "durationMs": 3,
+      "bodyHash": "99baad61e3e97132d71d65badc864249a0590f8e903c7f64f92eed5354a21820"
+    },
+    {
+      "suite": "W2 路径与角色矩阵",
+      "name": "单文件真相源、配置/锁文件与事务控制目录全部禁止原始写入（含 apply_patch 多文件）",
+      "fullName": "W2 路径与角色矩阵 > 单文件真相源、配置/锁文件与事务控制目录全部禁止原始写入（含 apply_patch 多文件）",
+      "status": "passed",
+      "durationMs": 17,
+      "bodyHash": "ad2f63349a1f44a6b80fa04d5eae543befa8e1e55c349c3565131bd7f062c6ba"
+    },
+    {
+      "suite": "W2 路径与角色矩阵",
+      "name": "角色读写矩阵分离：审校可读正文与细纲不可写真相源，各角色仅写专属工作区",
+      "fullName": "W2 路径与角色矩阵 > 角色读写矩阵分离：审校可读正文与细纲不可写真相源，各角色仅写专属工作区",
+      "status": "passed",
+      "durationMs": 4,
+      "bodyHash": "a7419eda17e36a48f3e6a47f0253351663b5e6aeb0cf05e024a5d3106c66ae6b"
+    },
+    {
+      "suite": "W2 路径与角色矩阵",
+      "name": "cordis.patch.yml 中全部 8 个角色 preset 均不挂载 shell/bash/pwsh 工具",
+      "fullName": "W2 路径与角色矩阵 > cordis.patch.yml 中全部 8 个角色 preset 均不挂载 shell/bash/pwsh 工具",
+      "status": "passed",
+      "durationMs": 1,
+      "bodyHash": "d77ae7832f9b361a3772e9df6a7323f570678615a046b11ab73e99a22afcc201"
+    },
+    {
+      "suite": "W2 路径与角色矩阵",
+      "name": "proseDir 单层安全校验、数字空串跳过、真相源自定义目录拦截与配置 CAS",
+      "fullName": "W2 路径与角色矩阵 > proseDir 单层安全校验、数字空串跳过、真相源自定义目录拦截与配置 CAS",
+      "status": "passed",
+      "durationMs": 23,
+      "bodyHash": "06d1a03ddc531e4792832b7414c9d311ea1194fd5f9bf79ec59ff1914a1e6a6a"
+    },
+    {
+      "suite": "W2 路径与角色矩阵",
+      "name": "CLI init 幂等建骨架与配置、config 独立布尔开关 --k=v 与 --no- 形式生效",
+      "fullName": "W2 路径与角色矩阵 > CLI init 幂等建骨架与配置、config 独立布尔开关 --k=v 与 --no- 形式生效",
+      "status": "passed",
+      "durationMs": 1154,
+      "bodyHash": "a94115317fa085eabbf4263b76fb872b971bb59c81154363177a0e02110ebc3c"
+    },
+    {
+      "suite": "W5 编排流水线与作者裁决闭环",
+      "name": "W5 审校回执协议：非 JSON、未完成 stopReason、缺字段一律拒绝且 Unknown 归一为 review",
+      "fullName": "W5 编排流水线与作者裁决闭环 > W5 审校回执协议：非 JSON、未完成 stopReason、缺字段一律拒绝且 Unknown 归一为 review",
+      "status": "passed",
+      "durationMs": 1,
+      "bodyHash": "d74228892513964185fd5b8241d5e0a6598dac74d13307534bfe8d9509c47f27"
+    },
+    {
+      "suite": "W5 编排流水线与作者裁决闭环",
+      "name": "W5 审校证据 grounding：假引文降 advisory、逐字命中保留 gate、遗漏无位置降参考",
+      "fullName": "W5 编排流水线与作者裁决闭环 > W5 审校证据 grounding：假引文降 advisory、逐字命中保留 gate、遗漏无位置降参考",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "32c6e83d18b1fbb45186114282edbf1ac6521feab48291fc607a26a2f37bae7b"
+    },
+    {
+      "suite": "W5 编排流水线与作者裁决闭环",
+      "name": "W5 recordCandidateAndReview：缺失/非 JSON/未完成回执均产 INK-REVIEW-FAILED 且不碰生效稿",
+      "fullName": "W5 编排流水线与作者裁决闭环 > W5 recordCandidateAndReview：缺失/非 JSON/未完成回执均产 INK-REVIEW-FAILED 且不碰生效稿",
+      "status": "passed",
+      "durationMs": 94,
+      "bodyHash": "9e6ffd1891c7afa308c5a39a48b99b84a647b2fdcfdc5705b27d3cb9ca778043"
+    },
+    {
+      "suite": "W5 编排流水线与作者裁决闭环",
+      "name": "W5 recordCandidateAndReview：假引文降参考、Unknown 产生 INK-REVIEW-UNKNOWN 且不推进账本",
+      "fullName": "W5 编排流水线与作者裁决闭环 > W5 recordCandidateAndReview：假引文降参考、Unknown 产生 INK-REVIEW-UNKNOWN 且不推进账本",
+      "status": "passed",
+      "durationMs": 61,
+      "bodyHash": "afb65c48f55ed01bcc6b70091736ee0d3ed78928add5dce7e38de30226f4f8c0"
+    },
+    {
+      "suite": "W5 编排流水线与作者裁决闭环",
+      "name": "W5 prepareChapterRun：超 token 预算 strict 默认阻断并落盘任务包，allowOverBudget 才放行",
+      "fullName": "W5 编排流水线与作者裁决闭环 > W5 prepareChapterRun：超 token 预算 strict 默认阻断并落盘任务包，allowOverBudget 才放行",
+      "status": "passed",
+      "durationMs": 27,
+      "bodyHash": "c3de5f970e0bcf892f850ff67f72879f445df9c2bc669ba20ecaf594c998b61f"
+    },
+    {
+      "suite": "W5 编排流水线与作者裁决闭环",
+      "name": "W5 prepareChapterRun：outlineContractStrict=true 时预检脚本未运行按 INK-OUTLINE-PRECHECK 阻断",
+      "fullName": "W5 编排流水线与作者裁决闭环 > W5 prepareChapterRun：outlineContractStrict=true 时预检脚本未运行按 INK-OUTLINE-PRECHECK 阻断",
+      "status": "passed",
+      "durationMs": 17,
+      "bodyHash": "92cf6d4ea582c34c3a637e32b71572aa82c6a156036134b1ef33fbdf797aca4d"
+    },
+    {
+      "suite": "W5 编排流水线与作者裁决闭环",
+      "name": "W5 runChapterLoop：无作者 ack 时即便 onDecision 返回 accept 也绝不提交生效稿",
+      "fullName": "W5 编排流水线与作者裁决闭环 > W5 runChapterLoop：无作者 ack 时即便 onDecision 返回 accept 也绝不提交生效稿",
+      "status": "passed",
+      "durationMs": 49,
+      "bodyHash": "cffdeef10b24dfc2c1991f58eb674815d6809c9e13748866cdb6aee9f4db3295"
+    },
+    {
+      "suite": "W5 编排流水线与作者裁决闭环",
+      "name": "W5 runChapterLoop：作者 ack 恢复后提交成功、推进 revision 且未裁决记忆提案不自动入库",
+      "fullName": "W5 编排流水线与作者裁决闭环 > W5 runChapterLoop：作者 ack 恢复后提交成功、推进 revision 且未裁决记忆提案不自动入库",
+      "status": "passed",
+      "durationMs": 191,
+      "bodyHash": "285037d81fb124ef4f3fa537b8d260a67207c56384c6edf7aedb61fad1c0e68f"
+    },
+    {
+      "suite": "W5 编排流水线与作者裁决闭环",
+      "name": "W5 命令链闭环：review→未放行 commit 拒绝→无 reason ack 拒绝→作者 ack→commit 成功",
+      "fullName": "W5 编排流水线与作者裁决闭环 > W5 命令链闭环：review→未放行 commit 拒绝→无 reason ack 拒绝→作者 ack→commit 成功",
+      "status": "passed",
+      "durationMs": 515,
+      "bodyHash": "1378391abd945db23f2486274a7f4af3fa163057b2281a706a5f3f6934635508"
+    },
+    {
+      "suite": "W5 编排流水线与作者裁决闭环",
+      "name": "W5 inkwell_decision_record 只记 by=model 提案且不写作者放行凭据",
+      "fullName": "W5 编排流水线与作者裁决闭环 > W5 inkwell_decision_record 只记 by=model 提案且不写作者放行凭据",
+      "status": "passed",
+      "durationMs": 5,
+      "bodyHash": "610a36f84e4988b6aab440916f700a089a77ccde020ec991318c5ba4307150f4"
+    },
+    {
+      "suite": "W5 编排流水线与作者裁决闭环",
+      "name": "W5 12 个斜杠命令独立 handler 返回非空且去重，工具/命令注册表与角色白名单一致",
+      "fullName": "W5 编排流水线与作者裁决闭环 > W5 12 个斜杠命令独立 handler 返回非空且去重，工具/命令注册表与角色白名单一致",
+      "status": "passed",
+      "durationMs": 356,
+      "bodyHash": "6fcc19b3b681d7ca9dfad7192ac0d323f964cb06879cebab388f45a8c46a9456"
+    },
+    {
+      "suite": "W5 编排流水线与作者裁决闭环",
+      "name": "W5 inkwell_submit_outline 权限隔离与作者批准提案后不可变旧字节快照",
+      "fullName": "W5 编排流水线与作者裁决闭环 > W5 inkwell_submit_outline 权限隔离与作者批准提案后不可变旧字节快照",
+      "status": "passed",
+      "durationMs": 44,
+      "bodyHash": "eccb05f811b0a83c78983e5d2ddbb5ba8c5a98a66ae3111f98ae238da1955c2a"
+    },
+    {
+      "suite": "W5 编排流水线与作者裁决闭环",
+      "name": "W5 模型工具自鉴权：未知角色伪造 roleId 提案记忆与 writer 调 chapter_commit 均拒绝",
+      "fullName": "W5 编排流水线与作者裁决闭环 > W5 模型工具自鉴权：未知角色伪造 roleId 提案记忆与 writer 调 chapter_commit 均拒绝",
+      "status": "passed",
+      "durationMs": 3,
+      "bodyHash": "ce510c3628b786599491191d05e07768dc688141137e94c98fe0c907d5b86b28"
+    },
+    {
+      "suite": "W5 编排流水线与作者裁决闭环",
+      "name": "W5 所有工具 output.schema 为 object 且 render 同时兼容单参与双参签名",
+      "fullName": "W5 编排流水线与作者裁决闭环 > W5 所有工具 output.schema 为 object 且 render 同时兼容单参与双参签名",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "3c876bc57f639e28e1bc83ef05af64de947e19c89f28b529af5e9299e5bfec38"
+    },
+    {
+      "suite": "story CLI 能力探测",
+      "name": "从 --help 解析出真实命令集",
+      "fullName": "story CLI 能力探测 > 从 --help 解析出真实命令集",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "1f3602fc9711ceeb6363944bd193ff485e69362fda8387216b1128ee883b72f4"
+    },
+    {
+      "suite": "story CLI 能力探测",
+      "name": "命令集去重且有序",
+      "fullName": "story CLI 能力探测 > 命令集去重且有序",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "cbc669d3d3e54cc68678bdccffcb980526c5cc0bd5099c47f73362ccc845d760"
+    },
+    {
+      "suite": "story CLI 能力探测",
+      "name": "版本号解析",
+      "fullName": "story CLI 能力探测 > 版本号解析",
+      "status": "passed",
+      "durationMs": 1,
+      "bodyHash": "858fc810fd954bd0a5a23cc9093502696a1f3476cd16be22e84078566ed23de6"
+    },
+    {
+      "suite": "story CLI 能力探测",
+      "name": "本机 story CLI 可被定位并探测到命令",
+      "fullName": "story CLI 能力探测 > 本机 story CLI 可被定位并探测到命令",
+      "status": "passed",
+      "durationMs": 5,
+      "bodyHash": "e08c225bb3430e34611cc8d556ea59300192c74d20742484503f15e2c3b1a930"
+    },
+    {
+      "suite": "story CLI 能力探测",
+      "name": "缺少的能力抛 STORY_CLI_CAP_MISSING",
+      "fullName": "story CLI 能力探测 > 缺少的能力抛 STORY_CLI_CAP_MISSING",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "69e26114bc9d8e81ac11f3dc1f67247dbec8218d808dd9043e1a4094ffe8f423"
+    },
+    {
+      "suite": "story CLI 能力探测",
+      "name": "CLI 不可用时抛 STORY_CLI_NOT_FOUND",
+      "fullName": "story CLI 能力探测 > CLI 不可用时抛 STORY_CLI_NOT_FOUND",
+      "status": "passed",
+      "durationMs": 1,
+      "bodyHash": "fa086ee1ac1f83453e35ccea91476611e3321c778795004e55548e492f75dd59"
+    },
+    {
+      "suite": "配置归一化（笔误不得静默关掉检查）",
+      "name": "越界数值被夹到边界",
+      "fullName": "配置归一化（笔误不得静默关掉检查） > 越界数值被夹到边界",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "844bb28d98e4c8947760eba3c80d316c00da14f0613113fe19fdc5427f625899"
+    },
+    {
+      "suite": "配置归一化（笔误不得静默关掉检查）",
+      "name": "跳阶阈值 0 也夹成 1（不允许把规则关掉）",
+      "fullName": "配置归一化（笔误不得静默关掉检查） > 跳阶阈值 0 也夹成 1（不允许把规则关掉）",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "ad3152e5a12c949b185674fa6dc218561218b1851bb40a55f98ec23295564d0c"
+    },
+    {
+      "suite": "配置归一化（笔误不得静默关掉检查）",
+      "name": "非数字回退默认值",
+      "fullName": "配置归一化（笔误不得静默关掉检查） > 非数字回退默认值",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "af76cc0ea0270d4ae23aa1fed9fc150d090d28bc2b1daaf25d4a288ebb73b2cf"
+    },
+    {
+      "suite": "配置归一化（笔误不得静默关掉检查）",
+      "name": "枚举白名单与 root 兜底",
+      "fullName": "配置归一化（笔误不得静默关掉检查） > 枚举白名单与 root 兜底",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "e02f118130547b6c9aced8a49410b4239ac94da5f917e30ef2d5d7c91c204ca8"
+    },
+    {
+      "suite": "配置归一化（笔误不得静默关掉检查）",
+      "name": "布尔字符串归一（\"false\" 不能被当成 true）",
+      "fullName": "配置归一化（笔误不得静默关掉检查） > 布尔字符串归一（\"false\" 不能被当成 true）",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "157c01e1d67607521065dc9aadb4d6df0fd24f8f056e4a0df739e8bd420a8f8e"
+    },
+    {
+      "suite": "结构档（与阻断档 strict 是两个维度）",
+      "name": "profileOf 四态",
+      "fullName": "结构档（与阻断档 strict 是两个维度） > profileOf 四态",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "9b5ad9ad4f06a29021b7c4d2ae7a4e4b4881f45f5e1b72a8272921e58dccfa5c"
+    },
+    {
+      "suite": "结构档（与阻断档 strict 是两个维度）",
+      "name": "applyProfile 只改两个结构开关，不动阻断档",
+      "fullName": "结构档（与阻断档 strict 是两个维度） > applyProfile 只改两个结构开关，不动阻断档",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "b1b747f57596f9b7058a99ed274b94b9680f296e3a38b9b702b3900dbc2d467c"
+    },
+    {
+      "suite": "结构档（与阻断档 strict 是两个维度）",
+      "name": "未知档名抛 CONFIG_INVALID，不静默回退",
+      "fullName": "结构档（与阻断档 strict 是两个维度） > 未知档名抛 CONFIG_INVALID，不静默回退",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "e70dbbe454e23bf15caa2b8d38fcf11cd46d2a34352a2d725b33464ef6b52b2e"
+    },
+    {
+      "suite": "配置文件读写",
+      "name": "新项目切档即建文件，且能被 loadConfig 读回",
+      "fullName": "配置文件读写 > 新项目切档即建文件，且能被 loadConfig 读回",
+      "status": "passed",
+      "durationMs": 9,
+      "bodyHash": "658b14f4f29b3049b77f6fe210c695ef5e193765251cd7280e933137c2f11c7c"
+    },
+    {
+      "suite": "配置文件读写",
+      "name": "切档保留作者手写的其它键",
+      "fullName": "配置文件读写 > 切档保留作者手写的其它键",
+      "status": "passed",
+      "durationMs": 10,
+      "bodyHash": "3fd3c2e56edd8da22b5d40e2fb02c1cdacd31cbf21e7833fe455af5d2ea0ead5"
+    },
+    {
+      "suite": "配置文件读写",
+      "name": "配置文件损坏：saveProfile 拒绝覆盖，loadConfig 回退默认并标注",
+      "fullName": "配置文件读写 > 配置文件损坏：saveProfile 拒绝覆盖，loadConfig 回退默认并标注",
+      "status": "passed",
+      "durationMs": 5,
+      "bodyHash": "954c2f41808c7d757d3684c88d2aab48f1aa6cf64a54af3682425914029fd9c0"
+    },
+    {
+      "suite": "配置文件读写",
+      "name": "覆盖优先级：项目文件 > 插件行配置 > 默认值",
+      "fullName": "配置文件读写 > 覆盖优先级：项目文件 > 插件行配置 > 默认值",
+      "status": "passed",
+      "durationMs": 4,
+      "bodyHash": "b8bc017333b82ed0f4efad192cd17f4ef409d933c4d2f3094e86dc8f3a69dba3"
+    },
+    {
+      "suite": "结构体检（只读，全书视角）",
+      "name": "三章阶段卡：覆盖度、缺阶段、无阻断",
+      "fullName": "结构体检（只读，全书视角） > 三章阶段卡：覆盖度、缺阶段、无阻断",
+      "status": "passed",
+      "durationMs": 5,
+      "bodyHash": "2397ce936858e6916dd42b22c3c3bb88bfbaebd30e2df34a45bfb5ab7b0473f4"
+    },
+    {
+      "suite": "结构体检（只读，全书视角）",
+      "name": "未声明章节：宽松档放过，required 档 blocking",
+      "fullName": "结构体检（只读，全书视角） > 未声明章节：宽松档放过，required 档 blocking",
+      "status": "passed",
+      "durationMs": 5,
+      "bodyHash": "5831ae257db0d177432833d032831cf78bf9fd3f09ffeb7b8af2001dbbea74ef"
+    },
+    {
+      "suite": "结构体检（只读，全书视角）",
+      "name": "阶段回退在全书视角被检出（review_required）",
+      "fullName": "结构体检（只读，全书视角） > 阶段回退在全书视角被检出（review_required）",
+      "status": "passed",
+      "durationMs": 4,
+      "bodyHash": "e4a7ec17a8dfe7559c5655a5bc1a52dfb6fda879cad3b0f2b1a0268a4b586ff3"
+    },
+    {
+      "suite": "结构体检（只读，全书视角）",
+      "name": "没有大纲目录时不抛错",
+      "fullName": "结构体检（只读，全书视角） > 没有大纲目录时不抛错",
+      "status": "passed",
+      "durationMs": 3,
+      "bodyHash": "58b260a3de823d0c1f223e5bf95997536b540d67baa23b842c53f9fbe31b0cb2"
+    },
+    {
+      "suite": "大纲文件识别（防止把卷纲当章节）",
+      "name": "卷纲被过滤，分卷子目录被递归扫到",
+      "fullName": "大纲文件识别（防止把卷纲当章节） > 卷纲被过滤，分卷子目录被递归扫到",
+      "status": "passed",
+      "durationMs": 4,
+      "bodyHash": "1a42dc8a11140661f3abd11a2151970101401e10a4bafe480f266dd958235b3c"
+    },
+    {
+      "suite": "派生镜像运行时守门（单向 story → oh）",
+      "name": "镜像写入目标越界即抛错",
+      "fullName": "派生镜像运行时守门（单向 story → oh） > 镜像写入目标越界即抛错",
+      "status": "passed",
+      "durationMs": 3,
+      "bodyHash": "d21c91c34b2e714f85ad6344f8902395bdd9dcc54fb35e721ea1a325ec23298a"
+    },
+    {
+      "suite": "派生镜像运行时守门（单向 story → oh）",
+      "name": "writeOhMirror 仍落在镜像目录且可 diff",
+      "fullName": "派生镜像运行时守门（单向 story → oh） > writeOhMirror 仍落在镜像目录且可 diff",
+      "status": "passed",
+      "durationMs": 7,
+      "bodyHash": "2e6b3df129b835e8f7021231442a1c7fd5c59ee1d00591f3b2b68b8f5bfb7b8c"
+    },
+    {
+      "suite": "W6 v5 提示词自洽检查器",
+      "name": "W6 合规样例（含纠错/禁令否定句与全锚点）检查通过",
+      "fullName": "W6 v5 提示词自洽检查器 > W6 合规样例（含纠错/禁令否定句与全锚点）检查通过",
+      "status": "passed",
+      "durationMs": 2,
+      "bodyHash": "88f6484081a2e3583cfcc18b6f04b039b945bd502f0cc857fccb58e34822f6bd"
+    },
+    {
+      "suite": "W6 v5 提示词自洽检查器",
+      "name": "W6 违规变体 1：断言 rc.4 已移除 outputSchema 报 E_RC4_OUTPUTSCHEMA",
+      "fullName": "W6 v5 提示词自洽检查器 > W6 违规变体 1：断言 rc.4 已移除 outputSchema 报 E_RC4_OUTPUTSCHEMA",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "6f8bb7fcb973e383bc6df0c0e167c0428c9640c84e4df1c863a28180d4f89532"
+    },
+    {
+      "suite": "W6 v5 提示词自洽检查器",
+      "name": "W6 违规变体 2：把 `wordcount` 当步骤 id 报 E_WORDCOUNT_ID",
+      "fullName": "W6 v5 提示词自洽检查器 > W6 违规变体 2：把 `wordcount` 当步骤 id 报 E_WORDCOUNT_ID",
+      "status": "passed",
+      "durationMs": 1,
+      "bodyHash": "bde9155e01681abec0b6211044d4d21e19a99b2c90832266184d75cfab7fd329"
+    },
+    {
+      "suite": "W6 v5 提示词自洽检查器",
+      "name": "W6 违规变体 3：硬编码 ≥140 门槛报 E_MIN140",
+      "fullName": "W6 v5 提示词自洽检查器 > W6 违规变体 3：硬编码 ≥140 门槛报 E_MIN140",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "e2a4904507a004322c1539fbc6df8b64549ecd08eab654dbeff6a35d733649d0"
+    },
+    {
+      "suite": "W6 v5 提示词自洽检查器",
+      "name": "W6 违规变体 4：锁死 H1–H8 不要重开报 E_LOCK_H1H8",
+      "fullName": "W6 v5 提示词自洽检查器 > W6 违规变体 4：锁死 H1–H8 不要重开报 E_LOCK_H1H8",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "fffe0f1913072f5f66edcba3513b95b0eccab24adc985ef12993ff68407555fc"
+    },
+    {
+      "suite": "W6 v5 提示词自洽检查器",
+      "name": "W6 违规变体 5：scope 默认 project 永久放行指导句报 E_SCOPE_PROJECT_DEFAULT",
+      "fullName": "W6 v5 提示词自洽检查器 > W6 违规变体 5：scope 默认 project 永久放行指导句报 E_SCOPE_PROJECT_DEFAULT",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "d53d39dffc5f605c2970aeff4bae84915c3389cc2770a043161b0ea05de677c7"
+    },
+    {
+      "suite": "W6 v5 提示词自洽检查器",
+      "name": "W6 违规变体 6：麦基与《故事写作大师班》无特鲁比澄清共现报 E_TRUBY_ATTRIBUTION",
+      "fullName": "W6 v5 提示词自洽检查器 > W6 违规变体 6：麦基与《故事写作大师班》无特鲁比澄清共现报 E_TRUBY_ATTRIBUTION",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "2d6e5c5da8dbe1c89bc662c2ac568df790e35391257cca87bd77984c37833093"
+    },
+    {
+      "suite": "W6 v5 提示词自洽检查器",
+      "name": "W6 违规变体 7：引用不存在的插件文件路径报 E_PATH_MISSING",
+      "fullName": "W6 v5 提示词自洽检查器 > W6 违规变体 7：引用不存在的插件文件路径报 E_PATH_MISSING",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "0744fcecdeaa40022e9fb5535ad1c3cdaa75679049b6b3f64585b6c3f2c463ae"
+    },
+    {
+      "suite": "W6 v5 提示词自洽检查器",
+      "name": "W6 违规变体 8：缺必备锚点报 E_ANCHOR_MISSING",
+      "fullName": "W6 v5 提示词自洽检查器 > W6 违规变体 8：缺必备锚点报 E_ANCHOR_MISSING",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "41a03c724488ae45ac574f7b206f43c93831c7de6bcb4a2ebeeb1da3fc145484"
+    },
+    {
+      "suite": "W6 v5 提示词自洽检查器",
+      "name": "W6 路径豁免与占位/外链/glob 不误报（REPORT_v5 白名单、<占位>、* 通配、https 链接）",
+      "fullName": "W6 v5 提示词自洽检查器 > W6 路径豁免与占位/外链/glob 不误报（REPORT_v5 白名单、<占位>、* 通配、https 链接）",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "8cfcfa52663b93553718e651d8a27b8d9e7d76a8724449c03df9cfd70ce325b3"
+    },
+    {
+      "suite": "W6 角色策略单一事实源与派生文件 parity",
+      "name": "W6 sync-role-policy 派生的 16 个文件与磁盘逐字一致且 check 模式零差异",
+      "fullName": "W6 角色策略单一事实源与派生文件 parity > W6 sync-role-policy 派生的 16 个文件与磁盘逐字一致且 check 模式零差异",
+      "status": "passed",
+      "durationMs": 8,
+      "bodyHash": "6dc2553519a278829005bf52f0e3154e140730772a22c0ec91f023fd3a2d9bdb"
+    },
+    {
+      "suite": "W6 角色策略单一事实源与派生文件 parity",
+      "name": "W6 presets.yml 结构由 parseYaml 可读，8 preset 的写集与工具白名单与 role-policy 完全一致且无硬编码模型路由",
+      "fullName": "W6 角色策略单一事实源与派生文件 parity > W6 presets.yml 结构由 parseYaml 可读，8 preset 的写集与工具白名单与 role-policy 完全一致且无硬编码模型路由",
+      "status": "passed",
+      "durationMs": 1,
+      "bodyHash": "ea917dc8a2e2c9fdbd706cf044943d4a9ea561c9197cb151ea6052f6e1a62ab7"
+    },
+    {
+      "suite": "W6 角色策略单一事实源与派生文件 parity",
+      "name": "W6 MODEL_TOOLS（11）等于各角色工具白名单并集，apply 注册 11 工具与 12 个独立命令，ARCHITECTURE.md 工具命令表一致",
+      "fullName": "W6 角色策略单一事实源与派生文件 parity > W6 MODEL_TOOLS（11）等于各角色工具白名单并集，apply 注册 11 工具与 12 个独立命令，ARCHITECTURE.md 工具命令表一致",
+      "status": "passed",
+      "durationMs": 1,
+      "bodyHash": "d29476e9e1256e5b8ca00f3d24a42b17e503156233fca520df046836479de8e9"
+    },
+    {
+      "suite": "W6 角色策略单一事实源与派生文件 parity",
+      "name": "W6 cordis.patch.yml：7 个委派实例仅在 chief 且参数正确，8 preset 无 shell 插件、无 agentOptions、persona 权限块与策略一致",
+      "fullName": "W6 角色策略单一事实源与派生文件 parity > W6 cordis.patch.yml：7 个委派实例仅在 chief 且参数正确，8 preset 无 shell 插件、无 agentOptions、persona 权限块与策略一致",
+      "status": "passed",
+      "durationMs": 1,
+      "bodyHash": "a1b22902ea2b17fb62fdb5cea2a50c7deec567c2c44bd18e704d4cd5010cf7fa"
+    },
+    {
+      "suite": "W6 角色策略单一事实源与派生文件 parity",
+      "name": "W6 7 份契约通过 validateContract，字段与 role-policy 一致，写集/工具越界与编造 skill 字段被校验拒绝",
+      "fullName": "W6 角色策略单一事实源与派生文件 parity > W6 7 份契约通过 validateContract，字段与 role-policy 一致，写集/工具越界与编造 skill 字段被校验拒绝",
+      "status": "passed",
+      "durationMs": 4,
+      "bodyHash": "39d9c291e7f060cfebeb15a5de2f04e95f6ebf8f8286995a4217520bef4ae63e"
+    },
+    {
+      "suite": "W6 角色策略单一事实源与派生文件 parity",
+      "name": "W6 must_read 本地必读真实存在、外部 skill 未安装如实标 installed:false 且派单块禁止编造",
+      "fullName": "W6 角色策略单一事实源与派生文件 parity > W6 must_read 本地必读真实存在、外部 skill 未安装如实标 installed:false 且派单块禁止编造",
+      "status": "passed",
+      "durationMs": 6,
+      "bodyHash": "13feebe90657519baf51501765c410e947cdff1a9341a3d21de34fcf2ce15e28"
+    },
+    {
+      "suite": "W6 角色策略单一事实源与派生文件 parity",
+      "name": "W6 guardWriteIntent/guardRoleScope 真相源保护与角色 raw fs 写集和 role-policy 对齐",
+      "fullName": "W6 角色策略单一事实源与派生文件 parity > W6 guardWriteIntent/guardRoleScope 真相源保护与角色 raw fs 写集和 role-policy 对齐",
+      "status": "passed",
+      "durationMs": 10,
+      "bodyHash": "dca7834c7e32a05ac535521fd993b5ee4ed3c84f27e1067fe34f92bef64fa920"
+    },
+    {
+      "suite": "W6 角色策略单一事实源与派生文件 parity",
+      "name": "W6 doctor.js 与 index.runDoctor 共用实现：正常字段超集、partial 显示名、配置损坏与账本损坏均 fail-closed 可见",
+      "fullName": "W6 角色策略单一事实源与派生文件 parity > W6 doctor.js 与 index.runDoctor 共用实现：正常字段超集、partial 显示名、配置损坏与账本损坏均 fail-closed 可见",
+      "status": "passed",
+      "durationMs": 115,
+      "bodyHash": "54fa0e1e7928ee1c0113b804045ff07ec376d750c33e72b79fd0cda93a98e0c7"
+    },
+    {
+      "suite": "W2 安全隔离",
+      "name": "模型调用 decision_record 传 ruleId/scope 后 acks.json 不新增作者凭据且门禁仍 block",
+      "fullName": "W2 安全隔离 > 模型调用 decision_record 传 ruleId/scope 后 acks.json 不新增作者凭据且门禁仍 block",
+      "status": "passed",
+      "durationMs": 19,
+      "bodyHash": "a673b00aee514ca83e424e41c5bced676f1e24372346086b48e9cb5673aa91db"
+    },
+    {
+      "suite": "W2 安全隔离",
+      "name": "apply 第二参 pluginConfig 生效且多次 apply 的运行时互不共享",
+      "fullName": "W2 安全隔离 > apply 第二参 pluginConfig 生效且多次 apply 的运行时互不共享",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "c4a3a7c7b96bc6025a797e6163b483ee1e623eb57c5e80c4af77a51be265ed11"
+    },
+    {
+      "suite": "W2 安全隔离",
+      "name": "两个不同 session 分别绑定项目 A/B 不串 projectRoot 且禁止跨项目改根",
+      "fullName": "W2 安全隔离 > 两个不同 session 分别绑定项目 A/B 不串 projectRoot 且禁止跨项目改根",
+      "status": "passed",
+      "durationMs": 95,
+      "bodyHash": "42e53791369b27721b695743d7e2a770502028059a07ac398b7ed2da7b85cb08"
+    },
+    {
+      "suite": "W2 安全隔离",
+      "name": "模型调用角色解析不信 exec.agentPreset/exec.preset 伪造值且未知角色最小权限",
+      "fullName": "W2 安全隔离 > 模型调用角色解析不信 exec.agentPreset/exec.preset 伪造值且未知角色最小权限",
+      "status": "passed",
+      "durationMs": 4,
+      "bodyHash": "a41d76c38a66b7094e4622238f23eead26aa95d9fa27165153dbfab22e48f5f0"
+    },
+    {
+      "suite": "W2 安全隔离",
+      "name": "未知角色调用 memory_search 即使伪造 roleId 也只能看到公开 world_fact 视图",
+      "fullName": "W2 安全隔离 > 未知角色调用 memory_search 即使伪造 roleId 也只能看到公开 world_fact 视图",
+      "status": "passed",
+      "durationMs": 28,
+      "bodyHash": "94b82943a4dc0325a78ee690798bd43174118c5367ae14a3b31f241f5de16a8a"
+    },
+    {
+      "suite": "W2 安全隔离",
+      "name": "模型调用 memory_propose 只写提案区不写正式库，chapter_commit 对 writer 模型被拒",
+      "fullName": "W2 安全隔离 > 模型调用 memory_propose 只写提案区不写正式库，chapter_commit 对 writer 模型被拒",
+      "status": "passed",
+      "durationMs": 9,
+      "bodyHash": "cae6039c2d120e1a7d1e51fa25fc627239abc69bb2e79dbc7bea3b1a5a489e07"
+    },
+    {
+      "suite": "W2 安全隔离",
+      "name": "角色契约批准的 skill 参考只读例外真实放行（toPosix 未定义回归）",
+      "fullName": "W2 安全隔离 > 角色契约批准的 skill 参考只读例外真实放行（toPosix 未定义回归）",
+      "status": "passed",
+      "durationMs": 8,
+      "bodyHash": "5d558c686fc7a913a579b5a25aa8e2cddcfd31384c4b5b425f1e241b4597a9a5"
+    },
+    {
+      "suite": "W2 安全隔离",
+      "name": "pre-execute 与 guard 内部抛错一律 fail-closed 拒绝且不调用 next()",
+      "fullName": "W2 安全隔离 > pre-execute 与 guard 内部抛错一律 fail-closed 拒绝且不调用 next()",
+      "status": "passed",
+      "durationMs": 4,
+      "bodyHash": "ca617c5f2837d3c4eec273b60a1a1770f5ece803677623dbf1d93c06228abb9f"
+    },
+    {
+      "suite": "W2 安全隔离",
+      "name": "墨井/config.json 损坏时写工具 fail-closed 拒绝而只读 read 放行",
+      "fullName": "W2 安全隔离 > 墨井/config.json 损坏时写工具 fail-closed 拒绝而只读 read 放行",
+      "status": "passed",
+      "durationMs": 6,
+      "bodyHash": "5dff51bfa0aba6eb2468d63d36a02a28eff47b914843280f384143885d359fc7"
+    },
+    {
+      "suite": "W2 安全隔离",
+      "name": "read 工具读 chapters 放行、write 拦截真相源、shell 调 ack 与重定向均被拒",
+      "fullName": "W2 安全隔离 > read 工具读 chapters 放行、write 拦截真相源、shell 调 ack 与重定向均被拒",
+      "status": "passed",
+      "durationMs": 5,
+      "bodyHash": "7489b72b536d3b065476708b9e0ffbdb7d077ac81fc55f3dfcd46e5303316161"
+    },
+    {
+      "suite": "W2 安全隔离",
+      "name": "写工具经 pre-execute 对真相源与 acks.json 返回 {kind:deny} 对象形态",
+      "fullName": "W2 安全隔离 > 写工具经 pre-execute 对真相源与 acks.json 返回 {kind:deny} 对象形态",
+      "status": "passed",
+      "durationMs": 9,
+      "bodyHash": "e399f287da10bd633528f94977d4aed676b88dd18e2d921693e741996fbc5dee"
+    },
+    {
+      "suite": "yaml-lite 宽松流式解析",
+      "name": "不加引号的流式序列按条目切开",
+      "fullName": "yaml-lite 宽松流式解析 > 不加引号的流式序列按条目切开",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "42a0708b4d43eae8197186d62a0dfed289e3a27ff89b116046c90569671bd10c"
+    },
+    {
+      "suite": "yaml-lite 宽松流式解析",
+      "name": "列表项为对象的流式映射可往返",
+      "fullName": "yaml-lite 宽松流式解析 > 列表项为对象的流式映射可往返",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "031bbb752f6d6a86f3d2cd9e30343a36d304b7800a82265c04dc2c1ac26d71b6"
+    },
+    {
+      "suite": "yaml-lite 宽松流式解析",
+      "name": "块式映射列表项（- key: value 续行）也能解析为对象",
+      "fullName": "yaml-lite 宽松流式解析 > 块式映射列表项（- key: value 续行）也能解析为对象",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "17ccff6d344390f48fd7c1c22bdc43622653a406001020b41d761432c0ffe985"
+    },
+    {
+      "suite": "yaml-lite 宽松流式解析",
+      "name": "嵌套 hero_journey 块正常解析",
+      "fullName": "yaml-lite 宽松流式解析 > 嵌套 hero_journey 块正常解析",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "ffe1d4dfe51e5546b6e99eec6a7dc357d891873e1213bd6865946bc11a84a449"
+    },
+    {
+      "suite": "英雄之旅结构层",
+      "name": "十二阶段表与别名归一化",
+      "fullName": "英雄之旅结构层 > 十二阶段表与别名归一化",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "9602b26e782c9ff8cceedfc4fdbe2c1ccf01169d9654056b1714d81807c4c26f"
+    },
+    {
+      "suite": "英雄之旅结构层",
+      "name": "parseHeroJourney 读出嵌套阶段卡与弧光",
+      "fullName": "英雄之旅结构层 > parseHeroJourney 读出嵌套阶段卡与弧光",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "a87f4e8fc8d2e361f5652c6afcd1ae6ff22c4693c4da10e9c027603d46cb7636"
+    },
+    {
+      "suite": "英雄之旅结构层",
+      "name": "缺声明：默认不报；required 时 blocking",
+      "fullName": "英雄之旅结构层 > 缺声明：默认不报；required 时 blocking",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "2b45e66c065e9d86a72267d262bf1a9bffcf94ce34ceffdebeddb91ca2df10ec"
+    },
+    {
+      "suite": "英雄之旅结构层",
+      "name": "非法阶段 blocking",
+      "fullName": "英雄之旅结构层 > 非法阶段 blocking",
+      "status": "passed",
+      "durationMs": 1,
+      "bodyHash": "59f5ed9de24439227952b7fe5c683083461a5ba2794c1fe8a9286e2a17f73bf5"
+    },
+    {
+      "suite": "英雄之旅结构层",
+      "name": "空壳阶段卡给 advisory 提示",
+      "fullName": "英雄之旅结构层 > 空壳阶段卡给 advisory 提示",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "61102cbacf782707b5be744e2457348aa7f7eab559a4290704080db9f43a5826"
+    },
+    {
+      "suite": "英雄之旅结构层",
+      "name": "阶段回退：未声明 regression → review_required；声明后可回退",
+      "fullName": "英雄之旅结构层 > 阶段回退：未声明 regression → review_required；声明后可回退",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "2529e6a02b36e149cb113ab61a11d0d669db4e0f20ccdce60f3fbd264c2ae0bf"
+    },
+    {
+      "suite": "英雄之旅结构层",
+      "name": "跳阶 > 4 记 advisory",
+      "fullName": "英雄之旅结构层 > 跳阶 > 4 记 advisory",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "9361ae1ffedbc0fdf4949b19f0969b65ff1f37ab145ae395497a58531f20fef4"
+    },
+    {
+      "suite": "英雄之旅结构层",
+      "name": "扫描大纲目录得到前文最高阶段",
+      "fullName": "英雄之旅结构层 > 扫描大纲目录得到前文最高阶段",
+      "status": "passed",
+      "durationMs": 4,
+      "bodyHash": "86df109d561c41f195646d9dcf0bcc7e3ca38a776fe905410de1ae93361779f6"
+    },
+    {
+      "suite": "细纲契约（vendor 接线）",
+      "name": "规范细纲：脚本能跑通且无 blocking 项",
+      "fullName": "细纲契约（vendor 接线） > 规范细纲：脚本能跑通且无 blocking 项",
+      "status": "passed",
+      "durationMs": 5,
+      "bodyHash": "68731d75d51f670f46a25c9b1aa8b6867f491e54d7122c4998ad44f5e4d6e1de"
+    },
+    {
+      "suite": "细纲契约（vendor 接线）",
+      "name": "缺核心意图字段：blocking 使用 INK-OUTLINE-002",
+      "fullName": "细纲契约（vendor 接线） > 缺核心意图字段：blocking 使用 INK-OUTLINE-002",
+      "status": "passed",
+      "durationMs": 6,
+      "bodyHash": "eef1ebf2e68e3f24a1df7b85968b970204ebf3432e521cc8b65d65ef3c969b94"
+    },
+    {
+      "suite": "细纲契约（vendor 接线）",
+      "name": "解析顺序：显式路径 → vendor 命名 → 墨井 findOutline",
+      "fullName": "细纲契约（vendor 接线） > 解析顺序：显式路径 → vendor 命名 → 墨井 findOutline",
+      "status": "passed",
+      "durationMs": 4,
+      "bodyHash": "bb8e865e2d7ac6d6882558bbb2f061c35ddd406c42b2656ed4cf5c9812183dd8"
+    },
+    {
+      "suite": "细纲契约（vendor 接线）",
+      "name": "findOutline 认得 细纲_第NNN章 与结构化 required_scenes",
+      "fullName": "细纲契约（vendor 接线） > findOutline 认得 细纲_第NNN章 与结构化 required_scenes",
+      "status": "passed",
+      "durationMs": 4,
+      "bodyHash": "de8c005f4fedbd5569a1a4a06989d08912b918c4f947faed0dfe7d5162994ae7"
+    },
+    {
+      "suite": "结构层门禁接线到判定链",
+      "name": "合规细纲：outline 与 structure 步骤都跑且不添乱",
+      "fullName": "结构层门禁接线到判定链 > 合规细纲：outline 与 structure 步骤都跑且不添乱",
+      "status": "passed",
+      "durationMs": 24,
+      "bodyHash": "a550844081b991ad676725545568e7b4e9385b852e9bf072e648da68e85b93df"
+    },
+    {
+      "suite": "结构层门禁接线到判定链",
+      "name": "不合规细纲：宽松模式降为 review_required，不阻断；strict 契约才阻断",
+      "fullName": "结构层门禁接线到判定链 > 不合规细纲：宽松模式降为 review_required，不阻断；strict 契约才阻断",
+      "status": "passed",
+      "durationMs": 23,
+      "bodyHash": "92c77a4f4fda53d9bf16788e1a7ce1e135970b709e442744f95e4db7c357aa19"
+    },
+    {
+      "suite": "结构层门禁接线到判定链",
+      "name": "跨章阶段回退：第2章退回第6阶段而前文已到第8阶段 → review_required",
+      "fullName": "结构层门禁接线到判定链 > 跨章阶段回退：第2章退回第6阶段而前文已到第8阶段 → review_required",
+      "status": "passed",
+      "durationMs": 5,
+      "bodyHash": "1c5a0b240c6dd0d95b36455fdd839c41afa6ea7afa754ea6199d0f673893b55a"
+    },
+    {
+      "suite": "结构层门禁接线到判定链",
+      "name": "checkStructureGate：required 缺声明即 blocking",
+      "fullName": "结构层门禁接线到判定链 > checkStructureGate：required 缺声明即 blocking",
+      "status": "passed",
+      "durationMs": 5,
+      "bodyHash": "db6201f18a127dc61d19bfd49e99a7fdafd02adee9a0989ba0ec8c53b5822137"
+    },
+    {
+      "suite": "依赖闭合语义化",
+      "name": "字符串 DSL 解析",
+      "fullName": "依赖闭合语义化 > 字符串 DSL 解析",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "cd6956ffd19b19844ac31174451d78c6bc63daa013535f230a32274fea1d38aa"
+    },
+    {
+      "suite": "依赖闭合语义化",
+      "name": "顺序违背：order 小的场景后出现 → INK-DEP-002 blocking",
+      "fullName": "依赖闭合语义化 > 顺序违背：order 小的场景后出现 → INK-DEP-002 blocking",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "c941c46e2bca179ea325a1f7ee5f4c926545401e5d0a9f3d7ec1b7e71178a26b"
+    },
+    {
+      "suite": "依赖闭合语义化",
+      "name": "顺序正确时不报",
+      "fullName": "依赖闭合语义化 > 顺序正确时不报",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "fd34013dc093ad64ce11172fc728db18fd28a645d81faefcae7c415d124acdcc"
+    },
+    {
+      "suite": "依赖闭合语义化",
+      "name": "禁写项出现 → INK-DEP-003 blocking",
+      "fullName": "依赖闭合语义化 > 禁写项出现 → INK-DEP-003 blocking",
+      "status": "passed",
+      "durationMs": 1,
+      "bodyHash": "188b7993cfe75d1680498f45d89a2655d57a2fd7c27f45cfe77200bac4871d97"
+    },
+    {
+      "suite": "依赖闭合语义化",
+      "name": "软要求缺失只提醒（advisory），不阻断",
+      "fullName": "依赖闭合语义化 > 软要求缺失只提醒（advisory），不阻断",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "9bcbd7cfc07723371923a0951a13fb07c9c3ddb5e9cbca6f628f4a4e474906dc"
+    },
+    {
+      "suite": "依赖闭合语义化",
+      "name": "任一（any-of）命中即落地",
+      "fullName": "依赖闭合语义化 > 任一（any-of）命中即落地",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "682675af93e5335daa2cd24b6c25608f4bf7851ad6af98d5f87452f182d74da6"
+    },
+    {
+      "suite": "依赖闭合语义化",
+      "name": "对象形式与顺序",
+      "fullName": "依赖闭合语义化 > 对象形式与顺序",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "a44001b34347303dbb1779d37544abb60d119ebecad5213bc68e79b6364b4fec"
+    },
+    {
+      "suite": "任务包结构块与记忆可见性",
+      "name": "结构任务卡进入任务包，且必写场景按语义渲染",
+      "fullName": "任务包结构块与记忆可见性 > 结构任务卡进入任务包，且必写场景按语义渲染",
+      "status": "passed",
+      "durationMs": 6,
+      "bodyHash": "8e0756924aa008a3eea64a51c3857666a9021e8ec5ff62edd7d0f413d4c22dfd"
+    },
+    {
+      "suite": "任务包结构块与记忆可见性",
+      "name": "未声明阶段不产出结构块",
+      "fullName": "任务包结构块与记忆可见性 > 未声明阶段不产出结构块",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "9e0a829385ad824d04aa1a3840430421d143e47aee7d0159988ed612174db687"
+    },
+    {
+      "suite": "任务包结构块与记忆可见性",
+      "name": "story_design 对写手与 scout 不可见，对架构师可见",
+      "fullName": "任务包结构块与记忆可见性 > story_design 对写手与 scout 不可见，对架构师可见",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "39ec41fabe3cd6d2e394fb78e64fb0ed15e94bb56f6113299f3f7d41969c6084"
+    },
+    {
+      "suite": "dispatcher rc.4 兼容",
+      "name": "从自然语言回执里提取 JSON 对象（含代码块与多对象）",
+      "fullName": "dispatcher rc.4 兼容 > 从自然语言回执里提取 JSON 对象（含代码块与多对象）",
+      "status": "passed",
+      "durationMs": 1,
+      "bodyHash": "07019e512c1572edbe2f8349e1676c94fa24b91b6d3fe28bcf45a6d4982559b1"
+    },
+    {
+      "suite": "dispatcher rc.4 兼容",
+      "name": "parseSubagentResult：旧宿主 structured 优先；rc.4 走 output 文本块",
+      "fullName": "dispatcher rc.4 兼容 > parseSubagentResult：旧宿主 structured 优先；rc.4 走 output 文本块",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "6604b6b30d3c4dd74c087fcd28338bcb1e5c9257ece3df7049061e747594bd59"
+    },
+    {
+      "suite": "dispatcher rc.4 兼容",
+      "name": "回执格式说明列出必填与选填字段",
+      "fullName": "dispatcher rc.4 兼容 > 回执格式说明列出必填与选填字段",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "be882b2aadb7fbcbebb7fe4ed38cd2445b6029293b993067327cd406753d5961"
+    },
+    {
+      "suite": "dispatcher rc.4 兼容",
+      "name": "dispatch 不再向 startActivation 传 outputSchema，并从 rc.4 回执解析出结构化结果",
+      "fullName": "dispatcher rc.4 兼容 > dispatch 不再向 startActivation 传 outputSchema，并从 rc.4 回执解析出结构化结果",
+      "status": "passed",
+      "durationMs": 1,
+      "bodyHash": "36c21203199684d75df95bc08b1504742474c27f2ed6f04380efda8b69d028fe"
+    },
+    {
+      "suite": "守护钩子：角色解析与写集（rc.4 ToolExecution）",
+      "name": "resolveRoleId 支持 agent.session → preset 服务",
+      "fullName": "守护钩子：角色解析与写集（rc.4 ToolExecution） > resolveRoleId 支持 agent.session → preset 服务",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "490ac45182f2d2d58678ddef297211619894fe56e53405fff10358db224ecad8"
+    },
+    {
+      "suite": "守护钩子：角色解析与写集（rc.4 ToolExecution）",
+      "name": "guardRoleScope：写手不得写设定外目录，写暂存区放行",
+      "fullName": "守护钩子：角色解析与写集（rc.4 ToolExecution） > guardRoleScope：写手不得写设定外目录，写暂存区放行",
+      "status": "passed",
+      "durationMs": 5,
+      "bodyHash": "b43c4f3ddf7a8e3fc08c7a605c6b907c6860d68941e6518914f67a0b955edb58"
+    },
+    {
+      "suite": "守护钩子：角色解析与写集（rc.4 ToolExecution）",
+      "name": "apply 注册 ctx.tools.guard 终局护栏",
+      "fullName": "守护钩子：角色解析与写集（rc.4 ToolExecution） > apply 注册 ctx.tools.guard 终局护栏",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "9cb96325dabfd71544b22463f4eb9e6bb07b9247186e2a87749cabfc7bf8ba7e"
+    },
+    {
+      "suite": "正文落盘闸",
+      "name": "干净正文通过并进入待作者确认候选区，不直接落盘也不推进账本",
+      "fullName": "正文落盘闸 > 干净正文通过并进入待作者确认候选区，不直接落盘也不推进账本",
+      "status": "passed",
+      "durationMs": 39,
+      "bodyHash": "e12c4b3d55aba2ce232e5f334c3105b4869ded9b048ddf018b5a781c730d6f17"
+    },
+    {
+      "suite": "正文落盘闸",
+      "name": "阻断时不落盘，旧版本永不覆盖",
+      "fullName": "正文落盘闸 > 阻断时不落盘，旧版本永不覆盖",
+      "status": "passed",
+      "durationMs": 24,
+      "bodyHash": "8735f082de318d1b71a4ad7e7d3fb2d99230297906d7d418cfbad987beb8ca95"
+    },
+    {
+      "suite": "正文落盘闸",
+      "name": "同内容重复提交被判真重复",
+      "fullName": "正文落盘闸 > 同内容重复提交被判真重复",
+      "status": "passed",
+      "durationMs": 22,
+      "bodyHash": "09c137bf61bb98707ac3ea0f0c19cf3415f846c13861a24ae3021e5f95350ae0"
+    },
+    {
+      "suite": "正文落盘闸",
+      "name": "修订模式经作者提交事务更新唯一生效稿且旧版本进入不可变快照",
+      "fullName": "正文落盘闸 > 修订模式经作者提交事务更新唯一生效稿且旧版本进入不可变快照",
+      "status": "passed",
+      "durationMs": 281,
+      "bodyHash": "7173f15d5522ff7a010c92f4cd91428e066898647d46a93503f9df7fb408f0e9"
+    },
+    {
+      "suite": "正文落盘闸",
+      "name": "非修订模式不得覆盖已有版本",
+      "fullName": "正文落盘闸 > 非修订模式不得覆盖已有版本",
+      "status": "passed",
+      "durationMs": 21,
+      "bodyHash": "c3cf8f78ff913eba44c68dc148b81444901d14a18faacbbee1acb544f995080d"
+    },
+    {
+      "suite": "正文落盘闸",
+      "name": "草稿不存在时明确失败",
+      "fullName": "正文落盘闸 > 草稿不存在时明确失败",
+      "status": "passed",
+      "durationMs": 3,
+      "bodyHash": "cf4126e085769cba427eb230bb8f8010d2c0fa1e1dc4bc5e1cd1deb4d3687158"
+    },
+    {
+      "suite": "正文落盘闸",
+      "name": "本章申报角色可从章节目录读出",
+      "fullName": "正文落盘闸 > 本章申报角色可从章节目录读出",
+      "status": "passed",
+      "durationMs": 4,
+      "bodyHash": "3e2727345119bbd75dc3bf9c3050d15982a17cf622e6e5de31a229c307a12d9a"
+    },
+    {
+      "suite": "CJK 感知的 token 估算",
+      "name": "中文按 1.5 字/token 折算，显著低于英文经验值",
+      "fullName": "CJK 感知的 token 估算 > 中文按 1.5 字/token 折算，显著低于英文经验值",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "12280771871d7dc69777db3d0393351ab9562fb612a9e106fc4bfc1e4b9fed41"
+    },
+    {
+      "suite": "CJK 感知的 token 估算",
+      "name": "中文表意字计数正确",
+      "fullName": "CJK 感知的 token 估算 > 中文表意字计数正确",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "a90a8430c3f32378ed93eb3b06b52708da575c1f7421f92ded527bcf084cab04"
+    },
+    {
+      "suite": "CJK 感知的 token 估算",
+      "name": "字数按表意字 + 英文词计",
+      "fullName": "CJK 感知的 token 估算 > 字数按表意字 + 英文词计",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "010a03ac3e599f4fa6ba02f8ef37e8e3ecd0ee2653b150792cb25ecc00105fb8"
+    },
+    {
+      "suite": "CJK 感知的 token 估算",
+      "name": "截断后 token 不超过预算",
+      "fullName": "CJK 感知的 token 估算 > 截断后 token 不超过预算",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "412d95f5a8c37e1c21c97f653c72a1f97d7e60a9f484014cec038fc2553d03d1"
+    },
+    {
+      "suite": "CJK 感知的 token 估算",
+      "name": "不超预算时原样返回",
+      "fullName": "CJK 感知的 token 估算 > 不超预算时原样返回",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "2e1df617fe06fe08fc06f8569468c53fdb3d1a5f0d2df923829f52bdbaf60155"
+    },
+    {
+      "suite": "墨井工作台后端桥接与工具摘要",
+      "name": "apply 仍注册 12 条命令；/inkwell --ui 模式返回真实上下文 JSON 且不进入模型工具列表",
+      "fullName": "墨井工作台后端桥接与工具摘要 > apply 仍注册 12 条命令；/inkwell --ui 模式返回真实上下文 JSON 且不进入模型工具列表",
+      "status": "passed",
+      "durationMs": 5,
+      "bodyHash": "ee913cb49709ffd2ba8a47b6f53213b998d97eeb34696678368445f1a9be4bd4"
+    },
+    {
+      "suite": "墨井工作台后端桥接与工具摘要",
+      "name": "doctor / overview / structure / roles / ledger / clues / files.list 返回真实数据",
+      "fullName": "墨井工作台后端桥接与工具摘要 > doctor / overview / structure / roles / ledger / clues / files.list 返回真实数据",
+      "status": "passed",
+      "durationMs": 33,
+      "bodyHash": "31af681063ebdb996540959674945e2d03f626f9af85fcddeef1beb07325f353"
+    },
+    {
+      "suite": "墨井工作台后端桥接与工具摘要",
+      "name": "state.json 损坏时 ledger/context 报告 corrupt 而不是抛错归零",
+      "fullName": "墨井工作台后端桥接与工具摘要 > state.json 损坏时 ledger/context 报告 corrupt 而不是抛错归零",
+      "status": "passed",
+      "durationMs": 6,
+      "bodyHash": "201a29d9445d58ef2418c28257abb899c0c817660857c6a31099d0f2ca1b4ea6"
+    },
+    {
+      "suite": "墨井工作台后端桥接与工具摘要",
+      "name": "配置 CAS：config.save 使用 expectedSha256，外部修改后冲突且不覆盖",
+      "fullName": "墨井工作台后端桥接与工具摘要 > 配置 CAS：config.save 使用 expectedSha256，外部修改后冲突且不覆盖",
+      "status": "passed",
+      "durationMs": 18,
+      "bodyHash": "32922259508608bb97a4b6d3931f9909e16f03f91bf98d0ed4cd838658ba9eb3"
+    },
+    {
+      "suite": "墨井工作台后端桥接与工具摘要",
+      "name": "记忆提案：批准走 extractMemory 写入并审计；重复裁决拒绝；驳回不写记忆；已裁决提案不进入 buildDelta 抽取",
+      "fullName": "墨井工作台后端桥接与工具摘要 > 记忆提案：批准走 extractMemory 写入并审计；重复裁决拒绝；驳回不写记忆；已裁决提案不进入 buildDelta 抽取",
+      "status": "passed",
+      "durationMs": 57,
+      "bodyHash": "8c9acd27212bb934c6aa5c0b71211cf6b9ed6b0fa3b689d9d9e8a57f11a613ee"
+    },
+    {
+      "suite": "墨井工作台后端桥接与工具摘要",
+      "name": "pack / gate 返回真实估算与门禁结构；ack / commit 桥接映射到既有命令 handler 数据",
+      "fullName": "墨井工作台后端桥接与工具摘要 > pack / gate 返回真实估算与门禁结构；ack / commit 桥接映射到既有命令 handler 数据",
+      "status": "passed",
+      "durationMs": 26,
+      "bodyHash": "e86565c30f18835594ff95c8f62865ebc7c1f73097a44c857d8e90cf30c30a69"
+    },
+    {
+      "suite": "墨井工作台后端桥接与工具摘要",
+      "name": "工具 presentationMeta 摘要不泄漏正文/长文本，已注册工具输出声明带 presentationMeta",
+      "fullName": "墨井工作台后端桥接与工具摘要 > 工具 presentationMeta 摘要不泄漏正文/长文本，已注册工具输出声明带 presentationMeta",
+      "status": "passed",
+      "durationMs": 1,
+      "bodyHash": "f0add667bda6f27a3caa33b1b3a941af50db500e6efb95e7716ec0336b0d0d41"
+    },
+    {
+      "suite": "墨井工作台构建产物与宿主接线（零依赖）",
+      "name": "lib/client.js 符合宿主客户端契约，仅 require 共享表模块，CSS 只用 --dsw-* 令牌",
+      "fullName": "墨井工作台构建产物与宿主接线（零依赖） > lib/client.js 符合宿主客户端契约，仅 require 共享表模块，CSS 只用 --dsw-* 令牌",
+      "status": "passed",
+      "durationMs": 5,
+      "bodyHash": "dd714d41d1dda580c4326630dbd94ef31439e6fec974572a5ebb5b688f72a240"
+    },
+    {
+      "suite": "墨井工作台构建产物与宿主接线（零依赖）",
+      "name": "apply 注册 17 个真实槽位：左侧入口/全局工作台/右侧助手/设置页/11 个工具卡片，服务类型与选项正确",
+      "fullName": "墨井工作台构建产物与宿主接线（零依赖） > apply 注册 17 个真实槽位：左侧入口/全局工作台/右侧助手/设置页/11 个工具卡片，服务类型与选项正确",
+      "status": "passed",
+      "durationMs": 2,
+      "bodyHash": "8298f2d1c5e019f56047bf9bc9527df62b4a1c6b65b81a6acc60a4ab0bed1855"
+    },
+    {
+      "suite": "墨井工作台构建产物与宿主接线（零依赖）",
+      "name": "单个槽位不可用时不拖垮插件：其它入口继续注册并记录警告",
+      "fullName": "墨井工作台构建产物与宿主接线（零依赖） > 单个槽位不可用时不拖垮插件：其它入口继续注册并记录警告",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "5a46ff02276c693da6f18da32ebffea82b376f6333c73e5df186eab083fa0146"
+    },
+    {
+      "suite": "墨井工作台构建产物与宿主接线（零依赖）",
+      "name": "宿主动作接线：面板导航、设置、右侧助手、会话选择与“把指令填入输入框”（不自动发送）",
+      "fullName": "墨井工作台构建产物与宿主接线（零依赖） > 宿主动作接线：面板导航、设置、右侧助手、会话选择与“把指令填入输入框”（不自动发送）",
+      "status": "passed",
+      "durationMs": 354,
+      "bodyHash": "c022c0f16175c54797b3a6a1e2c81509b9cd16df88dec08144db19e5ec2842d1"
+    },
+    {
+      "suite": "墨井工作台构建产物与宿主接线（零依赖）",
+      "name": "输入框插入失败路径：blocked/preserved 不切换会话，服务缺失给出明确错误并保证释放引用",
+      "fullName": "墨井工作台构建产物与宿主接线（零依赖） > 输入框插入失败路径：blocked/preserved 不切换会话，服务缺失给出明确错误并保证释放引用",
+      "status": "passed",
+      "durationMs": 354,
+      "bodyHash": "5d303d3dcc4d3cca874482de703321ec09ca0a7bff6ef818db8e605a2aadd144"
+    },
+    {
+      "suite": "墨井工作台组件渲染冒烟（有开发依赖时用真实 React 服务端渲染）",
+      "name": "真实 React 下渲染工作台/工具卡片/设置/助手/标题按钮/图标均不抛错，并显示正确状态文案",
+      "fullName": "墨井工作台组件渲染冒烟（有开发依赖时用真实 React 服务端渲染） > 真实 React 下渲染工作台/工具卡片/设置/助手/标题按钮/图标均不抛错，并显示正确状态文案",
+      "status": "passed",
+      "durationMs": 11,
+      "bodyHash": "cc8206d55729e8eb7cb0652136a282f6b3773a175fc3191d0d05804a7d6bd692"
+    },
+    {
+      "suite": "墨井工作台客户端纯逻辑（零依赖）",
+      "name": "命令桥只走 /inkwell --ui，信封解析与传输错误统一映射为 BridgeError",
+      "fullName": "墨井工作台客户端纯逻辑（零依赖） > 命令桥只走 /inkwell --ui，信封解析与传输错误统一映射为 BridgeError",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "123b074ba2eb1689da166f75c4787f4c4fc3cf529b9ae58e2ae71e20a18ea3ce"
+    },
+    {
+      "suite": "墨井工作台客户端纯逻辑（零依赖）",
+      "name": "路径与格式化：只接受项目内相对路径，拼接不产生越界",
+      "fullName": "墨井工作台客户端纯逻辑（零依赖） > 路径与格式化：只接受项目内相对路径，拼接不产生越界",
+      "status": "passed",
+      "durationMs": 1,
+      "bodyHash": "912f92a3bd1b95387437e0c2821837c852ed232f28288c2b96f181c2be243cc8"
+    },
+    {
+      "suite": "墨井工作台客户端纯逻辑（零依赖）",
+      "name": "配置模型与 Node 桥接 EDITABLE_CONFIG 完全对齐，校验边界与纯差异 patch 正确",
+      "fullName": "墨井工作台客户端纯逻辑（零依赖） > 配置模型与 Node 桥接 EDITABLE_CONFIG 完全对齐，校验边界与纯差异 patch 正确",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "0fd3809b7b5397ee7a45fd60623b892af2d633928515a162b61381fcc77195d8"
+    },
+    {
+      "suite": "墨井工作台客户端纯逻辑（零依赖）",
+      "name": "流水线状态展示：判定/发现/步骤合并/冲突与提示语义正确",
+      "fullName": "墨井工作台客户端纯逻辑（零依赖） > 流水线状态展示：判定/发现/步骤合并/冲突与提示语义正确",
+      "status": "passed",
+      "durationMs": 1,
+      "bodyHash": "7bc1d91ebe560ff7fb69179792cdae7a342cce1efd88d3b4b23c34ac4802c77b"
+    },
+    {
+      "suite": "墨井工作台客户端纯逻辑（零依赖）",
+      "name": "工具摘要：客户端只接受 v1 安全摘要，能读取 Node presentationMeta 并映射到工作台页签",
+      "fullName": "墨井工作台客户端纯逻辑（零依赖） > 工具摘要：客户端只接受 v1 安全摘要，能读取 Node presentationMeta 并映射到工作台页签",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "4377ce96ce501583673dd47b22716712757d0000e08ca7b56284f6c3c29bad9c"
+    },
+    {
+      "suite": "墨井工作台客户端纯逻辑（零依赖）",
+      "name": "工作台导航 store 与 locale 注册：状态可订阅、页签白名单、英中字典键一致",
+      "fullName": "墨井工作台客户端纯逻辑（零依赖） > 工作台导航 store 与 locale 注册：状态可订阅、页签白名单、英中字典键一致",
+      "status": "passed",
+      "durationMs": 0,
+      "bodyHash": "a79504a1ca742fc1f7e220685fc133e54967b91b77c74e4b6986e32c1080dd28"
+    },
+    {
+      "suite": "墨井工作台客户端纯逻辑（零依赖）",
+      "name": "客户端 UI 源码导入完整性：JSX 组件与常用 hook/桥接调用都在文件作用域内导入或声明",
+      "fullName": "墨井工作台客户端纯逻辑（零依赖） > 客户端 UI 源码导入完整性：JSX 组件与常用 hook/桥接调用都在文件作用域内导入或声明",
+      "status": "passed",
+      "durationMs": 6,
+      "bodyHash": "724a6fa2729fa8a23bed58a7945bf5713b8e423f9b650081d0cf028060f41802"
+    }
+  ],
+  "meta": {
+    "node": "v26.12.1",
+    "platform": "win32",
+    "startedAt": "2026-12-31T17:12:33.841Z",
+    "specFiles": [
+      "ack-store.spec.mjs",
+      "ack.spec.mjs",
+      "chain.spec.mjs",
+      "contract.spec.mjs",
+      "cordis-patch-mount.spec.mjs",
+      "dispatcher-capabilities.spec.mjs",
+      "doctor.spec.mjs",
+      "fs-safe.spec.mjs",
+      "gate-input-unified.spec.mjs",
+      "hardening.spec.mjs",
+      "hero-multitrack.spec.mjs",
+      "host-contract-fixes.spec.mjs",
+      "host-plugin-activation.spec.mjs",
+      "integration.spec.mjs",
+      "keyword.spec.mjs",
+      "ledger-commit-integrity.spec.mjs",
+      "ledger-transaction.spec.mjs",
+      "literary-eval.spec.mjs",
+      "memory.spec.mjs",
+      "mirror.spec.mjs",
+      "paths-access.spec.mjs",
+      "pipeline-orchestrator.spec.mjs",
+      "probe.spec.mjs",
+      "profile.spec.mjs",
+      "prompt-v5-check.spec.mjs",
+      "role-policy-parity.spec.mjs",
+      "security-isolation.spec.mjs",
+      "structure.spec.mjs",
+      "submit.spec.mjs",
+      "tokens.spec.mjs",
+      "ui-backend.spec.mjs",
+      "ui-client-bundle.spec.mjs",
+      "ui-client-logic.spec.mjs"
+    ],
+    "importFailures": []
+  }
+}

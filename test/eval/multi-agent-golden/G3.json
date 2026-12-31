@@ -1,0 +1,50 @@
+{
+  "suite": "G3",
+  "title": "staging 所有权、跨审校去重与单章预算护栏",
+  "cases": [
+    {
+      "id": "G3-01",
+      "kind": "staging-ownership",
+      "roleId": "inkwell-writer",
+      "path": ".inkwell/staging/chapter-001.md",
+      "expectAllowed": true
+    },
+    {
+      "id": "G3-02",
+      "kind": "staging-ownership",
+      "roleId": "inkwell-writer",
+      "path": ".inkwell/staging/outline-001.md",
+      "expectAllowed": false
+    },
+    {
+      "id": "G3-03",
+      "kind": "staging-ownership",
+      "roleId": "inkwell-architect",
+      "path": ".inkwell/staging/outline-001.md",
+      "expectAllowed": true
+    },
+    {
+      "id": "G3-04",
+      "kind": "staging-ownership",
+      "roleId": "inkwell-characterizer",
+      "path": ".inkwell/staging/character-shen.md",
+      "expectAllowed": true
+    },
+    {
+      "id": "G3-05",
+      "kind": "merge-findings",
+      "findings": [
+        { "ruleId": "INK-ORPHAN", "category": "consistency", "severity": "S1", "location": "chapters/chapter-01.md", "evidence": "夜雨落在渡口", "issue": "伏笔未回收", "gate": "blocking", "reviewer": "continuity" },
+        { "ruleId": "INK-ORPHAN", "category": "consistency", "severity": "S1", "location": "chapters/chapter-01.md", "evidence": "夜雨落在渡口", "issue": "伏笔未回收", "gate": "blocking", "reviewer": "lint" }
+      ],
+      "expectCount": 1,
+      "expectReviewers": ["continuity", "lint"]
+    },
+    {
+      "id": "G3-06",
+      "kind": "budget",
+      "maxDelegationsPerChapter": 1,
+      "expectErrorCode": "DELEGATION_BUDGET_EXCEEDED"
+    }
+  ]
+}

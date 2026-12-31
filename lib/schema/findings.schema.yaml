@@ -1,0 +1,40 @@
+# 墨井 Findings Schema（审校结果统一格式）
+
+> 沿用 oh-story 的 S1–S4 分级；**新增两条硬约束**（借鉴 Novel Studio 的逐字证据锚定与本方案「模型不能自批」）：
+> 1. `evidence` **必须是当前稿的逐字摘录**（可自动校验是否存在），无依据的推测自动过滤；
+> 2. `fix` **只写事实统一方向**，不写文学创作建议（文学判断归作者）。
+
+```yaml
+- severity: S1 | S2 | S3 | S4
+  category: structure | character | consistency | platform | factual | causal | rule_boundary | prose | knowledge
+  location: "文件路径:行号"        # 必填，须可定位
+  evidence: "从当前稿逐字摘录的原文"  # 必填，须能在正文里 grep 到
+  issue: "问题描述（读者会感知到什么）"
+  fix: "可执行的修改建议（事实统一方向）"
+  source_scope: canonical | author_truth | reader_knowledge   # 可选
+  gate: blocking | review_required                         # 可选
+```
+
+## 严重度定义
+
+| 级 | 含义 | 处理 |
+|---|---|---|
+| S1 | 破主线 / 动机 / 世界规则 / 商业毒点 / 读者信任 / 知识越界 | **必改**，阻断定稿 |
+| S2 | 明显损留存 / 节奏 / 效果 / 人物可信度 | **必改** |
+| S3 | 局部推进偏弱 / 次要细节不一致 | 建议改 |
+| S4 | 可选增强提示 | 可不改 |
+
+## 门禁级别定义
+
+| 级别 | 触发来源 | 动作 |
+|---|---|---|
+| blocking | 零 token 机械判定（check-degeneration / check-ai-patterns / story continuity / story clues / 隐藏人物 / 字数 / 依赖闭合） | **拒绝落盘**，退回同角色，最多 1 次 |
+| review_required | 模型评审或半自动检查 | 进 findings 队列，交作者裁决 |
+
+## 裁决规则
+
+1. **同一 issue 多方重复 → 合并去重**，保留最严严重度与全部 evidence。
+2. **只呈现 Top 3–5 致命问题**，其余折叠（避免作者被淹没）。
+3. **分歧要显式呈现**：不同角色对同一处判断不一致时，并列两条结论 + 各自 evidence。
+4. **模型不得「应用」自己的建议**：只能登记；采纳是作者的动作（铁律 2）。
+5. **作者裁决后**：结果写回拍板账（story.md decisions / project.yml），并由 keeper 抽取为记忆（source_kind: accepted_suggestion / explicit_user）。
