@@ -5,6 +5,7 @@
 > 单一判定链 × 麦基式场景判据 × 英雄之旅结构骨架 × 主编与七专职角色协作。
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-2f6f4f.svg)](LICENSE)
+[![CI](https://github.com/niushou/dsh-inkwell/actions/workflows/ci.yml/badge.svg)](https://github.com/niushou/dsh-inkwell/actions/workflows/ci.yml)
 [![Node](https://img.shields.io/badge/Node-%E2%89%A522-3c873a.svg)](package.json)
 [![Tests](https://img.shields.io/badge/tests-347%20passed-2f6f4f.svg)](CONTRIBUTING.md)
 [![Version](https://img.shields.io/badge/version-0.2.1-555.svg)](package.json)
