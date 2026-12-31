@@ -1,15 +1,24 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { describe, test, assert } from '../harness.mjs';
-import { tempDir } from '../helpers.mjs';
+import { makeProject, tempDir } from '../helpers.mjs';
 import { StoryCli } from '../../lib/story-cli/api.js';
 import { evaluate } from '../../lib/gates/chain.js';
+import { ErrorCodes } from '../../lib/core/errors.js';
 
 describe('端到端：真实 story 项目 + 真实 story CLI', () => {
   test('矛盾注入能被判定链抓住', async () => {
     const root = tempDir('inkwell-e2e-');
     const cli = await StoryCli.create({ projectRoot: root, force: true });
-    assert.equal(cli.available, true, '本机应有 story CLI');
+    if (!cli.available) {
+      // 未安装 story CLI 的环境（如 CI）：判定链必须 fail-closed，
+      // 把依赖不可用显式报成 unavailable，绝不静默判 pass。
+      const bare = makeProject('inkwell-e2e-nocli-');
+      const result = await evaluate({ projectRoot: bare, chapter: 1, mode: 'append', strict: true, storyCli: cli });
+      assert.notEqual(result.verdict, 'pass', '依赖不可用时不得判定为 pass');
+      assert.ok((result.unavailableSteps || []).length > 0, '必须显式列出不可用步骤');
+      return;
+    }
     assert.ok(cli.has('init'));
 
     // 建项目 + 两章 + 一个已故角色
@@ -95,6 +104,12 @@ describe('端到端：真实 story 项目 + 真实 story CLI', () => {
   test('story CLI 输出的严重度映射到门禁级别', async () => {
     const root = tempDir('inkwell-e2e2-');
     const cli = await StoryCli.create({ projectRoot: root, force: true });
+    if (!cli.available) {
+      // 未安装 story CLI 的环境（如 CI）：必须按契约抛 STORY_CLI_NOT_FOUND，而不是造一份假结果
+      await assert.rejects(() => cli.run('init', ['映射测试', '--dir', root, '--force']),
+        (e) => e.code === ErrorCodes.STORY_CLI_NOT_FOUND);
+      return;
+    }
     await cli.run('init', ['映射测试', '--dir', root, '--force']);
     const payload = await cli.continuity(root);
     assert.ok(payload);

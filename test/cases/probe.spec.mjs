@@ -42,7 +42,14 @@ describe('story CLI 能力探测', () => {
 
   test('本机 story CLI 可被定位并探测到命令', async () => {
     const capabilities = await probeStoryCli();
-    assert.equal(capabilities.available, true, `未找到 story CLI：${capabilities.error}`);
+    if (!capabilities.available) {
+      // 未安装 story CLI 的环境（如 CI）必须给出明确原因并降级，不得静默假装可用
+      assert.equal(typeof capabilities.error, 'string');
+      assert.ok(capabilities.error.trim().length > 0, '探测失败必须带原因');
+      assert.deepEqual(capabilities.commands, []);
+      assert.equal(capabilities.supportsJson, false);
+      return;
+    }
     assert.ok(capabilities.commands.length > 30);
     assert.ok(capabilities.commands.includes('context'));
     assert.ok(capabilities.commands.includes('continuity'));

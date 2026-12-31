@@ -75,5 +75,47 @@
     "oldBodyHash": "a79504a1ca742fc1f7e220685fc133e54967b91b77c74e4b6986e32c1080dd28",
     "newBodyHash": "23756e9fe8dfcaf702a0f14c53342609718ce55a45f8b2b4b848759d8045b646",
     "reason": "新增成书阅读页签（pipeline 之后），导航白名单、页签顺序与 params 同步测试随之更新，原有状态与订阅断言保留。"
+  },
+  {
+    "oldFullName": "墨井体检 > 体检能指出 story-skills 家族缺口",
+    "newFullName": "墨井体检 > 体检能指出 story-skills 家族缺口",
+    "oldBodyHash": "04f021123230587e6e5c2c84183c520713f8f4b3f72c5b776f02be023d2e0d7d",
+    "newBodyHash": "91ae61385d3f5fc534a9a62076e47f394e024a2a7d9c0adb44698d45cb505b2e",
+    "reason": "开源发布：无 skill 根的环境（如 CI）家族总数为 0，断言改为「总数为非负数字且缺口数不超过总数」，既保留本地缺口提示口径，又不再硬要求本机必须装 skill。"
+  },
+  {
+    "oldFullName": "端到端：真实 story 项目 + 真实 story CLI > 矛盾注入能被判定链抓住",
+    "newFullName": "端到端：真实 story 项目 + 真实 story CLI > 矛盾注入能被判定链抓住",
+    "oldBodyHash": "6d7655b8ecbda529d79dae6dc7c7d17428417644ad21b245c94857df786c53be",
+    "newBodyHash": "5a208ab6e516ab0fc81df9fd7d79e653d308fc6187420c7b80045eeaeb22fbd5",
+    "reason": "开源发布：未安装 story CLI 的环境（CI）改为断言判定链 fail-closed（verdict 非 pass 且显式列出不可用步骤），有 CLI 时原有矛盾注入断言逐条保留。"
+  },
+  {
+    "oldFullName": "端到端：真实 story 项目 + 真实 story CLI > story CLI 输出的严重度映射到门禁级别",
+    "newFullName": "端到端：真实 story 项目 + 真实 story CLI > story CLI 输出的严重度映射到门禁级别",
+    "oldBodyHash": "75b046caf2b8c1304a8905257f45fa1dcf691b532d796d355b2b0e812dbf8c82",
+    "newBodyHash": "b99644ca00934aa466cde3b2026b684ac06e45e4611a89dc4e92abacee3e0729",
+    "reason": "开源发布：无 story CLI 时改为断言按契约抛 STORY_CLI_NOT_FOUND（不伪造结果），有 CLI 时继续校验 apiVersion 与 diagnostics 结构。"
+  },
+  {
+    "oldFullName": "W6 文学评测（离线合成 fixture） > W6 文学评测 P3 多轨 track 隔离与不填 track 旧单轨回退行为分离",
+    "newFullName": "W6 文学评测（离线合成 fixture） > W6 文学评测 P3 多轨 track 隔离与不填 track 旧单轨回退行为分离",
+    "oldBodyHash": "b0037b096897d380573123142ceeb59dbb4b52c566f0e18ff94a0ea3c7a35262",
+    "newBodyHash": "144d34442af97b64ca2aee574f296a03285941bab1cdfb7f1068bde14b34bea7",
+    "reason": "临时目录创建后补 realpath 归一化（CI 的 TEMP 为 8.3 短路径），避免与库侧真实路径比较产生假失败；多轨隔离与回退断言未改。"
+  },
+  {
+    "oldFullName": "story CLI 能力探测 > 本机 story CLI 可被定位并探测到命令",
+    "newFullName": "story CLI 能力探测 > 本机 story CLI 可被定位并探测到命令",
+    "oldBodyHash": "e08c225bb3430e34611cc8d556ea59300192c74d20742484503f15e2c3b1a930",
+    "newBodyHash": "5c30bf51e1756a0b94850e7a2eaa14cf8dbd640fafc5eafd318b2be496773d96",
+    "reason": "开源发布：未安装 story CLI 的环境改为断言「探测失败必须带原因且命令集为空、supportsJson 为 false」的降级契约，有 CLI 时命令集与 --json 断言保留。"
+  },
+  {
+    "oldFullName": "W2 安全隔离 > 角色契约批准的 skill 参考只读例外真实放行（toPosix 未定义回归）",
+    "newFullName": "W2 安全隔离 > 角色契约批准的 skill 参考只读例外真实放行（toPosix 未定义回归）",
+    "oldBodyHash": "5d558c686fc7a913a579b5a25aa8e2cddcfd31384c4b5b425f1e241b4597a9a5",
+    "newBodyHash": "713c4177c74dbef1d9446c1ad9cfa5094f56cdddf1e1023d9ecc8120bc99cb18",
+    "reason": "skill 根临时目录补 realpath 归一化，避免 CI 的 8.3 短路径与策略侧真实路径不一致导致只读例外被误判为拒绝；批准/未批准/密钥文件三条断言不变。"
   }
 ]
