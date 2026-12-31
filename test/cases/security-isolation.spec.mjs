@@ -227,8 +227,8 @@ describe('W2 安全隔离', () => {
     const ctx = makeCtx();
     ctx.agentPresets = { presetForSession: () => 'inkwell-architect' };
     apply(ctx, {});
-    // realpath 归一化：CI 的 TEMP 是 8.3 短路径，策略侧按真实路径比较
-    const skillRoot = fs.realpathSync(fs.mkdtempSync(path.join(os.tmpdir(), 'ik-skills-')));
+    // realpath.native 归一化：CI 的 TEMP 是 8.3 短路径，策略侧按真实长路径比较
+    const skillRoot = fs.realpathSync.native(fs.mkdtempSync(path.join(os.tmpdir(), 'ik-skills-')));
     try {
       const skillDir = path.join(skillRoot, 'plot-structure');
       fs.mkdirSync(path.join(skillDir, 'references'), { recursive: true });

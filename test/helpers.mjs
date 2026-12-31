@@ -6,9 +6,9 @@ import path from 'node:path';
 const created = [];
 
 export function tempDir(prefix = 'inkwell-test-') {
-  // realpath 归一化：CI 的 TEMP 常是 8.3 短路径（如 C:\Users\RUNNER~1\...），
-  // 而库代码一律按真实路径比较，不归一化会造成假失败。
-  const dir = fs.realpathSync(fs.mkdtempSync(path.join(os.tmpdir(), prefix)));
+  // realpath.native 归一化：CI 的 TEMP 常是 8.3 短路径（如 C:\Users\RUNNER~1\...），
+  // 只有 native 版本会展开成真实长路径，与 lib/core/fs-safe.js 的越界检查口径一致。
+  const dir = fs.realpathSync.native(fs.mkdtempSync(path.join(os.tmpdir(), prefix)));
   created.push(dir);
   return dir;
 }

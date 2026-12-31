@@ -101,8 +101,8 @@
     "oldFullName": "W6 文学评测（离线合成 fixture） > W6 文学评测 P3 多轨 track 隔离与不填 track 旧单轨回退行为分离",
     "newFullName": "W6 文学评测（离线合成 fixture） > W6 文学评测 P3 多轨 track 隔离与不填 track 旧单轨回退行为分离",
     "oldBodyHash": "b0037b096897d380573123142ceeb59dbb4b52c566f0e18ff94a0ea3c7a35262",
-    "newBodyHash": "144d34442af97b64ca2aee574f296a03285941bab1cdfb7f1068bde14b34bea7",
-    "reason": "临时目录创建后补 realpath 归一化（CI 的 TEMP 为 8.3 短路径），避免与库侧真实路径比较产生假失败；多轨隔离与回退断言未改。"
+    "newBodyHash": "a15cb20def59356cdd1f4a8453d28a0aabe7c39eaf5e6f6d80d6b9901660e94c",
+    "reason": "临时目录创建后补 realpath.native 归一化（CI 的 TEMP 为 8.3 短路径，只有 native 版展开为真实长路径），避免与库侧越界检查口径不一致产生假失败；多轨隔离与回退断言未改。"
   },
   {
     "oldFullName": "story CLI 能力探测 > 本机 story CLI 可被定位并探测到命令",
@@ -115,7 +115,7 @@
     "oldFullName": "W2 安全隔离 > 角色契约批准的 skill 参考只读例外真实放行（toPosix 未定义回归）",
     "newFullName": "W2 安全隔离 > 角色契约批准的 skill 参考只读例外真实放行（toPosix 未定义回归）",
     "oldBodyHash": "5d558c686fc7a913a579b5a25aa8e2cddcfd31384c4b5b425f1e241b4597a9a5",
-    "newBodyHash": "713c4177c74dbef1d9446c1ad9cfa5094f56cdddf1e1023d9ecc8120bc99cb18",
-    "reason": "skill 根临时目录补 realpath 归一化，避免 CI 的 8.3 短路径与策略侧真实路径不一致导致只读例外被误判为拒绝；批准/未批准/密钥文件三条断言不变。"
+    "newBodyHash": "81c5ac852989410e7f6fb8c6a5d65c4d72229bb172026380047f6d164b7f6cfc",
+    "reason": "skill 根临时目录补 realpath.native 归一化，避免 CI 的 8.3 短路径与策略侧真实长路径不一致导致只读例外被误判为拒绝；批准/未批准/密钥文件三条断言不变。"
   }
 ]

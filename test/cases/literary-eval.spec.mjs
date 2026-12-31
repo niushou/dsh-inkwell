@@ -156,7 +156,7 @@ describe('W6 文学评测（离线合成 fixture）', () => {
     const { parseYaml, joinFrontMatter } = await importNew('lib/core/yaml-lite.js');
     const { checkStructureGate } = await importNew('lib/gates/structure-gate.js');
 
-    const root = fs.realpathSync(fs.mkdtempSync(path.join(os.tmpdir(), 'inkwell-lit-p3-track-')));
+    const root = fs.realpathSync.native(fs.mkdtempSync(path.join(os.tmpdir(), 'inkwell-lit-p3-track-')));
     try {
       fs.writeFileSync(path.join(root, 'story.md'), '# 合成多轨测试\n', 'utf8');
       const outlineDir = path.join(root, '大纲');
